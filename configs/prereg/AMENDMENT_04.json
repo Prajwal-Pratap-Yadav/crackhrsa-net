@@ -1,0 +1,147 @@
+{
+ "amendment": 4,
+ "created": "2026-11-08 04:54:36 UTC",
+ "reason": "confirmation of the frozen final v2 choice on the test sets with new seeds and re-trained baselines with the same seeds; test evaluation of the held screening runs (after the choice)",
+ "final_selection": {
+  "file": "V2_SELECTION_FINAL.json",
+  "sha256": "e31a769116060bf154e47ece7a6b3d77affec08e3c02e43354c116c9297c7318",
+  "winner": "D"
+ },
+ "seeds": [
+  202,
+  303
+ ],
+ "datasets": [
+  "deepcrack",
+  "crack500"
+ ],
+ "baselines": [
+  "dcma",
+  "unet"
+ ],
+ "with_v1_seeds": true,
+ "cap_rule": "a model-dataset pair whose seed-101 run needed the registered 1.5x repeat is trained with that cap for the new seeds; every other run uses the core schedule; runs that reach their cap are flagged (T14)",
+ "released_winner": [
+  "v2__hrsa-combo__deepcrack__s101",
+  "v2__hrsa-combo__crack500__s101",
+  "v2__hrsa-combo__cracktree__s101"
+ ],
+ "released_other": [
+  "v2__hrsa-bcedice__deepcrack__s101",
+  "v2__hrsa-bcedice__crack500__s101",
+  "v2__hrsa-bcedice__cracktree__s101",
+  "v2__hrsa-bg25__crack500__s101",
+  "v2__hrsa-hr48__deepcrack__s101",
+  "v2__hrsa-hr48__crack500__s101",
+  "v2__hrsa-hr48__cracktree__s101"
+ ],
+ "jobs": [
+  "main__hrsa-combo__crackmix__s101",
+  "main__dcma__crack500__s202",
+  "main__dcma__crack500__s303",
+  "main__hrsa-combo__crack500__s202",
+  "main__hrsa-combo__crack500__s303",
+  "main__dcma__deepcrack__s202",
+  "main__dcma__deepcrack__s303",
+  "main__hrsa-combo__deepcrack__s202",
+  "main__hrsa-combo__deepcrack__s303",
+  "main__unet__crack500__s202",
+  "main__unet__crack500__s303",
+  "main__unet__deepcrack__s202",
+  "main__unet__deepcrack__s303",
+  "main__hrsa__deepcrack__s202",
+  "main__hrsa__deepcrack__s303",
+  "main__hrsa__crack500__s202",
+  "main__hrsa__crack500__s303"
+ ],
+ "priorities": {
+  "main__hrsa-combo__crackmix__s101": 0,
+  "main__dcma__crack500__s202": 1,
+  "main__dcma__crack500__s303": 1,
+  "main__hrsa-combo__crack500__s202": 1,
+  "main__hrsa-combo__crack500__s303": 1,
+  "main__dcma__deepcrack__s202": 1,
+  "main__dcma__deepcrack__s303": 1,
+  "main__hrsa-combo__deepcrack__s202": 1,
+  "main__hrsa-combo__deepcrack__s303": 1,
+  "main__unet__crack500__s202": 1,
+  "main__unet__crack500__s303": 1,
+  "main__unet__deepcrack__s202": 1,
+  "main__unet__deepcrack__s303": 1,
+  "main__hrsa__deepcrack__s202": 2,
+  "main__hrsa__deepcrack__s303": 2,
+  "main__hrsa__crack500__s202": 2,
+  "main__hrsa__crack500__s303": 2
+ },
+ "spec_hashes": {
+  "main__hrsa-combo__crackmix__s101": "f13e7f4f3fd8",
+  "main__dcma__crack500__s202": "716ff3e8b34b",
+  "main__dcma__crack500__s303": "df5f6a11c39f",
+  "main__hrsa-combo__crack500__s202": "dc8231dcc685",
+  "main__hrsa-combo__crack500__s303": "dd505a0eae62",
+  "main__dcma__deepcrack__s202": "4d0fcb5a3e35",
+  "main__dcma__deepcrack__s303": "5f25c2ccf0fe",
+  "main__hrsa-combo__deepcrack__s202": "adf2ecde9ae3",
+  "main__hrsa-combo__deepcrack__s303": "1e017dfb4091",
+  "main__unet__crack500__s202": "88b820b01f09",
+  "main__unet__crack500__s303": "ac361f443f8f",
+  "main__unet__deepcrack__s202": "d7e3230ee865",
+  "main__unet__deepcrack__s303": "04198f8c176c",
+  "main__hrsa__deepcrack__s202": "64d5eb1cd130",
+  "main__hrsa__deepcrack__s303": "d1646901e2cc",
+  "main__hrsa__crack500__s202": "6d71903a9ccf",
+  "main__hrsa__crack500__s303": "c6d2717f864c"
+ },
+ "scripts": {
+  "v3lib.py": "131f88c74461767e",
+  "models_v3.py": "e5461a3eec86c1c9",
+  "train_v3.py": "4eec90b6a8cbe8ab",
+  "eval_v3.py": "882a4cf535bb6990",
+  "queue_v3.py": "95454331db59fd59",
+  "plan_v3.py": "23cfd335c3ef09be"
+ },
+ "previous_amendments": {
+  "AMENDMENT_01.json": "3b1815d3b54a5b7da764ad3abef1730448dc610b83ab5e85359bafa4a77df268",
+  "AMENDMENT_02.json": "b042d932bb76de0c672538d5bbddabf85550458132705f99be813ad23260f2f0",
+  "AMENDMENT_03.json": "2ebb05c4c5ac7aa5b3512909b0621f35a44eb1b78ca521c8c8ca137082e41ce4"
+ },
+ "conf_key": "60d71235dfb3fec4",
+ "amended": [
+  "main__dcma__deepcrack__s202",
+  "main__dcma__deepcrack__s303"
+ ],
+ "deferred": [],
+ "reactivated": [
+  "main__dcma__crack500__s202",
+  "main__dcma__crack500__s303",
+  "main__dcma__deepcrack__s202",
+  "main__dcma__deepcrack__s303",
+  "main__hrsa__crack500__s202",
+  "main__hrsa__crack500__s303",
+  "main__hrsa__deepcrack__s202",
+  "main__hrsa__deepcrack__s303",
+  "main__unet__crack500__s202",
+  "main__unet__crack500__s303",
+  "main__unet__deepcrack__s202",
+  "main__unet__deepcrack__s303"
+ ],
+ "started_unchanged": [],
+ "added": [
+  "main__hrsa-combo__crack500__s202",
+  "main__hrsa-combo__crack500__s303",
+  "main__hrsa-combo__crackmix__s101",
+  "main__hrsa-combo__deepcrack__s202",
+  "main__hrsa-combo__deepcrack__s303"
+ ],
+ "reprioritised": [
+  "main__dcma__crack500__s202",
+  "main__dcma__crack500__s303",
+  "main__dcma__deepcrack__s202",
+  "main__dcma__deepcrack__s303",
+  "main__unet__crack500__s202",
+  "main__unet__crack500__s303",
+  "main__unet__deepcrack__s202",
+  "main__unet__deepcrack__s303"
+ ],
+ "restarted": []
+}

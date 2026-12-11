@@ -1,0 +1,5241 @@
+{
+ "src": "crack500",
+ "photos": [
+  {
+   "pid": "20160222_080933",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160222_080933.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160222_080933_mask.png",
+   "H": 2560,
+   "W": 1440,
+   "crack_px": 59442
+  },
+  {
+   "pid": "20160222_081839",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160222_081839.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160222_081839_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 44657
+  },
+  {
+   "pid": "20160222_114759",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160222_114759.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160222_114759_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 133556
+  },
+  {
+   "pid": "20160222_115305",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160222_115305.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160222_115305_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 40718
+  },
+  {
+   "pid": "20160222_163940",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160222_163940.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160222_163940_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 165334
+  },
+  {
+   "pid": "20160222_164000",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160222_164000.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160222_164000_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 160958
+  },
+  {
+   "pid": "20160222_164141",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160222_164141.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160222_164141_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 256626
+  },
+  {
+   "pid": "20160222_165951",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160222_165951.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160222_165951_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 79721
+  },
+  {
+   "pid": "20160225_114514",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160225_114514.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160225_114514_mask.png",
+   "H": 2560,
+   "W": 1440,
+   "crack_px": 194542
+  },
+  {
+   "pid": "20160225_114531",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160225_114531.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160225_114531_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 77089
+  },
+  {
+   "pid": "20160225_114535",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160225_114535.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160225_114535_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 99821
+  },
+  {
+   "pid": "20160302_155919",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160302_155919.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160302_155919_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 34740
+  },
+  {
+   "pid": "20160302_155925",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160302_155925.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160302_155925_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 49358
+  },
+  {
+   "pid": "20160302_160033",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160302_160033.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160302_160033_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 84355
+  },
+  {
+   "pid": "20160303_092627",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160303_092627.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160303_092627_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 27010
+  },
+  {
+   "pid": "20160303_092806",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160303_092806.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160303_092806_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 29227
+  },
+  {
+   "pid": "20160303_092839",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160303_092839.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160303_092839_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 65831
+  },
+  {
+   "pid": "20160303_093353",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160303_093353.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160303_093353_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 96530
+  },
+  {
+   "pid": "20160303_093400",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160303_093400.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160303_093400_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 81996
+  },
+  {
+   "pid": "20160303_093527",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160303_093527.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160303_093527_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 106250
+  },
+  {
+   "pid": "20160303_093537",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160303_093537.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160303_093537_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 98223
+  },
+  {
+   "pid": "20160306_103613",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160306_103613.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160306_103613_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 73705
+  },
+  {
+   "pid": "20160306_103632",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160306_103632.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160306_103632_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 30559
+  },
+  {
+   "pid": "20160306_103638",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160306_103638.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160306_103638_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 46376
+  },
+  {
+   "pid": "20160306_103657",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160306_103657.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160306_103657_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 70356
+  },
+  {
+   "pid": "20160306_103816",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160306_103816.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160306_103816_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 66610
+  },
+  {
+   "pid": "20160306_103830",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160306_103830.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160306_103830_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 74942
+  },
+  {
+   "pid": "20160306_103903",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160306_103903.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160306_103903_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 144401
+  },
+  {
+   "pid": "20160306_104456",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160306_104456.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160306_104456_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 112077
+  },
+  {
+   "pid": "20160307_143827",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_143827.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_143827_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 5539
+  },
+  {
+   "pid": "20160307_144150",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_144150.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_144150_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 78953
+  },
+  {
+   "pid": "20160307_144842",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_144842.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_144842_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 65957
+  },
+  {
+   "pid": "20160307_144916",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_144916.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_144916_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 59464
+  },
+  {
+   "pid": "20160307_162704",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_162704.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_162704_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 105955
+  },
+  {
+   "pid": "20160307_163342",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_163342.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_163342_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 40501
+  },
+  {
+   "pid": "20160307_163352",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_163352.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_163352_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 70366
+  },
+  {
+   "pid": "20160307_163537",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_163537.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_163537_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 47771
+  },
+  {
+   "pid": "20160307_163552",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_163552.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_163552_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 49097
+  },
+  {
+   "pid": "20160307_163613",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_163613.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_163613_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 51051
+  },
+  {
+   "pid": "20160307_163627",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_163627.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_163627_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 66063
+  },
+  {
+   "pid": "20160307_163641",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_163641.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_163641_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 40808
+  },
+  {
+   "pid": "20160307_164143",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_164143.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_164143_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 84317
+  },
+  {
+   "pid": "20160307_164214",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_164214.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_164214_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 156764
+  },
+  {
+   "pid": "20160307_164226",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_164226.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_164226_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 183409
+  },
+  {
+   "pid": "20160307_164301",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_164301.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_164301_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 174030
+  },
+  {
+   "pid": "20160307_164319",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_164319.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_164319_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 59635
+  },
+  {
+   "pid": "20160307_164334",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_164334.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_164334_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 63837
+  },
+  {
+   "pid": "20160307_164400",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_164400.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_164400_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 90931
+  },
+  {
+   "pid": "20160307_164517",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_164517.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160307_164517_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 29729
+  },
+  {
+   "pid": "20160308_072824",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_072824.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_072824_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 110752
+  },
+  {
+   "pid": "20160308_072921",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_072921.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_072921_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 94220
+  },
+  {
+   "pid": "20160308_072927",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_072927.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_072927_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 65678
+  },
+  {
+   "pid": "20160308_072944",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_072944.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_072944_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 117086
+  },
+  {
+   "pid": "20160308_072951",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_072951.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_072951_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 201182
+  },
+  {
+   "pid": "20160308_073245",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_073245.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_073245_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 155492
+  },
+  {
+   "pid": "20160308_073310",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_073310.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_073310_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 81507
+  },
+  {
+   "pid": "20160308_073406",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_073406.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_073406_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 101475
+  },
+  {
+   "pid": "20160308_073532",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_073532.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_073532_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 101158
+  },
+  {
+   "pid": "20160308_073736",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_073736.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_073736_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 87869
+  },
+  {
+   "pid": "20160308_074101",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_074101.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_074101_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 39155
+  },
+  {
+   "pid": "20160308_074134",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_074134.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_074134_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 246610
+  },
+  {
+   "pid": "20160308_074321",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_074321.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_074321_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 79482
+  },
+  {
+   "pid": "20160308_074330",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_074330.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_074330_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 87545
+  },
+  {
+   "pid": "20160308_155516",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_155516.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_155516_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 258253
+  },
+  {
+   "pid": "20160308_155537",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_155537.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_155537_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 53205
+  },
+  {
+   "pid": "20160308_155731",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_155731.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_155731_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 105450
+  },
+  {
+   "pid": "20160308_155737",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_155737.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_155737_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 118975
+  },
+  {
+   "pid": "20160308_155836",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_155836.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_155836_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 58063
+  },
+  {
+   "pid": "20160308_155847",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_155847.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_155847_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 64648
+  },
+  {
+   "pid": "20160308_160128",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_160128.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160308_160128_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 93201
+  },
+  {
+   "pid": "20160310_114418",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160310_114418.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160310_114418_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 96430
+  },
+  {
+   "pid": "20160310_114425",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160310_114425.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160310_114425_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 37294
+  },
+  {
+   "pid": "20160310_114429",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160310_114429.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160310_114429_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 23609
+  },
+  {
+   "pid": "20160310_114441",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160310_114441.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160310_114441_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 76506
+  },
+  {
+   "pid": "20160310_114459",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160310_114459.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160310_114459_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 29866
+  },
+  {
+   "pid": "20160310_114658",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160310_114658.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160310_114658_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 19807
+  },
+  {
+   "pid": "20160316_141736",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160316_141736.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160316_141736_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 65400
+  },
+  {
+   "pid": "20160316_142027",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160316_142027.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160316_142027_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 76221
+  },
+  {
+   "pid": "20160316_142031",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160316_142031.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160316_142031_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 30310
+  },
+  {
+   "pid": "20160316_142035",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160316_142035.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160316_142035_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 18201
+  },
+  {
+   "pid": "20160316_144230",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160316_144230.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160316_144230_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 161540
+  },
+  {
+   "pid": "20160316_144241",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160316_144241.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160316_144241_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 100520
+  },
+  {
+   "pid": "20160316_144431",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160316_144431.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160316_144431_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 228054
+  },
+  {
+   "pid": "20160318_084343",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160318_084343.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160318_084343_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 119090
+  },
+  {
+   "pid": "20160318_181712",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160318_181712.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160318_181712_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 39088
+  },
+  {
+   "pid": "20160321_183909",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160321_183909.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160321_183909_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 81454
+  },
+  {
+   "pid": "20160328_154334",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160328_154334.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160328_154334_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 122477
+  },
+  {
+   "pid": "20160328_154339",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160328_154339.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160328_154339_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 119364
+  },
+  {
+   "pid": "20160328_154352",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160328_154352.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160328_154352_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 145399
+  },
+  {
+   "pid": "20160328_154356",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160328_154356.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160328_154356_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 167346
+  },
+  {
+   "pid": "20160328_154429",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160328_154429.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160328_154429_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 150104
+  },
+  {
+   "pid": "20160328_154452",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160328_154452.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160328_154452_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 158746
+  },
+  {
+   "pid": "20160328_154454",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160328_154454.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160328_154454_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 164345
+  },
+  {
+   "pid": "20160328_154535",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160328_154535.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160328_154535_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 119300
+  },
+  {
+   "pid": "20160328_154540",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160328_154540.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160328_154540_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 137558
+  },
+  {
+   "pid": "20160329_093920",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_093920.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_093920_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 118519
+  },
+  {
+   "pid": "20160329_093924",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_093924.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_093924_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 136074
+  },
+  {
+   "pid": "20160329_094003",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_094003.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_094003_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 84023
+  },
+  {
+   "pid": "20160329_094006",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_094006.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_094006_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 113023
+  },
+  {
+   "pid": "20160329_094010",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_094010.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_094010_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 69110
+  },
+  {
+   "pid": "20160329_094016",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_094016.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_094016_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 152050
+  },
+  {
+   "pid": "20160329_094025",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_094025.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_094025_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 127521
+  },
+  {
+   "pid": "20160329_094055",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_094055.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_094055_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 74688
+  },
+  {
+   "pid": "20160329_094452",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_094452.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_094452_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 234139
+  },
+  {
+   "pid": "20160329_094459",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_094459.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_094459_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 200335
+  },
+  {
+   "pid": "20160329_094507",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_094507.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_094507_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 90728
+  },
+  {
+   "pid": "20160329_094512",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_094512.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_094512_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 155948
+  },
+  {
+   "pid": "20160329_094527",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_094527.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_094527_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 69196
+  },
+  {
+   "pid": "20160329_094632",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_094632.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_094632_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 61042
+  },
+  {
+   "pid": "20160329_101342",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_101342.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_101342_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 59038
+  },
+  {
+   "pid": "20160329_101347",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_101347.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_101347_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 67540
+  },
+  {
+   "pid": "20160329_101503",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_101503.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_101503_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 89840
+  },
+  {
+   "pid": "20160329_101507",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_101507.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_101507_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 72109
+  },
+  {
+   "pid": "20160329_101511",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_101511.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_101511_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 87095
+  },
+  {
+   "pid": "20160329_101514",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_101514.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_101514_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 88363
+  },
+  {
+   "pid": "20160329_101520",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_101520.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_101520_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 89411
+  },
+  {
+   "pid": "20160329_101524",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_101524.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_101524_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 83495
+  },
+  {
+   "pid": "20160329_103530",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_103530.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_103530_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 72722
+  },
+  {
+   "pid": "20160329_103609",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_103609.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_103609_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 82765
+  },
+  {
+   "pid": "20160329_103626",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_103626.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_103626_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 84975
+  },
+  {
+   "pid": "20160329_103800",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_103800.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_103800_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 73304
+  },
+  {
+   "pid": "20160329_103807",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_103807.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_103807_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 86754
+  },
+  {
+   "pid": "20160329_104024",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_104024.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_104024_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 119073
+  },
+  {
+   "pid": "20160329_104031",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_104031.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_104031_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 165327
+  },
+  {
+   "pid": "20160329_104035",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_104035.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_104035_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 186399
+  },
+  {
+   "pid": "20160329_104038",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_104038.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_104038_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 138046
+  },
+  {
+   "pid": "20160329_104100",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_104100.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_104100_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 146977
+  },
+  {
+   "pid": "20160329_104107",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_104107.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_104107_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 146891
+  },
+  {
+   "pid": "20160329_104111",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_104111.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_104111_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 126798
+  },
+  {
+   "pid": "20160329_104117",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_104117.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_104117_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 95214
+  },
+  {
+   "pid": "20160329_104120",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_104120.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_104120_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 86930
+  },
+  {
+   "pid": "20160329_104133",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_104133.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_104133_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 89516
+  },
+  {
+   "pid": "20160329_104152",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_104152.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_104152_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 118768
+  },
+  {
+   "pid": "20160329_104201",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_104201.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_104201_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 76931
+  },
+  {
+   "pid": "20160329_104205",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_104205.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_104205_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 88748
+  },
+  {
+   "pid": "20160329_111111",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_111111.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_111111_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 53090
+  },
+  {
+   "pid": "20160329_115529",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_115529.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_115529_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 232423
+  },
+  {
+   "pid": "20160329_115531",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_115531.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160329_115531_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 178633
+  },
+  {
+   "pid": "20160330_160938",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160330_160938.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160330_160938_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 49376
+  },
+  {
+   "pid": "20160330_160957",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160330_160957.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160330_160957_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 169386
+  },
+  {
+   "pid": "20160330_163725",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160330_163725.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160330_163725_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 65499
+  },
+  {
+   "pid": "20160330_163855",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160330_163855.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160330_163855_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 66014
+  },
+  {
+   "pid": "20160330_163941",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160330_163941.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160330_163941_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 47941
+  },
+  {
+   "pid": "20160330_163946",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160330_163946.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160330_163946_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 50550
+  },
+  {
+   "pid": "20160330_164743",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160330_164743.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160330_164743_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 129809
+  },
+  {
+   "pid": "20160330_164935",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160330_164935.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160330_164935_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 75746
+  },
+  {
+   "pid": "20160413_113422",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160413_113422.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160413_113422_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 45218
+  },
+  {
+   "pid": "20160415_191330",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160415_191330.jpg",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/20160415_191330_mask.png",
+   "H": 1440,
+   "W": 2560,
+   "crack_px": 100997
+  },
+  {
+   "pid": "IMG_1725",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_1725.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_1725_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 74578
+  },
+  {
+   "pid": "IMG_1729",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_1729.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_1729_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 298191
+  },
+  {
+   "pid": "IMG_1730",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_1730.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_1730_mask.png",
+   "H": 3180,
+   "W": 2448,
+   "crack_px": 134533
+  },
+  {
+   "pid": "IMG_1731",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_1731.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_1731_mask.png",
+   "H": 3168,
+   "W": 2448,
+   "crack_px": 96305
+  },
+  {
+   "pid": "IMG_1732",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_1732.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_1732_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 188053
+  },
+  {
+   "pid": "IMG_2740",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_2740.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_2740_mask.png",
+   "H": 1904,
+   "W": 2592,
+   "crack_px": 107414
+  },
+  {
+   "pid": "IMG_2906",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_2906.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_2906_mask.png",
+   "H": 1936,
+   "W": 2592,
+   "crack_px": 83750
+  },
+  {
+   "pid": "IMG_2907",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_2907.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_2907_mask.png",
+   "H": 1936,
+   "W": 2592,
+   "crack_px": 85032
+  },
+  {
+   "pid": "IMG_2908",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_2908.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_2908_mask.png",
+   "H": 1936,
+   "W": 2592,
+   "crack_px": 91521
+  },
+  {
+   "pid": "IMG_2909",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_2909.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_2909_mask.png",
+   "H": 1936,
+   "W": 2592,
+   "crack_px": 153601
+  },
+  {
+   "pid": "IMG_2910",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_2910.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_2910_mask.png",
+   "H": 1936,
+   "W": 2592,
+   "crack_px": 59004
+  },
+  {
+   "pid": "IMG_2911",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_2911.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_2911_mask.png",
+   "H": 1936,
+   "W": 2592,
+   "crack_px": 64997
+  },
+  {
+   "pid": "IMG_2912",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_2912.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_2912_mask.png",
+   "H": 1936,
+   "W": 2592,
+   "crack_px": 84274
+  },
+  {
+   "pid": "IMG_2913",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_2913.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_2913_mask.png",
+   "H": 1936,
+   "W": 2592,
+   "crack_px": 131448
+  },
+  {
+   "pid": "IMG_2915",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_2915.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_2915_mask.png",
+   "H": 1936,
+   "W": 2592,
+   "crack_px": 119067
+  },
+  {
+   "pid": "IMG_2927",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_2927.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_2927_mask.png",
+   "H": 1936,
+   "W": 2592,
+   "crack_px": 30982
+  },
+  {
+   "pid": "IMG_2928",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_2928.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_2928_mask.png",
+   "H": 1936,
+   "W": 2592,
+   "crack_px": 84153
+  },
+  {
+   "pid": "IMG_2939",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_2939.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_2939_mask.png",
+   "H": 1936,
+   "W": 2592,
+   "crack_px": 84803
+  },
+  {
+   "pid": "IMG_2944",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_2944.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_2944_mask.png",
+   "H": 1936,
+   "W": 2592,
+   "crack_px": 240288
+  },
+  {
+   "pid": "IMG_5746",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5746.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5746_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 93255
+  },
+  {
+   "pid": "IMG_5747",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5747.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5747_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 66438
+  },
+  {
+   "pid": "IMG_5749",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5749.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5749_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 184962
+  },
+  {
+   "pid": "IMG_5751",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5751.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5751_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 288084
+  },
+  {
+   "pid": "IMG_5752",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5752.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5752_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 41285
+  },
+  {
+   "pid": "IMG_5758",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5758.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5758_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 81980
+  },
+  {
+   "pid": "IMG_5759",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5759.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5759_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 65142
+  },
+  {
+   "pid": "IMG_5763",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5763.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5763_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 75838
+  },
+  {
+   "pid": "IMG_5764",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5764.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5764_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 356134
+  },
+  {
+   "pid": "IMG_5765",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5765.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5765_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 183515
+  },
+  {
+   "pid": "IMG_5766",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5766.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5766_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 250475
+  },
+  {
+   "pid": "IMG_5767",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5767.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5767_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 238322
+  },
+  {
+   "pid": "IMG_5774",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5774.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5774_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 70888
+  },
+  {
+   "pid": "IMG_5775",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5775.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5775_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 119777
+  },
+  {
+   "pid": "IMG_5776",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5776.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5776_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 196443
+  },
+  {
+   "pid": "IMG_5777",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5777.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5777_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 296268
+  },
+  {
+   "pid": "IMG_5778",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5778.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5778_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 149801
+  },
+  {
+   "pid": "IMG_5779",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5779.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5779_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 257176
+  },
+  {
+   "pid": "IMG_5780",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5780.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5780_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 100011
+  },
+  {
+   "pid": "IMG_5781",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5781.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5781_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 266698
+  },
+  {
+   "pid": "IMG_5782",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5782.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5782_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 216922
+  },
+  {
+   "pid": "IMG_5787",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5787.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5787_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 106163
+  },
+  {
+   "pid": "IMG_5788",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5788.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5788_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 120609
+  },
+  {
+   "pid": "IMG_5789",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5789.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5789_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 375117
+  },
+  {
+   "pid": "IMG_5791",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5791.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_5791_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 120444
+  },
+  {
+   "pid": "IMG_6179",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_6179.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_6179_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 129950
+  },
+  {
+   "pid": "IMG_6180",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_6180.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_6180_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 139277
+  },
+  {
+   "pid": "IMG_6181",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_6181.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_6181_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 151562
+  },
+  {
+   "pid": "IMG_6182",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_6182.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_6182_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 118243
+  },
+  {
+   "pid": "IMG_6183",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_6183.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_6183_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 134599
+  },
+  {
+   "pid": "IMG_6184",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_6184.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_6184_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 160117
+  },
+  {
+   "pid": "IMG_6186",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_6186.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_6186_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 77278
+  },
+  {
+   "pid": "IMG_6187",
+   "img": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_6187.JPG",
+   "gt": "/kaggle/input/datasets/pauldavid22/crack50020220509t090436z001/CRACK500/testdata/testdata/IMG_6187_mask.png",
+   "H": 2448,
+   "W": 3264,
+   "crack_px": 97386
+  }
+ ],
+ "n_test_crops": 725,
+ "check": {
+  "n_test_crops": 725,
+  "r00_names_equal": true,
+  "r00_missing": [],
+  "r00_extra": [],
+  "pixels_identical": true,
+  "crops_pixel_checked": 725
+ },
+ "crop_xy": [
+  [
+   "20160222_081839",
+   1344,
+   528
+  ],
+  [
+   "20160222_081839",
+   2016,
+   528
+  ],
+  [
+   "20160222_114759",
+   2016,
+   0
+  ],
+  [
+   "20160222_114759",
+   2016,
+   528
+  ],
+  [
+   "20160222_114759",
+   2016,
+   1056
+  ],
+  [
+   "20160222_163940",
+   0,
+   0
+  ],
+  [
+   "20160222_163940",
+   0,
+   528
+  ],
+  [
+   "20160222_163940",
+   0,
+   1056
+  ],
+  [
+   "20160222_163940",
+   672,
+   0
+  ],
+  [
+   "20160222_163940",
+   672,
+   528
+  ],
+  [
+   "20160222_163940",
+   672,
+   1056
+  ],
+  [
+   "20160222_164000",
+   0,
+   0
+  ],
+  [
+   "20160222_164000",
+   0,
+   528
+  ],
+  [
+   "20160222_164000",
+   1344,
+   0
+  ],
+  [
+   "20160222_164000",
+   1344,
+   528
+  ],
+  [
+   "20160222_164000",
+   1344,
+   1056
+  ],
+  [
+   "20160222_164000",
+   2016,
+   0
+  ],
+  [
+   "20160222_164141",
+   0,
+   0
+  ],
+  [
+   "20160222_164141",
+   0,
+   528
+  ],
+  [
+   "20160222_164141",
+   672,
+   0
+  ],
+  [
+   "20160222_164141",
+   672,
+   528
+  ],
+  [
+   "20160222_164141",
+   1344,
+   0
+  ],
+  [
+   "20160222_164141",
+   1344,
+   528
+  ],
+  [
+   "20160222_164141",
+   2016,
+   0
+  ],
+  [
+   "20160222_164141",
+   2016,
+   528
+  ],
+  [
+   "20160225_114514",
+   0,
+   870
+  ],
+  [
+   "20160225_114514",
+   0,
+   1306
+  ],
+  [
+   "20160225_114514",
+   896,
+   0
+  ],
+  [
+   "20160225_114514",
+   896,
+   435
+  ],
+  [
+   "20160225_114514",
+   896,
+   870
+  ],
+  [
+   "20160225_114514",
+   896,
+   1306
+  ],
+  [
+   "20160225_114514",
+   896,
+   1741
+  ],
+  [
+   "20160225_114531",
+   1344,
+   528
+  ],
+  [
+   "20160225_114535",
+   672,
+   528
+  ],
+  [
+   "20160225_114535",
+   1344,
+   0
+  ],
+  [
+   "20160225_114535",
+   1344,
+   528
+  ],
+  [
+   "20160302_160033",
+   0,
+   528
+  ],
+  [
+   "20160302_160033",
+   672,
+   528
+  ],
+  [
+   "20160302_160033",
+   1344,
+   528
+  ],
+  [
+   "20160302_160033",
+   2016,
+   528
+  ],
+  [
+   "20160303_092839",
+   1344,
+   528
+  ],
+  [
+   "20160303_093353",
+   672,
+   528
+  ],
+  [
+   "20160303_093353",
+   1344,
+   528
+  ],
+  [
+   "20160303_093353",
+   2016,
+   528
+  ],
+  [
+   "20160303_093400",
+   672,
+   0
+  ],
+  [
+   "20160303_093400",
+   672,
+   528
+  ],
+  [
+   "20160303_093400",
+   1344,
+   528
+  ],
+  [
+   "20160303_093400",
+   1344,
+   1056
+  ],
+  [
+   "20160303_093527",
+   672,
+   528
+  ],
+  [
+   "20160303_093527",
+   672,
+   1056
+  ],
+  [
+   "20160303_093527",
+   1344,
+   0
+  ],
+  [
+   "20160303_093527",
+   2016,
+   528
+  ],
+  [
+   "20160303_093537",
+   0,
+   0
+  ],
+  [
+   "20160303_093537",
+   672,
+   528
+  ],
+  [
+   "20160303_093537",
+   1344,
+   528
+  ],
+  [
+   "20160303_093537",
+   2016,
+   1056
+  ],
+  [
+   "20160306_103613",
+   0,
+   528
+  ],
+  [
+   "20160306_103613",
+   672,
+   528
+  ],
+  [
+   "20160306_103613",
+   1344,
+   528
+  ],
+  [
+   "20160306_103613",
+   2016,
+   528
+  ],
+  [
+   "20160306_103632",
+   672,
+   1056
+  ],
+  [
+   "20160306_103638",
+   672,
+   528
+  ],
+  [
+   "20160306_103816",
+   0,
+   528
+  ],
+  [
+   "20160306_103816",
+   672,
+   528
+  ],
+  [
+   "20160306_103816",
+   1344,
+   528
+  ],
+  [
+   "20160306_103830",
+   672,
+   0
+  ],
+  [
+   "20160306_103830",
+   672,
+   528
+  ],
+  [
+   "20160306_103830",
+   1344,
+   528
+  ],
+  [
+   "20160306_103903",
+   672,
+   528
+  ],
+  [
+   "20160306_103903",
+   1344,
+   528
+  ],
+  [
+   "20160306_103903",
+   2016,
+   528
+  ],
+  [
+   "20160306_104456",
+   672,
+   528
+  ],
+  [
+   "20160306_104456",
+   2016,
+   528
+  ],
+  [
+   "20160307_144150",
+   1344,
+   528
+  ],
+  [
+   "20160307_144150",
+   2016,
+   528
+  ],
+  [
+   "20160307_144842",
+   1344,
+   0
+  ],
+  [
+   "20160307_144916",
+   0,
+   528
+  ],
+  [
+   "20160307_144916",
+   672,
+   528
+  ],
+  [
+   "20160307_162704",
+   0,
+   528
+  ],
+  [
+   "20160307_162704",
+   672,
+   528
+  ],
+  [
+   "20160307_162704",
+   1344,
+   528
+  ],
+  [
+   "20160307_163342",
+   1344,
+   0
+  ],
+  [
+   "20160307_163352",
+   672,
+   528
+  ],
+  [
+   "20160307_163352",
+   672,
+   1056
+  ],
+  [
+   "20160307_163537",
+   1344,
+   528
+  ],
+  [
+   "20160307_163613",
+   0,
+   528
+  ],
+  [
+   "20160307_163613",
+   672,
+   528
+  ],
+  [
+   "20160307_163613",
+   1344,
+   528
+  ],
+  [
+   "20160307_163627",
+   672,
+   528
+  ],
+  [
+   "20160307_163627",
+   1344,
+   528
+  ],
+  [
+   "20160307_163641",
+   0,
+   528
+  ],
+  [
+   "20160307_164143",
+   672,
+   1056
+  ],
+  [
+   "20160307_164143",
+   1344,
+   528
+  ],
+  [
+   "20160307_164143",
+   1344,
+   1056
+  ],
+  [
+   "20160307_164214",
+   0,
+   528
+  ],
+  [
+   "20160307_164214",
+   672,
+   528
+  ],
+  [
+   "20160307_164214",
+   1344,
+   0
+  ],
+  [
+   "20160307_164214",
+   1344,
+   528
+  ],
+  [
+   "20160307_164214",
+   1344,
+   1056
+  ],
+  [
+   "20160307_164226",
+   0,
+   0
+  ],
+  [
+   "20160307_164226",
+   672,
+   528
+  ],
+  [
+   "20160307_164226",
+   672,
+   1056
+  ],
+  [
+   "20160307_164226",
+   1344,
+   528
+  ],
+  [
+   "20160307_164226",
+   2016,
+   528
+  ],
+  [
+   "20160307_164301",
+   0,
+   0
+  ],
+  [
+   "20160307_164301",
+   672,
+   528
+  ],
+  [
+   "20160307_164301",
+   1344,
+   528
+  ],
+  [
+   "20160307_164301",
+   1344,
+   1056
+  ],
+  [
+   "20160307_164301",
+   2016,
+   528
+  ],
+  [
+   "20160307_164319",
+   672,
+   528
+  ],
+  [
+   "20160307_164319",
+   1344,
+   528
+  ],
+  [
+   "20160307_164334",
+   2016,
+   0
+  ],
+  [
+   "20160307_164400",
+   672,
+   0
+  ],
+  [
+   "20160307_164400",
+   672,
+   528
+  ],
+  [
+   "20160307_164400",
+   672,
+   1056
+  ],
+  [
+   "20160307_164400",
+   1344,
+   0
+  ],
+  [
+   "20160308_072824",
+   672,
+   528
+  ],
+  [
+   "20160308_072824",
+   672,
+   1056
+  ],
+  [
+   "20160308_072824",
+   1344,
+   528
+  ],
+  [
+   "20160308_072921",
+   672,
+   0
+  ],
+  [
+   "20160308_072921",
+   672,
+   1056
+  ],
+  [
+   "20160308_072921",
+   1344,
+   0
+  ],
+  [
+   "20160308_072927",
+   672,
+   0
+  ],
+  [
+   "20160308_072944",
+   672,
+   528
+  ],
+  [
+   "20160308_072944",
+   672,
+   1056
+  ],
+  [
+   "20160308_072944",
+   1344,
+   528
+  ],
+  [
+   "20160308_072944",
+   2016,
+   0
+  ],
+  [
+   "20160308_072951",
+   0,
+   1056
+  ],
+  [
+   "20160308_072951",
+   672,
+   0
+  ],
+  [
+   "20160308_072951",
+   2016,
+   528
+  ],
+  [
+   "20160308_073245",
+   0,
+   1056
+  ],
+  [
+   "20160308_073310",
+   0,
+   1056
+  ],
+  [
+   "20160308_073310",
+   672,
+   528
+  ],
+  [
+   "20160308_073310",
+   1344,
+   528
+  ],
+  [
+   "20160308_073406",
+   0,
+   528
+  ],
+  [
+   "20160308_073406",
+   672,
+   528
+  ],
+  [
+   "20160308_073532",
+   0,
+   528
+  ],
+  [
+   "20160308_073532",
+   672,
+   528
+  ],
+  [
+   "20160308_073532",
+   1344,
+   528
+  ],
+  [
+   "20160308_073532",
+   2016,
+   1056
+  ],
+  [
+   "20160308_073736",
+   2016,
+   528
+  ],
+  [
+   "20160308_074134",
+   0,
+   528
+  ],
+  [
+   "20160308_074134",
+   672,
+   528
+  ],
+  [
+   "20160308_074134",
+   1344,
+   0
+  ],
+  [
+   "20160308_074134",
+   1344,
+   528
+  ],
+  [
+   "20160308_074134",
+   2016,
+   528
+  ],
+  [
+   "20160308_074134",
+   2016,
+   1056
+  ],
+  [
+   "20160308_074321",
+   672,
+   528
+  ],
+  [
+   "20160308_074321",
+   1344,
+   528
+  ],
+  [
+   "20160308_074321",
+   2016,
+   528
+  ],
+  [
+   "20160308_074330",
+   0,
+   528
+  ],
+  [
+   "20160308_074330",
+   672,
+   528
+  ],
+  [
+   "20160308_074330",
+   1344,
+   528
+  ],
+  [
+   "20160308_074330",
+   2016,
+   528
+  ],
+  [
+   "20160308_155516",
+   0,
+   0
+  ],
+  [
+   "20160308_155516",
+   0,
+   1056
+  ],
+  [
+   "20160308_155516",
+   672,
+   0
+  ],
+  [
+   "20160308_155516",
+   672,
+   528
+  ],
+  [
+   "20160308_155516",
+   1344,
+   528
+  ],
+  [
+   "20160308_155516",
+   1344,
+   1056
+  ],
+  [
+   "20160308_155516",
+   2016,
+   528
+  ],
+  [
+   "20160308_155537",
+   672,
+   528
+  ],
+  [
+   "20160308_155537",
+   2016,
+   528
+  ],
+  [
+   "20160308_155731",
+   672,
+   0
+  ],
+  [
+   "20160308_155731",
+   672,
+   1056
+  ],
+  [
+   "20160308_155731",
+   1344,
+   0
+  ],
+  [
+   "20160308_155731",
+   1344,
+   528
+  ],
+  [
+   "20160308_155737",
+   0,
+   0
+  ],
+  [
+   "20160308_155737",
+   0,
+   1056
+  ],
+  [
+   "20160308_155737",
+   672,
+   0
+  ],
+  [
+   "20160308_155737",
+   1344,
+   0
+  ],
+  [
+   "20160308_155737",
+   2016,
+   0
+  ],
+  [
+   "20160308_155737",
+   2016,
+   1056
+  ],
+  [
+   "20160308_155836",
+   0,
+   528
+  ],
+  [
+   "20160308_155836",
+   672,
+   528
+  ],
+  [
+   "20160308_155836",
+   1344,
+   528
+  ],
+  [
+   "20160308_155847",
+   1344,
+   528
+  ],
+  [
+   "20160308_160128",
+   2016,
+   0
+  ],
+  [
+   "20160310_114418",
+   672,
+   528
+  ],
+  [
+   "20160310_114418",
+   672,
+   1056
+  ],
+  [
+   "20160310_114425",
+   672,
+   0
+  ],
+  [
+   "20160310_114425",
+   1344,
+   1056
+  ],
+  [
+   "20160310_114441",
+   672,
+   0
+  ],
+  [
+   "20160310_114441",
+   672,
+   528
+  ],
+  [
+   "20160310_114441",
+   672,
+   1056
+  ],
+  [
+   "20160316_142027",
+   0,
+   528
+  ],
+  [
+   "20160316_142027",
+   672,
+   528
+  ],
+  [
+   "20160316_142027",
+   1344,
+   528
+  ],
+  [
+   "20160316_144230",
+   0,
+   0
+  ],
+  [
+   "20160316_144230",
+   672,
+   0
+  ],
+  [
+   "20160316_144230",
+   1344,
+   0
+  ],
+  [
+   "20160316_144230",
+   1344,
+   528
+  ],
+  [
+   "20160316_144230",
+   1344,
+   1056
+  ],
+  [
+   "20160316_144230",
+   2016,
+   0
+  ],
+  [
+   "20160316_144241",
+   0,
+   1056
+  ],
+  [
+   "20160316_144241",
+   672,
+   528
+  ],
+  [
+   "20160316_144241",
+   1344,
+   528
+  ],
+  [
+   "20160316_144241",
+   2016,
+   1056
+  ],
+  [
+   "20160316_144431",
+   0,
+   0
+  ],
+  [
+   "20160316_144431",
+   672,
+   528
+  ],
+  [
+   "20160316_144431",
+   672,
+   1056
+  ],
+  [
+   "20160316_144431",
+   1344,
+   528
+  ],
+  [
+   "20160316_144431",
+   2016,
+   0
+  ],
+  [
+   "20160316_144431",
+   2016,
+   1056
+  ],
+  [
+   "20160318_084343",
+   672,
+   528
+  ],
+  [
+   "20160318_084343",
+   1344,
+   528
+  ],
+  [
+   "20160318_084343",
+   2016,
+   528
+  ],
+  [
+   "20160321_183909",
+   0,
+   528
+  ],
+  [
+   "20160321_183909",
+   672,
+   528
+  ],
+  [
+   "20160321_183909",
+   1344,
+   528
+  ],
+  [
+   "20160321_183909",
+   2016,
+   528
+  ],
+  [
+   "20160328_154334",
+   1344,
+   528
+  ],
+  [
+   "20160328_154334",
+   2016,
+   528
+  ],
+  [
+   "20160328_154339",
+   0,
+   528
+  ],
+  [
+   "20160328_154339",
+   672,
+   528
+  ],
+  [
+   "20160328_154339",
+   1344,
+   528
+  ],
+  [
+   "20160328_154339",
+   2016,
+   528
+  ],
+  [
+   "20160328_154339",
+   2016,
+   1056
+  ],
+  [
+   "20160328_154352",
+   0,
+   0
+  ],
+  [
+   "20160328_154352",
+   1344,
+   528
+  ],
+  [
+   "20160328_154352",
+   1344,
+   1056
+  ],
+  [
+   "20160328_154352",
+   2016,
+   528
+  ],
+  [
+   "20160328_154356",
+   0,
+   1056
+  ],
+  [
+   "20160328_154356",
+   672,
+   0
+  ],
+  [
+   "20160328_154356",
+   672,
+   1056
+  ],
+  [
+   "20160328_154356",
+   1344,
+   528
+  ],
+  [
+   "20160328_154356",
+   2016,
+   528
+  ],
+  [
+   "20160328_154429",
+   0,
+   0
+  ],
+  [
+   "20160328_154429",
+   672,
+   528
+  ],
+  [
+   "20160328_154429",
+   1344,
+   528
+  ],
+  [
+   "20160328_154452",
+   0,
+   528
+  ],
+  [
+   "20160328_154452",
+   672,
+   528
+  ],
+  [
+   "20160328_154452",
+   1344,
+   528
+  ],
+  [
+   "20160328_154452",
+   2016,
+   528
+  ],
+  [
+   "20160328_154454",
+   0,
+   528
+  ],
+  [
+   "20160328_154454",
+   672,
+   528
+  ],
+  [
+   "20160328_154454",
+   1344,
+   528
+  ],
+  [
+   "20160328_154454",
+   2016,
+   528
+  ],
+  [
+   "20160328_154535",
+   0,
+   528
+  ],
+  [
+   "20160328_154535",
+   672,
+   528
+  ],
+  [
+   "20160328_154535",
+   1344,
+   528
+  ],
+  [
+   "20160328_154535",
+   2016,
+   528
+  ],
+  [
+   "20160328_154540",
+   0,
+   528
+  ],
+  [
+   "20160328_154540",
+   1344,
+   528
+  ],
+  [
+   "20160329_093920",
+   0,
+   528
+  ],
+  [
+   "20160329_093920",
+   672,
+   528
+  ],
+  [
+   "20160329_093920",
+   1344,
+   528
+  ],
+  [
+   "20160329_093920",
+   2016,
+   528
+  ],
+  [
+   "20160329_093924",
+   0,
+   528
+  ],
+  [
+   "20160329_093924",
+   1344,
+   528
+  ],
+  [
+   "20160329_093924",
+   2016,
+   528
+  ],
+  [
+   "20160329_094003",
+   0,
+   528
+  ],
+  [
+   "20160329_094003",
+   672,
+   528
+  ],
+  [
+   "20160329_094003",
+   2016,
+   528
+  ],
+  [
+   "20160329_094006",
+   0,
+   528
+  ],
+  [
+   "20160329_094006",
+   672,
+   528
+  ],
+  [
+   "20160329_094006",
+   1344,
+   528
+  ],
+  [
+   "20160329_094006",
+   2016,
+   528
+  ],
+  [
+   "20160329_094010",
+   0,
+   528
+  ],
+  [
+   "20160329_094010",
+   672,
+   528
+  ],
+  [
+   "20160329_094010",
+   1344,
+   528
+  ],
+  [
+   "20160329_094010",
+   2016,
+   528
+  ],
+  [
+   "20160329_094016",
+   0,
+   528
+  ],
+  [
+   "20160329_094016",
+   672,
+   528
+  ],
+  [
+   "20160329_094016",
+   1344,
+   528
+  ],
+  [
+   "20160329_094016",
+   2016,
+   528
+  ],
+  [
+   "20160329_094025",
+   672,
+   528
+  ],
+  [
+   "20160329_094025",
+   1344,
+   528
+  ],
+  [
+   "20160329_094025",
+   2016,
+   528
+  ],
+  [
+   "20160329_094055",
+   0,
+   528
+  ],
+  [
+   "20160329_094055",
+   672,
+   528
+  ],
+  [
+   "20160329_094055",
+   1344,
+   528
+  ],
+  [
+   "20160329_094452",
+   0,
+   1056
+  ],
+  [
+   "20160329_094452",
+   672,
+   528
+  ],
+  [
+   "20160329_094452",
+   1344,
+   0
+  ],
+  [
+   "20160329_094452",
+   1344,
+   528
+  ],
+  [
+   "20160329_094452",
+   2016,
+   1056
+  ],
+  [
+   "20160329_094459",
+   0,
+   1056
+  ],
+  [
+   "20160329_094459",
+   672,
+   528
+  ],
+  [
+   "20160329_094459",
+   1344,
+   0
+  ],
+  [
+   "20160329_094459",
+   1344,
+   528
+  ],
+  [
+   "20160329_094459",
+   2016,
+   528
+  ],
+  [
+   "20160329_094507",
+   0,
+   528
+  ],
+  [
+   "20160329_094507",
+   672,
+   528
+  ],
+  [
+   "20160329_094507",
+   1344,
+   528
+  ],
+  [
+   "20160329_094507",
+   2016,
+   528
+  ],
+  [
+   "20160329_094512",
+   672,
+   0
+  ],
+  [
+   "20160329_094512",
+   672,
+   528
+  ],
+  [
+   "20160329_094512",
+   1344,
+   528
+  ],
+  [
+   "20160329_094512",
+   1344,
+   1056
+  ],
+  [
+   "20160329_094512",
+   2016,
+   528
+  ],
+  [
+   "20160329_094527",
+   0,
+   528
+  ],
+  [
+   "20160329_094527",
+   1344,
+   528
+  ],
+  [
+   "20160329_094527",
+   2016,
+   528
+  ],
+  [
+   "20160329_094632",
+   1344,
+   528
+  ],
+  [
+   "20160329_094632",
+   2016,
+   528
+  ],
+  [
+   "20160329_101342",
+   0,
+   528
+  ],
+  [
+   "20160329_101342",
+   1344,
+   528
+  ],
+  [
+   "20160329_101347",
+   672,
+   528
+  ],
+  [
+   "20160329_101347",
+   2016,
+   528
+  ],
+  [
+   "20160329_101503",
+   0,
+   528
+  ],
+  [
+   "20160329_101503",
+   1344,
+   528
+  ],
+  [
+   "20160329_101503",
+   2016,
+   0
+  ],
+  [
+   "20160329_101507",
+   2016,
+   528
+  ],
+  [
+   "20160329_101511",
+   0,
+   528
+  ],
+  [
+   "20160329_101511",
+   672,
+   528
+  ],
+  [
+   "20160329_101511",
+   1344,
+   528
+  ],
+  [
+   "20160329_101514",
+   0,
+   528
+  ],
+  [
+   "20160329_101514",
+   672,
+   528
+  ],
+  [
+   "20160329_101514",
+   1344,
+   528
+  ],
+  [
+   "20160329_101514",
+   2016,
+   528
+  ],
+  [
+   "20160329_101520",
+   0,
+   528
+  ],
+  [
+   "20160329_101520",
+   672,
+   528
+  ],
+  [
+   "20160329_101520",
+   1344,
+   528
+  ],
+  [
+   "20160329_101520",
+   2016,
+   528
+  ],
+  [
+   "20160329_101524",
+   0,
+   528
+  ],
+  [
+   "20160329_101524",
+   672,
+   528
+  ],
+  [
+   "20160329_101524",
+   2016,
+   528
+  ],
+  [
+   "20160329_103530",
+   1344,
+   528
+  ],
+  [
+   "20160329_103530",
+   2016,
+   0
+  ],
+  [
+   "20160329_103530",
+   2016,
+   528
+  ],
+  [
+   "20160329_103609",
+   0,
+   528
+  ],
+  [
+   "20160329_103609",
+   672,
+   528
+  ],
+  [
+   "20160329_103609",
+   1344,
+   528
+  ],
+  [
+   "20160329_103626",
+   672,
+   528
+  ],
+  [
+   "20160329_103626",
+   1344,
+   528
+  ],
+  [
+   "20160329_103800",
+   0,
+   528
+  ],
+  [
+   "20160329_103800",
+   1344,
+   528
+  ],
+  [
+   "20160329_103800",
+   2016,
+   528
+  ],
+  [
+   "20160329_103807",
+   0,
+   528
+  ],
+  [
+   "20160329_103807",
+   1344,
+   528
+  ],
+  [
+   "20160329_104024",
+   0,
+   0
+  ],
+  [
+   "20160329_104024",
+   1344,
+   528
+  ],
+  [
+   "20160329_104024",
+   2016,
+   0
+  ],
+  [
+   "20160329_104031",
+   672,
+   0
+  ],
+  [
+   "20160329_104031",
+   672,
+   528
+  ],
+  [
+   "20160329_104031",
+   672,
+   1056
+  ],
+  [
+   "20160329_104031",
+   1344,
+   528
+  ],
+  [
+   "20160329_104031",
+   2016,
+   528
+  ],
+  [
+   "20160329_104035",
+   0,
+   0
+  ],
+  [
+   "20160329_104035",
+   672,
+   528
+  ],
+  [
+   "20160329_104035",
+   1344,
+   528
+  ],
+  [
+   "20160329_104035",
+   1344,
+   1056
+  ],
+  [
+   "20160329_104035",
+   2016,
+   528
+  ],
+  [
+   "20160329_104038",
+   0,
+   528
+  ],
+  [
+   "20160329_104038",
+   672,
+   528
+  ],
+  [
+   "20160329_104038",
+   1344,
+   528
+  ],
+  [
+   "20160329_104038",
+   2016,
+   528
+  ],
+  [
+   "20160329_104100",
+   0,
+   528
+  ],
+  [
+   "20160329_104100",
+   672,
+   528
+  ],
+  [
+   "20160329_104100",
+   1344,
+   528
+  ],
+  [
+   "20160329_104100",
+   2016,
+   528
+  ],
+  [
+   "20160329_104107",
+   0,
+   0
+  ],
+  [
+   "20160329_104107",
+   0,
+   528
+  ],
+  [
+   "20160329_104107",
+   0,
+   1056
+  ],
+  [
+   "20160329_104107",
+   672,
+   0
+  ],
+  [
+   "20160329_104107",
+   1344,
+   0
+  ],
+  [
+   "20160329_104107",
+   2016,
+   528
+  ],
+  [
+   "20160329_104111",
+   0,
+   528
+  ],
+  [
+   "20160329_104111",
+   1344,
+   528
+  ],
+  [
+   "20160329_104111",
+   1344,
+   1056
+  ],
+  [
+   "20160329_104111",
+   2016,
+   528
+  ],
+  [
+   "20160329_104117",
+   672,
+   528
+  ],
+  [
+   "20160329_104117",
+   1344,
+   528
+  ],
+  [
+   "20160329_104117",
+   2016,
+   528
+  ],
+  [
+   "20160329_104120",
+   0,
+   528
+  ],
+  [
+   "20160329_104120",
+   672,
+   528
+  ],
+  [
+   "20160329_104120",
+   1344,
+   528
+  ],
+  [
+   "20160329_104133",
+   0,
+   528
+  ],
+  [
+   "20160329_104133",
+   672,
+   528
+  ],
+  [
+   "20160329_104133",
+   1344,
+   528
+  ],
+  [
+   "20160329_104133",
+   2016,
+   528
+  ],
+  [
+   "20160329_104152",
+   0,
+   528
+  ],
+  [
+   "20160329_104152",
+   672,
+   528
+  ],
+  [
+   "20160329_104152",
+   2016,
+   528
+  ],
+  [
+   "20160329_104201",
+   0,
+   528
+  ],
+  [
+   "20160329_104201",
+   672,
+   528
+  ],
+  [
+   "20160329_104201",
+   1344,
+   528
+  ],
+  [
+   "20160329_104201",
+   2016,
+   528
+  ],
+  [
+   "20160329_104205",
+   0,
+   528
+  ],
+  [
+   "20160329_104205",
+   672,
+   528
+  ],
+  [
+   "20160329_104205",
+   1344,
+   528
+  ],
+  [
+   "20160329_104205",
+   2016,
+   528
+  ],
+  [
+   "20160329_111111",
+   672,
+   528
+  ],
+  [
+   "20160329_111111",
+   1344,
+   528
+  ],
+  [
+   "20160329_115529",
+   672,
+   528
+  ],
+  [
+   "20160329_115529",
+   1344,
+   528
+  ],
+  [
+   "20160329_115529",
+   1344,
+   1056
+  ],
+  [
+   "20160329_115529",
+   2016,
+   528
+  ],
+  [
+   "20160329_115529",
+   2016,
+   1056
+  ],
+  [
+   "20160329_115531",
+   672,
+   528
+  ],
+  [
+   "20160329_115531",
+   1344,
+   0
+  ],
+  [
+   "20160329_115531",
+   2016,
+   528
+  ],
+  [
+   "20160330_160938",
+   0,
+   528
+  ],
+  [
+   "20160330_160938",
+   672,
+   528
+  ],
+  [
+   "20160330_160957",
+   0,
+   0
+  ],
+  [
+   "20160330_160957",
+   0,
+   528
+  ],
+  [
+   "20160330_160957",
+   672,
+   0
+  ],
+  [
+   "20160330_160957",
+   672,
+   528
+  ],
+  [
+   "20160330_160957",
+   1344,
+   528
+  ],
+  [
+   "20160330_160957",
+   1344,
+   1056
+  ],
+  [
+   "20160330_160957",
+   2016,
+   528
+  ],
+  [
+   "20160330_160957",
+   2016,
+   1056
+  ],
+  [
+   "20160330_163725",
+   1344,
+   528
+  ],
+  [
+   "20160330_163855",
+   672,
+   0
+  ],
+  [
+   "20160330_163855",
+   672,
+   528
+  ],
+  [
+   "20160330_163941",
+   672,
+   528
+  ],
+  [
+   "20160330_163941",
+   1344,
+   528
+  ],
+  [
+   "20160330_163946",
+   1344,
+   528
+  ],
+  [
+   "20160330_163946",
+   2016,
+   528
+  ],
+  [
+   "20160330_164743",
+   0,
+   528
+  ],
+  [
+   "20160330_164743",
+   672,
+   528
+  ],
+  [
+   "20160330_164743",
+   1344,
+   528
+  ],
+  [
+   "20160330_164743",
+   2016,
+   528
+  ],
+  [
+   "20160330_164935",
+   1344,
+   528
+  ],
+  [
+   "20160330_164935",
+   2016,
+   1056
+  ],
+  [
+   "20160413_113422",
+   0,
+   0
+  ],
+  [
+   "20160413_113422",
+   1344,
+   528
+  ],
+  [
+   "20160415_191330",
+   0,
+   528
+  ],
+  [
+   "20160415_191330",
+   672,
+   528
+  ],
+  [
+   "20160415_191330",
+   1344,
+   528
+  ],
+  [
+   "20160415_191330",
+   2016,
+   528
+  ],
+  [
+   "IMG_1725",
+   544,
+   1238
+  ],
+  [
+   "IMG_1725",
+   1088,
+   1238
+  ],
+  [
+   "IMG_1725",
+   1632,
+   826
+  ],
+  [
+   "IMG_1729",
+   0,
+   1238
+  ],
+  [
+   "IMG_1729",
+   0,
+   1651
+  ],
+  [
+   "IMG_1729",
+   544,
+   1238
+  ],
+  [
+   "IMG_1729",
+   544,
+   2064
+  ],
+  [
+   "IMG_1729",
+   1088,
+   826
+  ],
+  [
+   "IMG_1729",
+   1088,
+   1651
+  ],
+  [
+   "IMG_1729",
+   1088,
+   2064
+  ],
+  [
+   "IMG_1729",
+   1632,
+   0
+  ],
+  [
+   "IMG_1729",
+   1632,
+   413
+  ],
+  [
+   "IMG_1729",
+   2176,
+   826
+  ],
+  [
+   "IMG_1729",
+   2176,
+   1238
+  ],
+  [
+   "IMG_1729",
+   2720,
+   1238
+  ],
+  [
+   "IMG_1730",
+   0,
+   1198
+  ],
+  [
+   "IMG_1730",
+   635,
+   1598
+  ],
+  [
+   "IMG_1730",
+   1269,
+   1997
+  ],
+  [
+   "IMG_1730",
+   1904,
+   1997
+  ],
+  [
+   "IMG_1731",
+   635,
+   1989
+  ],
+  [
+   "IMG_1731",
+   1269,
+   2386
+  ],
+  [
+   "IMG_1731",
+   1269,
+   2784
+  ],
+  [
+   "IMG_1732",
+   0,
+   1238
+  ],
+  [
+   "IMG_1732",
+   544,
+   1238
+  ],
+  [
+   "IMG_1732",
+   1088,
+   1238
+  ],
+  [
+   "IMG_1732",
+   1632,
+   826
+  ],
+  [
+   "IMG_1732",
+   1632,
+   1651
+  ],
+  [
+   "IMG_1732",
+   2176,
+   826
+  ],
+  [
+   "IMG_1732",
+   2720,
+   826
+  ],
+  [
+   "IMG_2740",
+   683,
+   507
+  ],
+  [
+   "IMG_2740",
+   683,
+   1520
+  ],
+  [
+   "IMG_2906",
+   0,
+   776
+  ],
+  [
+   "IMG_2906",
+   683,
+   776
+  ],
+  [
+   "IMG_2907",
+   683,
+   776
+  ],
+  [
+   "IMG_2907",
+   1365,
+   776
+  ],
+  [
+   "IMG_2907",
+   2048,
+   776
+  ],
+  [
+   "IMG_2908",
+   0,
+   776
+  ],
+  [
+   "IMG_2908",
+   683,
+   776
+  ],
+  [
+   "IMG_2908",
+   1365,
+   776
+  ],
+  [
+   "IMG_2908",
+   2048,
+   388
+  ],
+  [
+   "IMG_2909",
+   0,
+   388
+  ],
+  [
+   "IMG_2909",
+   683,
+   776
+  ],
+  [
+   "IMG_2909",
+   1365,
+   1164
+  ],
+  [
+   "IMG_2909",
+   2048,
+   776
+  ],
+  [
+   "IMG_2909",
+   2048,
+   1164
+  ],
+  [
+   "IMG_2910",
+   0,
+   776
+  ],
+  [
+   "IMG_2910",
+   683,
+   776
+  ],
+  [
+   "IMG_2910",
+   1365,
+   776
+  ],
+  [
+   "IMG_2910",
+   2048,
+   776
+  ],
+  [
+   "IMG_2911",
+   0,
+   776
+  ],
+  [
+   "IMG_2911",
+   683,
+   776
+  ],
+  [
+   "IMG_2911",
+   2048,
+   776
+  ],
+  [
+   "IMG_2912",
+   683,
+   776
+  ],
+  [
+   "IMG_2912",
+   1365,
+   776
+  ],
+  [
+   "IMG_2912",
+   2048,
+   776
+  ],
+  [
+   "IMG_2913",
+   0,
+   388
+  ],
+  [
+   "IMG_2913",
+   683,
+   388
+  ],
+  [
+   "IMG_2913",
+   1365,
+   388
+  ],
+  [
+   "IMG_2915",
+   0,
+   776
+  ],
+  [
+   "IMG_2915",
+   683,
+   776
+  ],
+  [
+   "IMG_2915",
+   1365,
+   1164
+  ],
+  [
+   "IMG_2915",
+   2048,
+   1164
+  ],
+  [
+   "IMG_2927",
+   0,
+   388
+  ],
+  [
+   "IMG_2928",
+   0,
+   776
+  ],
+  [
+   "IMG_2928",
+   683,
+   776
+  ],
+  [
+   "IMG_2928",
+   1365,
+   776
+  ],
+  [
+   "IMG_2928",
+   2048,
+   776
+  ],
+  [
+   "IMG_2939",
+   0,
+   776
+  ],
+  [
+   "IMG_2939",
+   1365,
+   776
+  ],
+  [
+   "IMG_2939",
+   2048,
+   776
+  ],
+  [
+   "IMG_2944",
+   0,
+   776
+  ],
+  [
+   "IMG_2944",
+   683,
+   776
+  ],
+  [
+   "IMG_2944",
+   1365,
+   388
+  ],
+  [
+   "IMG_2944",
+   1365,
+   776
+  ],
+  [
+   "IMG_2944",
+   1365,
+   1552
+  ],
+  [
+   "IMG_2944",
+   2048,
+   388
+  ],
+  [
+   "IMG_5746",
+   0,
+   1238
+  ],
+  [
+   "IMG_5746",
+   1088,
+   826
+  ],
+  [
+   "IMG_5746",
+   1632,
+   826
+  ],
+  [
+   "IMG_5746",
+   2176,
+   826
+  ],
+  [
+   "IMG_5746",
+   2720,
+   1238
+  ],
+  [
+   "IMG_5747",
+   0,
+   826
+  ],
+  [
+   "IMG_5747",
+   544,
+   826
+  ],
+  [
+   "IMG_5749",
+   0,
+   1651
+  ],
+  [
+   "IMG_5749",
+   544,
+   1238
+  ],
+  [
+   "IMG_5749",
+   1088,
+   826
+  ],
+  [
+   "IMG_5749",
+   1088,
+   1238
+  ],
+  [
+   "IMG_5749",
+   1632,
+   413
+  ],
+  [
+   "IMG_5749",
+   1632,
+   826
+  ],
+  [
+   "IMG_5749",
+   2176,
+   413
+  ],
+  [
+   "IMG_5749",
+   2720,
+   0
+  ],
+  [
+   "IMG_5751",
+   0,
+   1651
+  ],
+  [
+   "IMG_5751",
+   0,
+   2064
+  ],
+  [
+   "IMG_5751",
+   544,
+   1238
+  ],
+  [
+   "IMG_5751",
+   544,
+   1651
+  ],
+  [
+   "IMG_5751",
+   1088,
+   826
+  ],
+  [
+   "IMG_5751",
+   1088,
+   1238
+  ],
+  [
+   "IMG_5751",
+   1632,
+   826
+  ],
+  [
+   "IMG_5751",
+   2176,
+   413
+  ],
+  [
+   "IMG_5751",
+   2720,
+   0
+  ],
+  [
+   "IMG_5751",
+   2720,
+   413
+  ],
+  [
+   "IMG_5758",
+   1088,
+   826
+  ],
+  [
+   "IMG_5758",
+   2176,
+   1238
+  ],
+  [
+   "IMG_5758",
+   2720,
+   1651
+  ],
+  [
+   "IMG_5759",
+   0,
+   826
+  ],
+  [
+   "IMG_5759",
+   544,
+   826
+  ],
+  [
+   "IMG_5759",
+   1088,
+   826
+  ],
+  [
+   "IMG_5763",
+   0,
+   1651
+  ],
+  [
+   "IMG_5763",
+   544,
+   1238
+  ],
+  [
+   "IMG_5763",
+   1632,
+   826
+  ],
+  [
+   "IMG_5763",
+   2176,
+   1238
+  ],
+  [
+   "IMG_5763",
+   2720,
+   1238
+  ],
+  [
+   "IMG_5764",
+   0,
+   826
+  ],
+  [
+   "IMG_5764",
+   544,
+   413
+  ],
+  [
+   "IMG_5764",
+   544,
+   1651
+  ],
+  [
+   "IMG_5764",
+   1088,
+   413
+  ],
+  [
+   "IMG_5764",
+   1088,
+   1651
+  ],
+  [
+   "IMG_5764",
+   1632,
+   0
+  ],
+  [
+   "IMG_5764",
+   1632,
+   826
+  ],
+  [
+   "IMG_5764",
+   1632,
+   1651
+  ],
+  [
+   "IMG_5764",
+   1632,
+   2064
+  ],
+  [
+   "IMG_5764",
+   2176,
+   413
+  ],
+  [
+   "IMG_5764",
+   2176,
+   826
+  ],
+  [
+   "IMG_5764",
+   2176,
+   1238
+  ],
+  [
+   "IMG_5764",
+   2176,
+   1651
+  ],
+  [
+   "IMG_5764",
+   2720,
+   0
+  ],
+  [
+   "IMG_5764",
+   2720,
+   1651
+  ],
+  [
+   "IMG_5765",
+   544,
+   0
+  ],
+  [
+   "IMG_5765",
+   544,
+   826
+  ],
+  [
+   "IMG_5765",
+   1088,
+   1238
+  ],
+  [
+   "IMG_5765",
+   1088,
+   1651
+  ],
+  [
+   "IMG_5765",
+   1632,
+   0
+  ],
+  [
+   "IMG_5765",
+   1632,
+   413
+  ],
+  [
+   "IMG_5765",
+   1632,
+   826
+  ],
+  [
+   "IMG_5765",
+   2176,
+   413
+  ],
+  [
+   "IMG_5766",
+   0,
+   826
+  ],
+  [
+   "IMG_5766",
+   0,
+   1238
+  ],
+  [
+   "IMG_5766",
+   544,
+   826
+  ],
+  [
+   "IMG_5766",
+   544,
+   1238
+  ],
+  [
+   "IMG_5766",
+   1088,
+   826
+  ],
+  [
+   "IMG_5766",
+   1632,
+   826
+  ],
+  [
+   "IMG_5766",
+   1632,
+   1238
+  ],
+  [
+   "IMG_5766",
+   1632,
+   1651
+  ],
+  [
+   "IMG_5766",
+   1632,
+   2064
+  ],
+  [
+   "IMG_5766",
+   2176,
+   413
+  ],
+  [
+   "IMG_5766",
+   2720,
+   413
+  ],
+  [
+   "IMG_5767",
+   0,
+   826
+  ],
+  [
+   "IMG_5767",
+   0,
+   1651
+  ],
+  [
+   "IMG_5767",
+   544,
+   1651
+  ],
+  [
+   "IMG_5767",
+   1088,
+   826
+  ],
+  [
+   "IMG_5767",
+   1088,
+   1238
+  ],
+  [
+   "IMG_5767",
+   1088,
+   1651
+  ],
+  [
+   "IMG_5767",
+   1632,
+   826
+  ],
+  [
+   "IMG_5767",
+   2176,
+   826
+  ],
+  [
+   "IMG_5767",
+   2720,
+   826
+  ],
+  [
+   "IMG_5774",
+   1632,
+   0
+  ],
+  [
+   "IMG_5774",
+   1632,
+   413
+  ],
+  [
+   "IMG_5775",
+   0,
+   1238
+  ],
+  [
+   "IMG_5775",
+   544,
+   1238
+  ],
+  [
+   "IMG_5775",
+   1088,
+   826
+  ],
+  [
+   "IMG_5775",
+   1632,
+   1238
+  ],
+  [
+   "IMG_5775",
+   2176,
+   826
+  ],
+  [
+   "IMG_5775",
+   2720,
+   826
+  ],
+  [
+   "IMG_5776",
+   0,
+   826
+  ],
+  [
+   "IMG_5776",
+   544,
+   826
+  ],
+  [
+   "IMG_5776",
+   1088,
+   826
+  ],
+  [
+   "IMG_5776",
+   1632,
+   826
+  ],
+  [
+   "IMG_5776",
+   1632,
+   1238
+  ],
+  [
+   "IMG_5776",
+   2176,
+   826
+  ],
+  [
+   "IMG_5776",
+   2176,
+   1238
+  ],
+  [
+   "IMG_5776",
+   2720,
+   1238
+  ],
+  [
+   "IMG_5777",
+   0,
+   2064
+  ],
+  [
+   "IMG_5777",
+   544,
+   826
+  ],
+  [
+   "IMG_5777",
+   544,
+   1238
+  ],
+  [
+   "IMG_5777",
+   544,
+   1651
+  ],
+  [
+   "IMG_5777",
+   1088,
+   826
+  ],
+  [
+   "IMG_5777",
+   1088,
+   1238
+  ],
+  [
+   "IMG_5777",
+   1632,
+   0
+  ],
+  [
+   "IMG_5777",
+   1632,
+   413
+  ],
+  [
+   "IMG_5777",
+   1632,
+   826
+  ],
+  [
+   "IMG_5777",
+   1632,
+   1238
+  ],
+  [
+   "IMG_5777",
+   2176,
+   1238
+  ],
+  [
+   "IMG_5777",
+   2176,
+   1651
+  ],
+  [
+   "IMG_5777",
+   2176,
+   2064
+  ],
+  [
+   "IMG_5777",
+   2720,
+   1651
+  ],
+  [
+   "IMG_5778",
+   0,
+   826
+  ],
+  [
+   "IMG_5778",
+   544,
+   826
+  ],
+  [
+   "IMG_5778",
+   1088,
+   826
+  ],
+  [
+   "IMG_5778",
+   2176,
+   1238
+  ],
+  [
+   "IMG_5778",
+   2720,
+   826
+  ],
+  [
+   "IMG_5779",
+   0,
+   1238
+  ],
+  [
+   "IMG_5779",
+   544,
+   1238
+  ],
+  [
+   "IMG_5779",
+   1088,
+   826
+  ],
+  [
+   "IMG_5779",
+   1088,
+   1238
+  ],
+  [
+   "IMG_5779",
+   1632,
+   0
+  ],
+  [
+   "IMG_5779",
+   1632,
+   413
+  ],
+  [
+   "IMG_5779",
+   1632,
+   826
+  ],
+  [
+   "IMG_5779",
+   1632,
+   1238
+  ],
+  [
+   "IMG_5779",
+   2176,
+   1651
+  ],
+  [
+   "IMG_5779",
+   2176,
+   2064
+  ],
+  [
+   "IMG_5780",
+   0,
+   1238
+  ],
+  [
+   "IMG_5780",
+   544,
+   1238
+  ],
+  [
+   "IMG_5780",
+   1632,
+   1238
+  ],
+  [
+   "IMG_5780",
+   2176,
+   826
+  ],
+  [
+   "IMG_5780",
+   2720,
+   826
+  ],
+  [
+   "IMG_5781",
+   0,
+   413
+  ],
+  [
+   "IMG_5781",
+   0,
+   2064
+  ],
+  [
+   "IMG_5781",
+   544,
+   413
+  ],
+  [
+   "IMG_5781",
+   544,
+   2064
+  ],
+  [
+   "IMG_5781",
+   1088,
+   413
+  ],
+  [
+   "IMG_5781",
+   1088,
+   2064
+  ],
+  [
+   "IMG_5781",
+   1632,
+   413
+  ],
+  [
+   "IMG_5781",
+   1632,
+   1651
+  ],
+  [
+   "IMG_5781",
+   2176,
+   413
+  ],
+  [
+   "IMG_5781",
+   2176,
+   1651
+  ],
+  [
+   "IMG_5781",
+   2720,
+   413
+  ],
+  [
+   "IMG_5781",
+   2720,
+   1651
+  ],
+  [
+   "IMG_5782",
+   0,
+   826
+  ],
+  [
+   "IMG_5782",
+   0,
+   1238
+  ],
+  [
+   "IMG_5782",
+   544,
+   826
+  ],
+  [
+   "IMG_5782",
+   1088,
+   413
+  ],
+  [
+   "IMG_5782",
+   1632,
+   0
+  ],
+  [
+   "IMG_5782",
+   1632,
+   413
+  ],
+  [
+   "IMG_5782",
+   2176,
+   413
+  ],
+  [
+   "IMG_5782",
+   2720,
+   826
+  ],
+  [
+   "IMG_5787",
+   0,
+   1651
+  ],
+  [
+   "IMG_5787",
+   544,
+   826
+  ],
+  [
+   "IMG_5787",
+   544,
+   1238
+  ],
+  [
+   "IMG_5787",
+   1088,
+   826
+  ],
+  [
+   "IMG_5787",
+   1632,
+   826
+  ],
+  [
+   "IMG_5787",
+   2176,
+   1238
+  ],
+  [
+   "IMG_5787",
+   2720,
+   1238
+  ],
+  [
+   "IMG_5788",
+   0,
+   413
+  ],
+  [
+   "IMG_5788",
+   544,
+   826
+  ],
+  [
+   "IMG_5788",
+   1088,
+   1238
+  ],
+  [
+   "IMG_5788",
+   1632,
+   1238
+  ],
+  [
+   "IMG_5788",
+   2176,
+   826
+  ],
+  [
+   "IMG_5789",
+   0,
+   1651
+  ],
+  [
+   "IMG_5789",
+   0,
+   2064
+  ],
+  [
+   "IMG_5789",
+   544,
+   1651
+  ],
+  [
+   "IMG_5789",
+   544,
+   2064
+  ],
+  [
+   "IMG_5789",
+   1088,
+   0
+  ],
+  [
+   "IMG_5789",
+   1088,
+   413
+  ],
+  [
+   "IMG_5789",
+   1088,
+   826
+  ],
+  [
+   "IMG_5789",
+   1088,
+   1238
+  ],
+  [
+   "IMG_5789",
+   1088,
+   1651
+  ],
+  [
+   "IMG_5789",
+   1632,
+   0
+  ],
+  [
+   "IMG_5789",
+   1632,
+   413
+  ],
+  [
+   "IMG_5789",
+   2176,
+   826
+  ],
+  [
+   "IMG_5789",
+   2176,
+   1238
+  ],
+  [
+   "IMG_5789",
+   2176,
+   1651
+  ],
+  [
+   "IMG_5789",
+   2176,
+   2064
+  ],
+  [
+   "IMG_5789",
+   2720,
+   1651
+  ],
+  [
+   "IMG_5791",
+   0,
+   1238
+  ],
+  [
+   "IMG_5791",
+   544,
+   1238
+  ],
+  [
+   "IMG_5791",
+   1088,
+   1238
+  ],
+  [
+   "IMG_5791",
+   1632,
+   1238
+  ],
+  [
+   "IMG_5791",
+   2176,
+   1238
+  ],
+  [
+   "IMG_5791",
+   2720,
+   1238
+  ],
+  [
+   "IMG_6179",
+   544,
+   1651
+  ],
+  [
+   "IMG_6179",
+   1088,
+   1238
+  ],
+  [
+   "IMG_6179",
+   1088,
+   1651
+  ],
+  [
+   "IMG_6179",
+   2176,
+   1238
+  ],
+  [
+   "IMG_6180",
+   0,
+   0
+  ],
+  [
+   "IMG_6180",
+   544,
+   413
+  ],
+  [
+   "IMG_6180",
+   1632,
+   1238
+  ],
+  [
+   "IMG_6180",
+   2176,
+   1651
+  ],
+  [
+   "IMG_6180",
+   2176,
+   2064
+  ],
+  [
+   "IMG_6180",
+   2720,
+   1651
+  ],
+  [
+   "IMG_6181",
+   0,
+   1238
+  ],
+  [
+   "IMG_6181",
+   544,
+   1238
+  ],
+  [
+   "IMG_6181",
+   1088,
+   1238
+  ],
+  [
+   "IMG_6181",
+   1632,
+   1238
+  ],
+  [
+   "IMG_6181",
+   2176,
+   413
+  ],
+  [
+   "IMG_6181",
+   2176,
+   826
+  ],
+  [
+   "IMG_6181",
+   2176,
+   1238
+  ],
+  [
+   "IMG_6181",
+   2720,
+   0
+  ],
+  [
+   "IMG_6182",
+   0,
+   1238
+  ],
+  [
+   "IMG_6182",
+   544,
+   826
+  ],
+  [
+   "IMG_6182",
+   1088,
+   826
+  ],
+  [
+   "IMG_6182",
+   1632,
+   413
+  ],
+  [
+   "IMG_6182",
+   2176,
+   413
+  ],
+  [
+   "IMG_6183",
+   0,
+   1238
+  ],
+  [
+   "IMG_6183",
+   544,
+   1238
+  ],
+  [
+   "IMG_6183",
+   1088,
+   826
+  ],
+  [
+   "IMG_6183",
+   1632,
+   826
+  ],
+  [
+   "IMG_6183",
+   2176,
+   826
+  ],
+  [
+   "IMG_6183",
+   2720,
+   826
+  ],
+  [
+   "IMG_6184",
+   0,
+   826
+  ],
+  [
+   "IMG_6184",
+   544,
+   1238
+  ],
+  [
+   "IMG_6184",
+   1088,
+   1651
+  ],
+  [
+   "IMG_6184",
+   1632,
+   1238
+  ],
+  [
+   "IMG_6184",
+   2176,
+   826
+  ],
+  [
+   "IMG_6184",
+   2176,
+   1238
+  ],
+  [
+   "IMG_6184",
+   2720,
+   826
+  ],
+  [
+   "IMG_6186",
+   1632,
+   826
+  ],
+  [
+   "IMG_6186",
+   2176,
+   826
+  ],
+  [
+   "IMG_6186",
+   2720,
+   826
+  ],
+  [
+   "IMG_6187",
+   544,
+   826
+  ],
+  [
+   "IMG_6187",
+   1088,
+   1238
+  ],
+  [
+   "IMG_6187",
+   1632,
+   1238
+  ],
+  [
+   "IMG_6187",
+   2176,
+   826
+  ],
+  [
+   "IMG_6187",
+   2720,
+   826
+  ]
+ ]
+}

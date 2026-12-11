@@ -1,0 +1,238 @@
+{
+ "amendment": 2,
+ "created": "2026-11-03 05:01:26 UTC",
+ "reason": "(1) fairness: 5 of the 16 finished main runs (main__dcma__cracktree__s101, main__dcma__deepcrack__s101, main__deepcrack__crack500__s101, main__deepcrack__cracktree__s101, main__deepcrack__deepcrack__s101) reached their epoch cap without early stopping; the registered convergence rule repeats them with a 1.5x cap. (2) improved model: three single-factor candidates aimed at weaknesses measured in Experiment III (AUC-PR below DCMA-Net's on all four datasets; false positives on whole CRACK500 photographs; parity with DCMA-Net on the thin cracks of CrackTree) are screened on validation data only; their test evaluation is held, and the selection rule is fixed in this record before they are trained. The candidates were motivated by test-set observations of Experiment III; the selected model is therefore confirmed with new seeds.",
+ "track1": {
+  "rule": "runs that reach the cap without early stopping are flagged (T14); if more than a quarter of the runs of a model x dataset reach the cap, those runs are repeated with a 1.5x cap (same seeds, same everything else) as a recorded amendment, and both are reported",
+  "factor": 1.5,
+  "capped": [
+   {
+    "id": "main__dcma__cracktree__s101",
+    "cap": 250,
+    "best_epoch": 246,
+    "gain_last_quarter": 0.136
+   },
+   {
+    "id": "main__dcma__deepcrack__s101",
+    "cap": 250,
+    "best_epoch": 237,
+    "gain_last_quarter": 0.215
+   },
+   {
+    "id": "main__deepcrack__crack500__s101",
+    "cap": 150,
+    "best_epoch": 128,
+    "gain_last_quarter": 0.065
+   },
+   {
+    "id": "main__deepcrack__cracktree__s101",
+    "cap": 250,
+    "best_epoch": 240,
+    "gain_last_quarter": 0.301
+   },
+   {
+    "id": "main__deepcrack__deepcrack__s101",
+    "cap": 250,
+    "best_epoch": 248,
+    "gain_last_quarter": 0.311
+   }
+  ],
+  "repeats": [
+   "cap15__dcma__cracktree__s101",
+   "cap15__dcma__deepcrack__s101",
+   "cap15__deepcrack__cracktree__s101",
+   "cap15__deepcrack__crack500__s101",
+   "cap15__deepcrack__deepcrack__s101"
+  ]
+ },
+ "track2": {
+  "candidates": {
+   "A": {
+    "tag": "-bcedice",
+    "over": {
+     "loss": "bcedice"
+    },
+    "what": "BCE + Dice (the baselines' loss) instead of TPCL; tests whether TPCL causes the low AUC-PR (= H6)"
+   },
+   "B": {
+    "tag": "-bg25",
+    "over": {
+     "bg": {
+      "source": "grid_crackfree",
+      "ratio": 0.25
+     }
+    },
+    "what": "adds crack-free windows of the training photographs (25 % per epoch); aims at the false positives on whole photographs, which the crack-only crops never show"
+   },
+   "C": {
+    "tag": "-hr48",
+    "variant": {
+     "hr_ch": 48
+    },
+    "what": "widens the full-resolution path from 32 to 48 channels; aims at thin cracks (CrackTree)"
+   }
+  },
+  "datasets": [
+   "deepcrack",
+   "crack500",
+   "cracktree"
+  ],
+  "seed": 101,
+  "b_datasets": [
+   "crack500"
+  ],
+  "pools": {
+   "deepcrack": {
+    "n_train": 240,
+    "pool": 0,
+    "train_photos": 0,
+    "val_photos": 0,
+    "frac": 0.0
+   },
+   "crack500": {
+    "n_train": 884,
+    "pool": 1467,
+    "train_photos": 213,
+    "photos_with_free": 212,
+    "val_photos": 53,
+    "frac": 1.6595,
+    "pool_sha256": "6083dac0d86abe25"
+   },
+   "cracktree": {
+    "n_train": 648,
+    "pool": 4,
+    "train_photos": 165,
+    "photos_with_free": 4,
+    "val_photos": 41,
+    "frac": 0.0062,
+    "pool_sha256": "4d15cd57d574db30"
+   }
+  },
+  "compute": {
+   "v1": {
+    "params_M": 37.637,
+    "GMACs": 45.95
+   },
+   "C": {
+    "params_M": 37.833,
+    "GMACs": 64.49
+   }
+  },
+  "held_evaluation": {
+   "extras": [
+    "photos",
+    "cross",
+    "external",
+    "robust"
+   ],
+   "ckpts": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "measure_photos": true
+  },
+  "v1_references": {
+   "deepcrack": "main__hrsa__deepcrack__s101",
+   "crack500": "main__hrsa__crack500__s101",
+   "cracktree": "main__hrsa__cracktree__s101"
+  },
+  "selection_rule": {
+   "datasets": [
+    "deepcrack",
+    "crack500",
+    "cracktree"
+   ],
+   "metrics": "validation data only, kept C1 weights of every run (v1 = main CrackHRSA-Net seed 101): F1* = best F1 of the 66 thresholds on the validation crops (global, r = 0; the T_R1 cell), AUC-PR on the validation crops, and on CRACK500 the F1 on the validation source photographs (stitched) at that T_R1 cell; values rounded to 2 decimals before comparison",
+   "non_inferiority": 0.5,
+   "gain_f1": 0.25,
+   "keep_f1": -0.25,
+   "gain_aucpr": 1.0,
+   "gain_photo": 3.0,
+   "tie": 0.1,
+   "text": "A candidate QUALIFIES if (i) its F1* is at least v1's - 0.5 on every dataset and (ii) its mean F1* gain over the three datasets is >= +0.25, or that mean gain is >= -0.25 and either its mean AUC-PR gain is >= +1.0 or its CRACK500 validation-photograph F1 gain is >= +3.0. The WINNER is the qualifying candidate with the largest mean F1* gain; candidates within 0.10 of it are decided by the larger mean AUC-PR gain. No qualifying candidate: v1 stays the model. Two or more qualifying candidates: their combination (all qualifying changes) is screened next in the same way, and the rule is applied once more to the qualifying candidates and the combination. B is not trained where it equals v1 (no crack-free windows: DeepCrack; pool < 5 % of the training crops): there it carries v1's values. The winner is then confirmed on the test sets with new seeds, against re-trained baselines with the same seeds."
+  }
+ },
+ "v2_jobs": [
+  "v2__hrsa-bcedice__deepcrack__s101",
+  "v2__hrsa-bcedice__crack500__s101",
+  "v2__hrsa-bcedice__cracktree__s101",
+  "v2__hrsa-bg25__crack500__s101",
+  "v2__hrsa-hr48__deepcrack__s101",
+  "v2__hrsa-hr48__crack500__s101",
+  "v2__hrsa-hr48__cracktree__s101"
+ ],
+ "v2val_jobs": {
+  "main__hrsa__deepcrack__s101": "v2val__hrsa__deepcrack__s101",
+  "main__hrsa__crack500__s101": "v2val__hrsa__crack500__s101",
+  "main__hrsa__cracktree__s101": "v2val__hrsa__cracktree__s101",
+  "v2__hrsa-bcedice__deepcrack__s101": "v2val__hrsa-bcedice__deepcrack__s101",
+  "v2__hrsa-bcedice__crack500__s101": "v2val__hrsa-bcedice__crack500__s101",
+  "v2__hrsa-bcedice__cracktree__s101": "v2val__hrsa-bcedice__cracktree__s101",
+  "v2__hrsa-bg25__crack500__s101": "v2val__hrsa-bg25__crack500__s101",
+  "v2__hrsa-hr48__deepcrack__s101": "v2val__hrsa-hr48__deepcrack__s101",
+  "v2__hrsa-hr48__crack500__s101": "v2val__hrsa-hr48__crack500__s101",
+  "v2__hrsa-hr48__cracktree__s101": "v2val__hrsa-hr48__cracktree__s101"
+ },
+ "priorities": {
+  "cap15__dcma__cracktree__s101": 0,
+  "v2val__hrsa__deepcrack__s101": 1,
+  "v2val__hrsa__crack500__s101": 1,
+  "v2val__hrsa__cracktree__s101": 1,
+  "v2__hrsa-hr48__cracktree__s101": 1,
+  "v2__hrsa-bcedice__cracktree__s101": 1,
+  "v2__hrsa-hr48__deepcrack__s101": 1,
+  "v2__hrsa-hr48__crack500__s101": 1,
+  "v2__hrsa-bg25__crack500__s101": 1,
+  "v2__hrsa-bcedice__deepcrack__s101": 1,
+  "v2__hrsa-bcedice__crack500__s101": 1,
+  "v2val__hrsa-bcedice__deepcrack__s101": 1,
+  "v2val__hrsa-bcedice__crack500__s101": 1,
+  "v2val__hrsa-bcedice__cracktree__s101": 1,
+  "v2val__hrsa-bg25__crack500__s101": 1,
+  "v2val__hrsa-hr48__deepcrack__s101": 1,
+  "v2val__hrsa-hr48__crack500__s101": 1,
+  "v2val__hrsa-hr48__cracktree__s101": 1,
+  "cap15__dcma__deepcrack__s101": 2,
+  "cap15__deepcrack__cracktree__s101": 2,
+  "cap15__deepcrack__crack500__s101": 2,
+  "cap15__deepcrack__deepcrack__s101": 2
+ },
+ "spec_hashes": {
+  "cap15__dcma__cracktree__s101": "15ab8d30da28",
+  "v2val__hrsa__deepcrack__s101": "f76c1a0e8d52",
+  "v2val__hrsa__crack500__s101": "0567bf0d2e08",
+  "v2val__hrsa__cracktree__s101": "ed12f8878de6",
+  "v2__hrsa-hr48__cracktree__s101": "0a7a9ae5f5ff",
+  "v2__hrsa-bcedice__cracktree__s101": "8c6d91955371",
+  "v2__hrsa-hr48__deepcrack__s101": "168871eb4dd2",
+  "v2__hrsa-hr48__crack500__s101": "b5c23492d530",
+  "v2__hrsa-bg25__crack500__s101": "ea482eafb72a",
+  "v2__hrsa-bcedice__deepcrack__s101": "a3f558885828",
+  "v2__hrsa-bcedice__crack500__s101": "b3bfc60eacfd",
+  "v2val__hrsa-bcedice__deepcrack__s101": "390283950614",
+  "v2val__hrsa-bcedice__crack500__s101": "8a599cba4c61",
+  "v2val__hrsa-bcedice__cracktree__s101": "e96560fec8f8",
+  "v2val__hrsa-bg25__crack500__s101": "51953def3b04",
+  "v2val__hrsa-hr48__deepcrack__s101": "1fef76c076bf",
+  "v2val__hrsa-hr48__crack500__s101": "045d76932d07",
+  "v2val__hrsa-hr48__cracktree__s101": "3cf5defe19b9",
+  "cap15__dcma__deepcrack__s101": "2f5fb2948e91",
+  "cap15__deepcrack__cracktree__s101": "59041438850d",
+  "cap15__deepcrack__crack500__s101": "c2551bc2ebda",
+  "cap15__deepcrack__deepcrack__s101": "591dfd7c54e6"
+ },
+ "scripts": {
+  "v3lib.py": "29220281fdf0a5ca",
+  "models_v3.py": "e5461a3eec86c1c9",
+  "train_v3.py": "4eec90b6a8cbe8ab",
+  "eval_v3.py": "882a4cf535bb6990",
+  "queue_v3.py": "95454331db59fd59",
+  "plan_v3.py": "23cfd335c3ef09be"
+ },
+ "prereg_sha256": "a45546b7efecd0bc0bfc610515c4685823adb62282537e71a96f72a152d0c518",
+ "previous_amendments": {
+  "AMENDMENT_01.json": "3b1815d3b54a5b7da764ad3abef1730448dc610b83ab5e85359bafa4a77df268"
+ },
+ "v2_key": "8e52b2edc16214b8"
+}

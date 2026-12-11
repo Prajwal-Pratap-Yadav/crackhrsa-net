@@ -1,0 +1,14 @@
+{
+ "id": "v2val__hrsa__cracktree__s101",
+ "group": "v2val",
+ "model": "hrsa",
+ "dataset": "cracktree",
+ "seed": 101,
+ "epochs": 0,
+ "scale": 1.0,
+ "target": "main__hrsa__cracktree__s101",
+ "after": "main__hrsa__cracktree__s101",
+ "eval": {
+  "bs": 8
+ }
+}

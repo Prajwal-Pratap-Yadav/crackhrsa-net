@@ -1,0 +1,89 @@
+{
+ "amendment": 3,
+ "created": "2026-11-07 16:26:35 UTC",
+ "reason": "registered combination step of the v2 screening: round 1 (V2_SELECTION.json) qualified ['A', 'B', 'C']",
+ "round1": {
+  "file": "V2_SELECTION.json",
+  "sha256": "4e727d9710b9d72805f6a82d6a4beca4e00c95f89261f83592cbdc0de8d3643a",
+  "provisional_winner": "A",
+  "qualifying": [
+   "A",
+   "B",
+   "C"
+  ]
+ },
+ "combination": {
+  "cracktree": {
+   "id": "v2__hrsa-combo__cracktree__s101",
+   "of": [
+    "A",
+    "C"
+   ],
+   "variant": {
+    "hr_ch": 48
+   },
+   "loss": "bcedice",
+   "bg": null
+  },
+  "crack500": {
+   "id": "v2__hrsa-combo__crack500__s101",
+   "of": [
+    "A",
+    "B",
+    "C"
+   ],
+   "variant": {
+    "hr_ch": 48
+   },
+   "loss": "bcedice",
+   "bg": {
+    "source": "grid_crackfree",
+    "ratio": 0.25
+   }
+  },
+  "deepcrack": {
+   "id": "v2__hrsa-combo__deepcrack__s101",
+   "of": [
+    "A",
+    "C"
+   ],
+   "variant": {
+    "hr_ch": 48
+   },
+   "loss": "bcedice",
+   "bg": null
+  }
+ },
+ "final_rule": "the rule of AMENDMENT_02.json applied once more to the qualifying candidates ['A', 'B', 'C'] and the combination D; its winner is final (no further combination step)",
+ "d_jobs": [
+  "v2__hrsa-combo__cracktree__s101",
+  "v2__hrsa-combo__crack500__s101",
+  "v2__hrsa-combo__deepcrack__s101"
+ ],
+ "d_v2val_jobs": {
+  "v2__hrsa-combo__deepcrack__s101": "v2val__hrsa-combo__deepcrack__s101",
+  "v2__hrsa-combo__crack500__s101": "v2val__hrsa-combo__crack500__s101",
+  "v2__hrsa-combo__cracktree__s101": "v2val__hrsa-combo__cracktree__s101"
+ },
+ "spec_hashes": {
+  "v2__hrsa-combo__cracktree__s101": "6418a2d9a1fc",
+  "v2__hrsa-combo__crack500__s101": "473aefce1cda",
+  "v2__hrsa-combo__deepcrack__s101": "76bfd99f060b",
+  "v2val__hrsa-combo__deepcrack__s101": "e40ff5e9057b",
+  "v2val__hrsa-combo__crack500__s101": "4af76ddf8eb6",
+  "v2val__hrsa-combo__cracktree__s101": "5f3719352cd9"
+ },
+ "scripts": {
+  "v3lib.py": "29220281fdf0a5ca",
+  "models_v3.py": "e5461a3eec86c1c9",
+  "train_v3.py": "4eec90b6a8cbe8ab",
+  "eval_v3.py": "882a4cf535bb6990",
+  "queue_v3.py": "95454331db59fd59",
+  "plan_v3.py": "23cfd335c3ef09be"
+ },
+ "previous_amendments": {
+  "AMENDMENT_01.json": "3b1815d3b54a5b7da764ad3abef1730448dc610b83ab5e85359bafa4a77df268",
+  "AMENDMENT_02.json": "b042d932bb76de0c672538d5bbddabf85550458132705f99be813ad23260f2f0"
+ },
+ "v2d_key": "a88e4842d447ff73"
+}

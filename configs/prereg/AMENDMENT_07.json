@@ -1,0 +1,179 @@
+{
+ "amendment": 7,
+ "created": "2026-11-23 22:48:36 UTC",
+ "reason": "application of the registered convergence rule (PREREG, plan_v3.CONVERGENCE['action']) to finished runs of amendment 6: more than a quarter of the runs of these model x dataset pairs reached the epoch cap without early stopping, so each capped run is repeated with a 1.5x cap (same seed, same everything else), as amendment 2 did for the main runs. Both runs are reported; the comparisons use the repeat (Block 63 USE_CAP_REPEATS). Queue: open priorities 1-5 first, the repeats at 6, the rest of amendment 6 moved from 6/7/8 to 7/8/9.",
+ "rule": "runs that reach the cap without early stopping are flagged (T14); if more than a quarter of the runs of a model x dataset reach the cap, those runs are repeated with a 1.5x cap (same seeds, same everything else) as a recorded amendment, and both are reported",
+ "decisions": {
+  "abl|hrsa-combo-nohr|cracktree": {
+   "runs": [
+    "abl__hrsa-combo-nohr__cracktree__s101",
+    "abl__hrsa-combo-nohr__cracktree__s202",
+    "abl__hrsa-combo-nohr__cracktree__s303"
+   ],
+   "capped": [
+    "abl__hrsa-combo-nohr__cracktree__s101",
+    "abl__hrsa-combo-nohr__cracktree__s202",
+    "abl__hrsa-combo-nohr__cracktree__s303"
+   ],
+   "fraction": 1.0,
+   "repeat": true
+  },
+  "abl|hrsa-combo-nohr|deepcrack": {
+   "runs": [
+    "abl__hrsa-combo-nohr__deepcrack__s101",
+    "abl__hrsa-combo-nohr__deepcrack__s202",
+    "abl__hrsa-combo-nohr__deepcrack__s303"
+   ],
+   "capped": [
+    "abl__hrsa-combo-nohr__deepcrack__s202"
+   ],
+   "fraction": 0.333,
+   "repeat": true
+  },
+  "main|unet|cracktree": {
+   "runs": [
+    "main__unet__cracktree__s101",
+    "main__unet__cracktree__s202",
+    "main__unet__cracktree__s303"
+   ],
+   "capped": [
+    "main__unet__cracktree__s202"
+   ],
+   "fraction": 0.333,
+   "repeat": true
+  },
+  "unethr|unet-hr|cracktree": {
+   "runs": [
+    "unethr__unet-hr__cracktree__s101",
+    "unethr__unet-hr__cracktree__s202",
+    "unethr__unet-hr__cracktree__s303"
+   ],
+   "capped": [],
+   "fraction": 0.0,
+   "repeat": false
+  }
+ },
+ "jobs": [
+  "cap15__hrsa-combo-nohr__cracktree__s101",
+  "cap15__hrsa-combo-nohr__cracktree__s202",
+  "cap15__hrsa-combo-nohr__cracktree__s303",
+  "cap15__hrsa-combo-nohr__deepcrack__s202",
+  "cap15__unet__cracktree__s202"
+ ],
+ "repeat_of": {
+  "cap15__hrsa-combo-nohr__cracktree__s101": "abl__hrsa-combo-nohr__cracktree__s101",
+  "cap15__hrsa-combo-nohr__cracktree__s202": "abl__hrsa-combo-nohr__cracktree__s202",
+  "cap15__hrsa-combo-nohr__cracktree__s303": "abl__hrsa-combo-nohr__cracktree__s303",
+  "cap15__hrsa-combo-nohr__deepcrack__s202": "abl__hrsa-combo-nohr__deepcrack__s202",
+  "cap15__unet__cracktree__s202": "main__unet__cracktree__s202"
+ },
+ "settings_from": {
+  "cap15__hrsa-combo-nohr__cracktree__s101": {
+   "reference": "abl__hrsa-combo-nohr__cracktree__s101",
+   "cap_from": 250,
+   "cap_to": 375,
+   "best_epoch": 227,
+   "gain_last_quarter": 0.274
+  },
+  "cap15__hrsa-combo-nohr__cracktree__s202": {
+   "reference": "abl__hrsa-combo-nohr__cracktree__s202",
+   "cap_from": 250,
+   "cap_to": 375,
+   "best_epoch": 227,
+   "gain_last_quarter": 0.133
+  },
+  "cap15__hrsa-combo-nohr__cracktree__s303": {
+   "reference": "abl__hrsa-combo-nohr__cracktree__s303",
+   "cap_from": 250,
+   "cap_to": 375,
+   "best_epoch": 222,
+   "gain_last_quarter": 0.147
+  },
+  "cap15__hrsa-combo-nohr__deepcrack__s202": {
+   "reference": "abl__hrsa-combo-nohr__deepcrack__s202",
+   "cap_from": 250,
+   "cap_to": 375,
+   "best_epoch": 206,
+   "gain_last_quarter": 0.068
+  },
+  "cap15__unet__cracktree__s202": {
+   "reference": "main__unet__cracktree__s202",
+   "cap_from": 250,
+   "cap_to": 375,
+   "best_epoch": 224,
+   "gain_last_quarter": 0.157
+  }
+ },
+ "priorities": {
+  "abl__hrsa-combo-noasa__deepcrack__s101": 7,
+  "abl__hrsa-combo-noasa__deepcrack__s202": 7,
+  "abl__hrsa-combo-noasa__deepcrack__s303": 7,
+  "abl__hrsa-combo-nohr__deepcrack__s202": 3,
+  "abl__hrsa-combo-nohr__deepcrack__s303": 3,
+  "abl__unet-bg25__crack500__s101": 4,
+  "abl__unet-bg25__crack500__s202": 4,
+  "abl__unet-bg25__crack500__s303": 4,
+  "cap15__hrsa-combo-nohr__cracktree__s101": 6,
+  "cap15__hrsa-combo-nohr__cracktree__s202": 6,
+  "cap15__hrsa-combo-nohr__cracktree__s303": 6,
+  "cap15__hrsa-combo-nohr__deepcrack__s202": 6,
+  "cap15__unet__cracktree__s202": 6,
+  "main__segformer__crack500__s101": 9,
+  "main__segformer__crackmix__s101": 9,
+  "main__segformer__cracktree__s101": 9,
+  "main__segformer__deepcrack__s101": 9,
+  "main__unet__crackmix__s202": 5,
+  "main__unet__crackmix__s303": 5,
+  "unethr__unet-hr__deepcrack__s101": 8,
+  "unethr__unet-hr__deepcrack__s202": 8,
+  "unethr__unet-hr__deepcrack__s303": 8
+ },
+ "spec_hashes": {
+  "cap15__hrsa-combo-nohr__cracktree__s101": "74f035c172f2",
+  "cap15__hrsa-combo-nohr__cracktree__s202": "3c0b7ec3b93f",
+  "cap15__hrsa-combo-nohr__cracktree__s303": "34d9565f12f0",
+  "cap15__hrsa-combo-nohr__deepcrack__s202": "843a0caf9c97",
+  "cap15__unet__cracktree__s202": "c3da05a7f554"
+ },
+ "scripts": {
+  "v3lib.py": "131f88c74461767e",
+  "models_v3.py": "e5461a3eec86c1c9",
+  "train_v3.py": "4eec90b6a8cbe8ab",
+  "eval_v3.py": "882a4cf535bb6990",
+  "queue_v3.py": "d032c783cdd5025a",
+  "plan_v3.py": "23cfd335c3ef09be"
+ },
+ "previous_amendments": {
+  "AMENDMENT_01.json": "3b1815d3b54a5b7da764ad3abef1730448dc610b83ab5e85359bafa4a77df268",
+  "AMENDMENT_02.json": "b042d932bb76de0c672538d5bbddabf85550458132705f99be813ad23260f2f0",
+  "AMENDMENT_03.json": "2ebb05c4c5ac7aa5b3512909b0621f35a44eb1b78ca521c8c8ca137082e41ce4",
+  "AMENDMENT_04.json": "2a8c98e4f00bacaddcfb2ea63c0de74750d3e0c5016fe31a32e8d97728d456d2",
+  "AMENDMENT_05.json": "d61e671a3a26c92304ce756abcbfdb3820f79859301d16b4f9b831a7b56c5090",
+  "AMENDMENT_06.json": "1177f2d61a885510a262f9a4b75a4a07ff85d9b689bdf9076772f31b86d244b1"
+ },
+ "cap_rule_key": "ee90bcf09ad04258",
+ "amended": [],
+ "deferred": [],
+ "reactivated": [],
+ "started_unchanged": [],
+ "added": [
+  "cap15__hrsa-combo-nohr__cracktree__s101",
+  "cap15__hrsa-combo-nohr__cracktree__s202",
+  "cap15__hrsa-combo-nohr__cracktree__s303",
+  "cap15__hrsa-combo-nohr__deepcrack__s202",
+  "cap15__unet__cracktree__s202"
+ ],
+ "reprioritised": [
+  "abl__hrsa-combo-noasa__deepcrack__s101",
+  "abl__hrsa-combo-noasa__deepcrack__s202",
+  "abl__hrsa-combo-noasa__deepcrack__s303",
+  "main__segformer__crack500__s101",
+  "main__segformer__crackmix__s101",
+  "main__segformer__cracktree__s101",
+  "main__segformer__deepcrack__s101",
+  "unethr__unet-hr__deepcrack__s101",
+  "unethr__unet-hr__deepcrack__s202",
+  "unethr__unet-hr__deepcrack__s303"
+ ],
+ "restarted": []
+}

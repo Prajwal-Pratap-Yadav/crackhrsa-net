@@ -1,0 +1,191 @@
+{
+ "created": "2026-11-07 15:51:47 UTC",
+ "amendment": "AMENDMENT_02.json",
+ "amendment_sha256": "b042d932bb76de0c672538d5bbddabf85550458132705f99be813ad23260f2f0",
+ "rule": {
+  "datasets": [
+   "deepcrack",
+   "crack500",
+   "cracktree"
+  ],
+  "metrics": "validation data only, kept C1 weights of every run (v1 = main CrackHRSA-Net seed 101): F1* = best F1 of the 66 thresholds on the validation crops (global, r = 0; the T_R1 cell), AUC-PR on the validation crops, and on CRACK500 the F1 on the validation source photographs (stitched) at that T_R1 cell; values rounded to 2 decimals before comparison",
+  "non_inferiority": 0.5,
+  "gain_f1": 0.25,
+  "keep_f1": -0.25,
+  "gain_aucpr": 1.0,
+  "gain_photo": 3.0,
+  "tie": 0.1,
+  "text": "A candidate QUALIFIES if (i) its F1* is at least v1's - 0.5 on every dataset and (ii) its mean F1* gain over the three datasets is >= +0.25, or that mean gain is >= -0.25 and either its mean AUC-PR gain is >= +1.0 or its CRACK500 validation-photograph F1 gain is >= +3.0. The WINNER is the qualifying candidate with the largest mean F1* gain; candidates within 0.10 of it are decided by the larger mean AUC-PR gain. No qualifying candidate: v1 stays the model. Two or more qualifying candidates: their combination (all qualifying changes) is screened next in the same way, and the rule is applied once more to the qualifying candidates and the combination. B is not trained where it equals v1 (no crack-free windows: DeepCrack; pool < 5 % of the training crops): there it carries v1's values. The winner is then confirmed on the test sets with new seeds, against re-trained baselines with the same seeds."
+ },
+ "values": {
+  "v1": {
+   "deepcrack": {
+    "f1": 90.65586945117255,
+    "aucpr": 92.27645707521182,
+    "photo_f1": null
+   },
+   "crack500": {
+    "f1": 81.753604349353,
+    "aucpr": 82.74359876035253,
+    "photo_f1": 70.8276764606729
+   },
+   "cracktree": {
+    "f1": 86.30725786970321,
+    "aucpr": 87.48310414116985,
+    "photo_f1": 86.41403744378573
+   }
+  },
+  "A": {
+   "deepcrack": {
+    "f1": 90.8378434579308,
+    "aucpr": 95.73094427303893,
+    "photo_f1": null
+   },
+   "crack500": {
+    "f1": 82.09021305585931,
+    "aucpr": 87.90902450280743,
+    "photo_f1": 75.66070485257632
+   },
+   "cracktree": {
+    "f1": 86.20489567877186,
+    "aucpr": 88.23889038275708,
+    "photo_f1": 86.20707815462396
+   }
+  },
+  "B": {
+   "deepcrack": {
+    "f1": 90.65586945117255,
+    "aucpr": 92.27645707521182,
+    "photo_f1": null
+   },
+   "crack500": {
+    "f1": 81.60685370025377,
+    "aucpr": 82.08967244857305,
+    "photo_f1": 77.83457004844746
+   },
+   "cracktree": {
+    "f1": 86.30725786970321,
+    "aucpr": 87.48310414116985,
+    "photo_f1": 86.41403744378573
+   }
+  },
+  "C": {
+   "deepcrack": {
+    "f1": 90.8452396251823,
+    "aucpr": 92.26246843528476,
+    "photo_f1": null
+   },
+   "crack500": {
+    "f1": 81.85116051445182,
+    "aucpr": 83.19862400990208,
+    "photo_f1": 74.34878255019783
+   },
+   "cracktree": {
+    "f1": 86.65776053536052,
+    "aucpr": 87.5317474698571,
+    "photo_f1": 86.5220745520216
+   }
+  }
+ },
+ "sources": {
+  "v1|deepcrack": "main__hrsa__deepcrack__s101",
+  "v1|crack500": "main__hrsa__crack500__s101",
+  "v1|cracktree": "main__hrsa__cracktree__s101",
+  "A|deepcrack": "v2__hrsa-bcedice__deepcrack__s101",
+  "A|crack500": "v2__hrsa-bcedice__crack500__s101",
+  "A|cracktree": "v2__hrsa-bcedice__cracktree__s101",
+  "B|deepcrack": "= v1 (main__hrsa__deepcrack__s101)",
+  "B|crack500": "v2__hrsa-bg25__crack500__s101",
+  "B|cracktree": "= v1 (main__hrsa__cracktree__s101)",
+  "C|deepcrack": "v2__hrsa-hr48__deepcrack__s101",
+  "C|crack500": "v2__hrsa-hr48__crack500__s101",
+  "C|cracktree": "v2__hrsa-hr48__cracktree__s101"
+ },
+ "decision": {
+  "rows": {
+   "A": {
+    "dF": {
+     "deepcrack": 0.18,
+     "crack500": 0.34,
+     "cracktree": -0.11
+    },
+    "dA": {
+     "deepcrack": 3.45,
+     "crack500": 5.17,
+     "cracktree": 0.76
+    },
+    "mean_dF": 0.14,
+    "mean_dA": 3.13,
+    "d_photo": 4.83,
+    "non_inferior": true,
+    "routes": [
+     "AUC-PR",
+     "photographs"
+    ],
+    "qualifies": true
+   },
+   "B": {
+    "dF": {
+     "deepcrack": 0.0,
+     "crack500": -0.14,
+     "cracktree": 0.0
+    },
+    "dA": {
+     "deepcrack": 0.0,
+     "crack500": -0.65,
+     "cracktree": 0.0
+    },
+    "mean_dF": -0.05,
+    "mean_dA": -0.22,
+    "d_photo": 7.0,
+    "non_inferior": true,
+    "routes": [
+     "photographs"
+    ],
+    "qualifies": true
+   },
+   "C": {
+    "dF": {
+     "deepcrack": 0.19,
+     "crack500": 0.1,
+     "cracktree": 0.35
+    },
+    "dA": {
+     "deepcrack": -0.02,
+     "crack500": 0.46,
+     "cracktree": 0.05
+    },
+    "mean_dF": 0.21,
+    "mean_dA": 0.16,
+    "d_photo": 3.52,
+    "non_inferior": true,
+    "routes": [
+     "photographs"
+    ],
+    "qualifies": true
+   }
+  },
+  "qualifying": [
+   "A",
+   "B",
+   "C"
+  ],
+  "winner": "A",
+  "combination_next": true
+ },
+ "excluded": [],
+ "failed": [],
+ "val_eval_sha256": {
+  "v2val__hrsa__deepcrack__s101": "8e99e59b1cf62c44d9c6833f3d481dbcf7a4fe2090294ff5f9c609b07681e985",
+  "v2val__hrsa__crack500__s101": "0be49333cec98032d0309cac34bcbd6c649125cccb319a5c05b9d20ae140836f",
+  "v2val__hrsa__cracktree__s101": "a9919ba54a95abbdaea27450d05feaf7f2e89449bc499d3f3e3feeeca99b9283",
+  "v2val__hrsa-bcedice__deepcrack__s101": "c2a2f388ecbc2f6868b142bc1a3eb968067b48517c5d30b8efd5f865d8f50f48",
+  "v2val__hrsa-bcedice__crack500__s101": "645919a43c8e9d8c8939940de7c3048d15c8c5ee867b11d3303b0e2c3ec734b1",
+  "v2val__hrsa-bcedice__cracktree__s101": "827719d23eafad53beffeb6716a16d098624b41c4089d85857bbd9edeb28be02",
+  "v2val__hrsa-bg25__crack500__s101": "9ae11e9179e02680369383864adea428914078d97ab5eb57ed5dbd3e461a8a21",
+  "v2val__hrsa-hr48__deepcrack__s101": "2dd2016b652f6af283ac2082c7f01f5b61d0c7eb6117b5018cae2408466b6c52",
+  "v2val__hrsa-hr48__crack500__s101": "262085789a62c9bc9926411bd434aec317e036fb1f085bfbd0e821d105ce7be8",
+  "v2val__hrsa-hr48__cracktree__s101": "8a30b9ac083e399e9ee16bcb42e83d603828e37a202222c0fdebfc66a8d57490"
+ },
+ "test_values_of_candidates": "none (held)"
+}

@@ -1,0 +1,482 @@
+{
+ "name": "CFD (CrackForest)",
+ "source": "https://github.com/cuilimeng/CrackForest-dataset",
+ "commit": "ed57c2d96754e6c7d105805cd29aeeb3a799f267",
+ "n": 118,
+ "items": [
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/001.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/001.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/002.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/002.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/003.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/003.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/004.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/004.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/005.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/005.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/006.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/006.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/007.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/007.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/008.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/008.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/009.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/009.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/010.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/010.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/011.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/011.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/012.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/012.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/013.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/013.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/014.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/014.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/015.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/015.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/016.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/016.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/017.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/017.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/018.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/018.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/019.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/019.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/020.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/020.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/021.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/021.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/022.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/022.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/023.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/023.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/024.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/024.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/025.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/025.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/026.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/026.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/027.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/027.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/028.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/028.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/029.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/029.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/030.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/030.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/031.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/031.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/032.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/032.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/033.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/033.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/034.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/034.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/035.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/035.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/036.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/036.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/037.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/037.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/038.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/038.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/039.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/039.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/040.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/040.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/041.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/041.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/042.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/042.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/043.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/043.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/044.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/044.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/045.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/045.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/046.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/046.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/047.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/047.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/048.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/048.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/049.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/049.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/050.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/050.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/051.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/051.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/052.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/052.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/053.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/053.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/054.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/054.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/055.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/055.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/056.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/056.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/057.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/057.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/058.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/058.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/059.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/059.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/060.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/060.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/061.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/061.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/062.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/062.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/063.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/063.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/064.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/064.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/065.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/065.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/066.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/066.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/067.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/067.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/068.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/068.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/069.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/069.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/070.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/070.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/071.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/071.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/072.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/072.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/073.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/073.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/074.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/074.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/075.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/075.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/076.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/076.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/077.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/077.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/078.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/078.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/079.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/079.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/080.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/080.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/081.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/081.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/082.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/082.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/083.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/083.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/084.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/084.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/085.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/085.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/086.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/086.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/087.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/087.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/088.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/088.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/089.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/089.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/090.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/090.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/091.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/091.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/092.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/092.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/093.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/093.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/094.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/094.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/095.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/095.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/096.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/096.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/097.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/097.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/098.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/098.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/099.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/099.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/100.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/100.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/101.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/101.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/102.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/102.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/103.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/103.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/104.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/104.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/105.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/105.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/106.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/106.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/107.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/107.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/108.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/108.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/109.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/109.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/110.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/110.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/111.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/111.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/112.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/112.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/113.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/113.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/114.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/114.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/115.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/115.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/116.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/116.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/117.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/117.png"
+  },
+  {
+   "img": "/kaggle/working/persist/v3/external/cfd/img/118.jpg",
+   "gt": "/kaggle/working/persist/v3/external/cfd/gt/118.png"
+  }
+ ],
+ "label": "crack = Segmentation == 2 in groundTruth/*.mat",
+ "note": "never used in development"
+}

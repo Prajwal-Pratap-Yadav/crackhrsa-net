@@ -1,0 +1,22 @@
+{
+ "photos_crack500.json": {
+  "sha256": "6ccffe4bb85f04c2db2b46d2434abd6862f63c8aa972bfa5ca20537ead4a3b2a",
+  "bytes": 98044,
+  "created": "2026-10-29 12:08:59"
+ },
+ "windows_crack500.json": {
+  "sha256": "e2de555a5853d26ed9982d6fd591e1c407d8aa0e879537ce7ace71b81b33db7c",
+  "bytes": 2790710,
+  "created": "2026-10-29 12:08:59"
+ },
+ "photos_cracktree.json": {
+  "sha256": "a1639d5966197dd05a8f3137d6822d1a16a88115dda22c05d56b65db3b10b25a",
+  "bytes": 21208,
+  "created": "2026-10-29 12:09:42"
+ },
+ "windows_cracktree.json": {
+  "sha256": "304db30091f259fb0fd921068b3c42b8a135404e5a6ed58817dacb44a61447de",
+  "bytes": 263528,
+  "created": "2026-10-29 12:09:42"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "reported_sha256": "152e989abce54434b1db2bba7a525d94738ff94eab90cb19938da911a51babd4",
+ "errata": [
+  "DeepCrack, STRNet recall: the old manuscript prints 88.14 +- 1.35; DCMA-Net's Table 2 prints 88.14 +- 1.85."
+ ],
+ "retrained_runs": {
+  "hrsa/deepcrack": 3,
+  "hrsa/crack500": 3,
+  "hrsa/cracktree": 1,
+  "hrsa/crackmix": 1,
+  "dcma/deepcrack": 3,
+  "dcma/crack500": 3,
+  "dcma/cracktree": 3,
+  "dcma/crackmix": 3,
+  "unet/deepcrack": 3,
+  "unet/crack500": 3,
+  "unet/cracktree": 3,
+  "unet/crackmix": 3,
+  "segformer/deepcrack": 1,
+  "segformer/crack500": 1,
+  "segformer/cracktree": 1,
+  "segformer/crackmix": 1,
+  "deepcrack/deepcrack": 1,
+  "deepcrack/crack500": 1,
+  "deepcrack/cracktree": 1,
+  "deepcrack/crackmix": 1,
+  "hrsa-combo/cracktree": 3,
+  "hrsa-combo/crack500": 3,
+  "hrsa-combo/deepcrack": 3,
+  "hrsa-combo/crackmix": 3
+ }
+}

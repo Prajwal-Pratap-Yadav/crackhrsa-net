@@ -1,0 +1,10 @@
+{
+ "HF_HOME": "/kaggle/working/persist/cache/huggingface",
+ "TORCH_HOME": "/kaggle/working/persist/cache/torch",
+ "OMP_NUM_THREADS": "2",
+ "NCCL_P2P_DISABLE": "1",
+ "NCCL_IB_DISABLE": "1",
+ "TOKENIZERS_PARALLELISM": "false",
+ "KAGGLE_KERNEL_RUN_TYPE": "Interactive",
+ "KAGGLE_DOCKER_IMAGE": "gcr.io/kaggle-gpu-images/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf"
+}

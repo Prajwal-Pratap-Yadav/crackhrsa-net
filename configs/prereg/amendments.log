@@ -1,0 +1,20 @@
+2026-10-30 08:54:25 queue_v3.py 505b74095ed7caa8 -> 8229f5dca31e31eb
+2026-10-30 08:54:25 plan_v3.py 1f465d40fc765956 -> 0a2419349313f207
+2026-10-30 08:54:33 AMENDMENT 01 (core plan): 37 active, 150 specs amended, 134 deferred, 0 re-activated, 0 added, 0 restarted; sha256 3b1815d3b54a5b7da764ad3abef1730448dc610b83ab5e85359bafa4a77df268
+2026-11-03 04:53:47 v3lib.py 8fb86a0f122ef5a4 -> 29220281fdf0a5ca
+2026-11-03 04:53:47 models_v3.py 06ac497cf9ed13c2 -> e5461a3eec86c1c9
+2026-11-03 04:53:47 train_v3.py a82b879f4ba74377 -> 4eec90b6a8cbe8ab
+2026-11-03 04:53:47 eval_v3.py 5eea4f550b43f37e -> 882a4cf535bb6990
+2026-11-03 04:53:47 queue_v3.py 505b74095ed7caa8 -> 95454331db59fd59
+2026-11-03 04:53:47 plan_v3.py 1f465d40fc765956 -> 23cfd335c3ef09be
+2026-11-03 05:01:26 AMENDMENT 02 (fairness repeats + v2 screening): 5 repeats, 7 candidate runs (test evaluation held), 10 validation-only evaluations; selection rule fixed; sha256 b042d932bb76de0c672538d5bbddabf85550458132705f99be813ad23260f2f0
+2026-11-07 15:51:47 V2 SELECTION (AMENDMENT_02.json rule): winner A, qualifying ['A', 'B', 'C']; sha256 4e727d9710b9d72805f6a82d6a4beca4e00c95f89261f83592cbdc0de8d3643a
+2026-11-07 16:26:35 AMENDMENT 03 (v2 combination step of ['A', 'B', 'C']): 3 runs (test evaluation held), 3 validation-only evaluations; sha256 2ebb05c4c5ac7aa5b3512909b0621f35a44eb1b78ca521c8c8ca137082e41ce4
+2026-11-07 23:05:33 V2 FINAL SELECTION (round 2, AMENDMENT_03.json): winner D; sha256 e31a769116060bf154e47ece7a6b3d77affec08e3c02e43354c116c9297c7318
+2026-11-08 04:45:31 v3lib.py 8fb86a0f122ef5a4 -> 131f88c74461767e
+2026-11-08 04:54:36 AMENDMENT 04 (confirmation of v2 = D): 17 runs, 10 held runs released for test evaluation; sha256 2a8c98e4f00bacaddcfb2ea63c0de74750d3e0c5016fe31a32e8d97728d456d2
+2026-11-15 11:38:15 queue_v3.py 505b74095ed7caa8 -> d032c783cdd5025a
+2026-11-15 11:38:27 AMENDMENT 05 (seeds [202, 303] on ['cracktree', 'crackmix'] for v2 and DCMA-Net): 8 runs; sha256 d61e671a3a26c92304ce756abcbfdb3820f79859301d16b4f9b831a7b56c5090
+2026-11-22 19:56:30 AMENDMENT 06 (ablation of v2, path transfer, recipe check, baseline completion): 26 runs; sha256 1177f2d61a885510a262f9a4b75a4a07ff85d9b689bdf9076772f31b86d244b1
+2026-11-23 22:48:36 AMENDMENT 07 (registered convergence rule, amendment-6 runs): 5 repeat(s) with a 1.5x cap; sha256 f5ec4db0de5b0e6a59087af064947aa7d7a58f2d6a05e5b4d8a87808efa88cfc
+2026-12-04 01:31:50 AMENDMENT 08 (registered convergence rule, amendment-6 runs): 2 repeat(s) with a 1.5x cap; sha256 74d042dc01d8a3ea8d547c2b45d927f76b72f7b638d6fc0f6bd347a8c067bfbc

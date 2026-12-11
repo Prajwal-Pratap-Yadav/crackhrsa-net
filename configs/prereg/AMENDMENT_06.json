@@ -1,0 +1,444 @@
+{
+ "amendment": 6,
+ "created": "2026-11-22 19:56:30 UTC",
+ "reason": "ablation of the final model, transfer of its full-resolution path to a generic decoder, the recipe check for the full-photograph result, and completion of the registered baselines. Decided AFTER the confirmation results (Block 63 tables v004) were known; none of the runs below was trained before this record, and every contrast they enter is fixed here.",
+ "analysis": {
+  "metric": "F1, global accumulation, T_R1 rule frozen on validation, C1 checkpoint",
+  "test": "hierarchical bootstrap (photographs shared, seeds resampled), matched seeds; reported with 95 % CI, no claim without CI excluding 0",
+  "table": "Block 63 T10 (ablations / transfer / recipe), T1 / T2 (baselines)",
+  "contrasts": [
+   {
+    "part": "A",
+    "variant": "hrsa-combo-nohr",
+    "reference": "hrsa-combo",
+    "datasets": [
+     "cracktree",
+     "deepcrack"
+    ],
+    "question": "gain of the full-resolution path in the final model"
+   },
+   {
+    "part": "C",
+    "variant": "unet-hr",
+    "reference": "unet",
+    "datasets": [
+     "cracktree",
+     "deepcrack"
+    ],
+    "question": "does the path transfer to a generic decoder"
+   },
+   {
+    "part": "D",
+    "variant": "unet-bg25",
+    "reference": "unet",
+    "datasets": [
+     "crack500"
+    ],
+    "question": "crack-free windows in a baseline (crops and full photographs)"
+   },
+   {
+    "part": "E",
+    "variant": "hrsa-combo-noasa",
+    "reference": "hrsa-combo",
+    "datasets": [
+     "deepcrack"
+    ],
+    "question": "contribution of ASA"
+   },
+   {
+    "part": "B, F",
+    "variant": "(main runs)",
+    "reference": "T1 / T2 as registered",
+    "datasets": [
+     "deepcrack",
+     "crack500",
+     "cracktree",
+     "crackmix"
+    ],
+    "question": "baseline completion"
+   }
+  ]
+ },
+ "final_selection": {
+  "file": "V2_SELECTION_FINAL.json",
+  "sha256": "e31a769116060bf154e47ece7a6b3d77affec08e3c02e43354c116c9297c7318",
+  "winner": "D"
+ },
+ "jobs": [
+  "abl__hrsa-combo-nohr__cracktree__s101",
+  "abl__hrsa-combo-nohr__cracktree__s202",
+  "abl__hrsa-combo-nohr__cracktree__s303",
+  "main__unet__cracktree__s202",
+  "main__unet__cracktree__s303",
+  "unethr__unet-hr__cracktree__s101",
+  "unethr__unet-hr__cracktree__s202",
+  "unethr__unet-hr__cracktree__s303",
+  "abl__hrsa-combo-nohr__deepcrack__s101",
+  "abl__hrsa-combo-nohr__deepcrack__s202",
+  "abl__hrsa-combo-nohr__deepcrack__s303",
+  "abl__unet-bg25__crack500__s101",
+  "abl__unet-bg25__crack500__s202",
+  "abl__unet-bg25__crack500__s303",
+  "main__unet__crackmix__s202",
+  "main__unet__crackmix__s303",
+  "abl__hrsa-combo-noasa__deepcrack__s101",
+  "abl__hrsa-combo-noasa__deepcrack__s202",
+  "abl__hrsa-combo-noasa__deepcrack__s303",
+  "unethr__unet-hr__deepcrack__s101",
+  "unethr__unet-hr__deepcrack__s202",
+  "unethr__unet-hr__deepcrack__s303",
+  "main__segformer__crack500__s101",
+  "main__segformer__crackmix__s101",
+  "main__segformer__cracktree__s101",
+  "main__segformer__deepcrack__s101"
+ ],
+ "priorities": {
+  "abl__hrsa-combo-nohr__cracktree__s101": 1,
+  "abl__hrsa-combo-nohr__cracktree__s202": 1,
+  "abl__hrsa-combo-nohr__cracktree__s303": 1,
+  "main__unet__cracktree__s202": 2,
+  "main__unet__cracktree__s303": 2,
+  "unethr__unet-hr__cracktree__s101": 2,
+  "unethr__unet-hr__cracktree__s202": 2,
+  "unethr__unet-hr__cracktree__s303": 2,
+  "abl__hrsa-combo-nohr__deepcrack__s101": 3,
+  "abl__hrsa-combo-nohr__deepcrack__s202": 3,
+  "abl__hrsa-combo-nohr__deepcrack__s303": 3,
+  "abl__unet-bg25__crack500__s101": 4,
+  "abl__unet-bg25__crack500__s202": 4,
+  "abl__unet-bg25__crack500__s303": 4,
+  "main__unet__crackmix__s202": 5,
+  "main__unet__crackmix__s303": 5,
+  "abl__hrsa-combo-noasa__deepcrack__s101": 6,
+  "abl__hrsa-combo-noasa__deepcrack__s202": 6,
+  "abl__hrsa-combo-noasa__deepcrack__s303": 6,
+  "unethr__unet-hr__deepcrack__s101": 7,
+  "unethr__unet-hr__deepcrack__s202": 7,
+  "unethr__unet-hr__deepcrack__s303": 7,
+  "main__segformer__crack500__s101": 8,
+  "main__segformer__crackmix__s101": 8,
+  "main__segformer__cracktree__s101": 8,
+  "main__segformer__deepcrack__s101": 8
+ },
+ "settings_from": {
+  "abl__hrsa-combo-nohr__cracktree__s101": {
+   "reference": "v2__hrsa-combo__cracktree__s101",
+   "change": {
+    "variant": {
+     "hr_ch": 48,
+     "hr": false
+    },
+    "seed": 101
+   },
+   "part": "A"
+  },
+  "abl__hrsa-combo-nohr__cracktree__s202": {
+   "reference": "main__hrsa-combo__cracktree__s202",
+   "change": {
+    "variant": {
+     "hr_ch": 48,
+     "hr": false
+    },
+    "seed": 202
+   },
+   "part": "A"
+  },
+  "abl__hrsa-combo-nohr__cracktree__s303": {
+   "reference": "main__hrsa-combo__cracktree__s303",
+   "change": {
+    "variant": {
+     "hr_ch": 48,
+     "hr": false
+    },
+    "seed": 303
+   },
+   "part": "A"
+  },
+  "abl__hrsa-combo-nohr__deepcrack__s101": {
+   "reference": "v2__hrsa-combo__deepcrack__s101",
+   "change": {
+    "variant": {
+     "hr_ch": 48,
+     "hr": false
+    },
+    "seed": 101
+   },
+   "part": "A"
+  },
+  "abl__hrsa-combo-nohr__deepcrack__s202": {
+   "reference": "main__hrsa-combo__deepcrack__s202",
+   "change": {
+    "variant": {
+     "hr_ch": 48,
+     "hr": false
+    },
+    "seed": 202
+   },
+   "part": "A"
+  },
+  "abl__hrsa-combo-nohr__deepcrack__s303": {
+   "reference": "main__hrsa-combo__deepcrack__s303",
+   "change": {
+    "variant": {
+     "hr_ch": 48,
+     "hr": false
+    },
+    "seed": 303
+   },
+   "part": "A"
+  },
+  "main__unet__cracktree__s202": {
+   "reference": "main__unet__cracktree__s101",
+   "change": {
+    "seed": 202
+   },
+   "part": "B"
+  },
+  "main__unet__cracktree__s303": {
+   "reference": "main__unet__cracktree__s101",
+   "change": {
+    "seed": 303
+   },
+   "part": "B"
+  },
+  "main__unet__crackmix__s202": {
+   "reference": "main__unet__crackmix__s101",
+   "change": {
+    "seed": 202
+   },
+   "part": "B"
+  },
+  "main__unet__crackmix__s303": {
+   "reference": "main__unet__crackmix__s101",
+   "change": {
+    "seed": 303
+   },
+   "part": "B"
+  },
+  "unethr__unet-hr__cracktree__s101": {
+   "reference": "main__unet__cracktree__s101",
+   "change": {
+    "variant": {
+     "hr": true
+    },
+    "seed": 101
+   },
+   "part": "C"
+  },
+  "unethr__unet-hr__cracktree__s202": {
+   "reference": "main__unet__cracktree__s101",
+   "change": {
+    "variant": {
+     "hr": true
+    },
+    "seed": 202
+   },
+   "part": "C"
+  },
+  "unethr__unet-hr__cracktree__s303": {
+   "reference": "main__unet__cracktree__s101",
+   "change": {
+    "variant": {
+     "hr": true
+    },
+    "seed": 303
+   },
+   "part": "C"
+  },
+  "unethr__unet-hr__deepcrack__s101": {
+   "reference": "main__unet__deepcrack__s101",
+   "change": {
+    "variant": {
+     "hr": true
+    },
+    "seed": 101
+   },
+   "part": "C"
+  },
+  "unethr__unet-hr__deepcrack__s202": {
+   "reference": "main__unet__deepcrack__s202",
+   "change": {
+    "variant": {
+     "hr": true
+    },
+    "seed": 202
+   },
+   "part": "C"
+  },
+  "unethr__unet-hr__deepcrack__s303": {
+   "reference": "main__unet__deepcrack__s303",
+   "change": {
+    "variant": {
+     "hr": true
+    },
+    "seed": 303
+   },
+   "part": "C"
+  },
+  "abl__unet-bg25__crack500__s101": {
+   "reference": "main__unet__crack500__s101",
+   "change": {
+    "bg": {
+     "source": "grid_crackfree",
+     "ratio": 0.25
+    }
+   },
+   "part": "D"
+  },
+  "abl__unet-bg25__crack500__s202": {
+   "reference": "main__unet__crack500__s202",
+   "change": {
+    "bg": {
+     "source": "grid_crackfree",
+     "ratio": 0.25
+    }
+   },
+   "part": "D"
+  },
+  "abl__unet-bg25__crack500__s303": {
+   "reference": "main__unet__crack500__s303",
+   "change": {
+    "bg": {
+     "source": "grid_crackfree",
+     "ratio": 0.25
+    }
+   },
+   "part": "D"
+  },
+  "abl__hrsa-combo-noasa__deepcrack__s101": {
+   "reference": "v2__hrsa-combo__deepcrack__s101",
+   "change": {
+    "variant": {
+     "hr_ch": 48,
+     "asa": false
+    },
+    "seed": 101
+   },
+   "part": "E"
+  },
+  "abl__hrsa-combo-noasa__deepcrack__s202": {
+   "reference": "main__hrsa-combo__deepcrack__s202",
+   "change": {
+    "variant": {
+     "hr_ch": 48,
+     "asa": false
+    },
+    "seed": 202
+   },
+   "part": "E"
+  },
+  "abl__hrsa-combo-noasa__deepcrack__s303": {
+   "reference": "main__hrsa-combo__deepcrack__s303",
+   "change": {
+    "variant": {
+     "hr_ch": 48,
+     "asa": false
+    },
+    "seed": 303
+   },
+   "part": "E"
+  },
+  "main__segformer__deepcrack__s101": {
+   "reference": "registered spec (PREREG matrix, amendment-1 schedule)",
+   "change": {},
+   "part": "F"
+  },
+  "main__segformer__crack500__s101": {
+   "reference": "registered spec (PREREG matrix, amendment-1 schedule)",
+   "change": {},
+   "part": "F"
+  },
+  "main__segformer__cracktree__s101": {
+   "reference": "registered spec (PREREG matrix, amendment-1 schedule)",
+   "change": {},
+   "part": "F"
+  },
+  "main__segformer__crackmix__s101": {
+   "reference": "registered spec (PREREG matrix, amendment-1 schedule)",
+   "change": {},
+   "part": "F"
+  }
+ },
+ "spec_hashes": {
+  "abl__hrsa-combo-nohr__cracktree__s101": "a674d5706543",
+  "abl__hrsa-combo-nohr__cracktree__s202": "2eac4417e63d",
+  "abl__hrsa-combo-nohr__cracktree__s303": "71093834eca7",
+  "abl__hrsa-combo-nohr__deepcrack__s101": "07269f6afb3e",
+  "abl__hrsa-combo-nohr__deepcrack__s202": "9099161c54a7",
+  "abl__hrsa-combo-nohr__deepcrack__s303": "bfa89c0e4765",
+  "main__unet__cracktree__s202": "1fa5938ef517",
+  "main__unet__cracktree__s303": "8e9180d13f63",
+  "main__unet__crackmix__s202": "1aca4c7d50da",
+  "main__unet__crackmix__s303": "b7f7722b7288",
+  "unethr__unet-hr__cracktree__s101": "d5a6115da3aa",
+  "unethr__unet-hr__cracktree__s202": "7326312aca5a",
+  "unethr__unet-hr__cracktree__s303": "f376259a2e22",
+  "unethr__unet-hr__deepcrack__s101": "49560ae0143f",
+  "unethr__unet-hr__deepcrack__s202": "7294a07901e0",
+  "unethr__unet-hr__deepcrack__s303": "dfb04bcb9794",
+  "abl__unet-bg25__crack500__s101": "35bc65712254",
+  "abl__unet-bg25__crack500__s202": "9b6bbb73f9af",
+  "abl__unet-bg25__crack500__s303": "09fc6789771e",
+  "abl__hrsa-combo-noasa__deepcrack__s101": "1ddaa0507816",
+  "abl__hrsa-combo-noasa__deepcrack__s202": "7d53ab6a7e07",
+  "abl__hrsa-combo-noasa__deepcrack__s303": "d4f6aa7494e9"
+ },
+ "scripts": {
+  "v3lib.py": "131f88c74461767e",
+  "models_v3.py": "e5461a3eec86c1c9",
+  "train_v3.py": "4eec90b6a8cbe8ab",
+  "eval_v3.py": "882a4cf535bb6990",
+  "queue_v3.py": "d032c783cdd5025a",
+  "plan_v3.py": "23cfd335c3ef09be"
+ },
+ "previous_amendments": {
+  "AMENDMENT_01.json": "3b1815d3b54a5b7da764ad3abef1730448dc610b83ab5e85359bafa4a77df268",
+  "AMENDMENT_02.json": "b042d932bb76de0c672538d5bbddabf85550458132705f99be813ad23260f2f0",
+  "AMENDMENT_03.json": "2ebb05c4c5ac7aa5b3512909b0621f35a44eb1b78ca521c8c8ca137082e41ce4",
+  "AMENDMENT_04.json": "2a8c98e4f00bacaddcfb2ea63c0de74750d3e0c5016fe31a32e8d97728d456d2",
+  "AMENDMENT_05.json": "d61e671a3a26c92304ce756abcbfdb3820f79859301d16b4f9b831a7b56c5090"
+ },
+ "abl_key": "91bceff14ef4f997",
+ "amended": [],
+ "deferred": [],
+ "reactivated": [
+  "main__segformer__crack500__s101",
+  "main__segformer__crackmix__s101",
+  "main__segformer__cracktree__s101",
+  "main__segformer__deepcrack__s101",
+  "main__unet__crackmix__s202",
+  "main__unet__crackmix__s303",
+  "main__unet__cracktree__s202",
+  "main__unet__cracktree__s303"
+ ],
+ "started_unchanged": [],
+ "added": [
+  "abl__hrsa-combo-noasa__deepcrack__s101",
+  "abl__hrsa-combo-noasa__deepcrack__s202",
+  "abl__hrsa-combo-noasa__deepcrack__s303",
+  "abl__hrsa-combo-nohr__cracktree__s101",
+  "abl__hrsa-combo-nohr__cracktree__s202",
+  "abl__hrsa-combo-nohr__cracktree__s303",
+  "abl__hrsa-combo-nohr__deepcrack__s101",
+  "abl__hrsa-combo-nohr__deepcrack__s202",
+  "abl__hrsa-combo-nohr__deepcrack__s303",
+  "abl__unet-bg25__crack500__s101",
+  "abl__unet-bg25__crack500__s202",
+  "abl__unet-bg25__crack500__s303",
+  "unethr__unet-hr__cracktree__s101",
+  "unethr__unet-hr__cracktree__s202",
+  "unethr__unet-hr__cracktree__s303",
+  "unethr__unet-hr__deepcrack__s101",
+  "unethr__unet-hr__deepcrack__s202",
+  "unethr__unet-hr__deepcrack__s303"
+ ],
+ "reprioritised": [
+  "main__segformer__crack500__s101",
+  "main__segformer__crackmix__s101",
+  "main__segformer__cracktree__s101",
+  "main__segformer__deepcrack__s101",
+  "main__unet__crackmix__s202",
+  "main__unet__crackmix__s303"
+ ],
+ "restarted": []
+}

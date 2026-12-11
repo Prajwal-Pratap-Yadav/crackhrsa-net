@@ -1,0 +1,111 @@
+{
+ "amendment": 5,
+ "created": "2026-11-15 11:38:27 UTC",
+ "reason": "three seeds on every dataset for the central comparison (final v2 model vs DCMA-Net): seeds 202 and 303 on CrackTree and CrackMix, which had one seed. Decided while the runs of amendment 4 were still training and before any analysis block (62 / 63 / 65) was run on them, i.e. without a test value of the final v2 model.",
+ "final_selection": {
+  "file": "V2_SELECTION_FINAL.json",
+  "sha256": "e31a769116060bf154e47ece7a6b3d77affec08e3c02e43354c116c9297c7318",
+  "winner": "D"
+ },
+ "seeds": [
+  202,
+  303
+ ],
+ "datasets": [
+  "cracktree",
+  "crackmix"
+ ],
+ "with_unet": false,
+ "with_v1": false,
+ "settings_from": {
+  "main__dcma__cracktree__s202": "main__dcma__cracktree__s101",
+  "main__hrsa-combo__cracktree__s202": "v2__hrsa-combo__cracktree__s101",
+  "main__dcma__cracktree__s303": "main__dcma__cracktree__s101",
+  "main__hrsa-combo__cracktree__s303": "v2__hrsa-combo__cracktree__s101",
+  "main__dcma__crackmix__s202": "main__dcma__crackmix__s101",
+  "main__hrsa-combo__crackmix__s202": "main__hrsa-combo__crackmix__s101",
+  "main__dcma__crackmix__s303": "main__dcma__crackmix__s101",
+  "main__hrsa-combo__crackmix__s303": "main__hrsa-combo__crackmix__s101"
+ },
+ "cap_rule": "as amendment 4: a model-dataset pair whose seed 101 needed the registered 1.5x repeat is trained with that cap; runs that reach their cap are flagged (T14)",
+ "jobs": [
+  "main__dcma__cracktree__s202",
+  "main__hrsa-combo__cracktree__s202",
+  "main__dcma__cracktree__s303",
+  "main__hrsa-combo__cracktree__s303",
+  "main__dcma__crackmix__s202",
+  "main__hrsa-combo__crackmix__s202",
+  "main__dcma__crackmix__s303",
+  "main__hrsa-combo__crackmix__s303"
+ ],
+ "priorities": {
+  "main__dcma__cracktree__s202": 4,
+  "main__hrsa-combo__cracktree__s202": 4,
+  "main__dcma__cracktree__s303": 5,
+  "main__hrsa-combo__cracktree__s303": 5,
+  "main__dcma__crackmix__s202": 6,
+  "main__hrsa-combo__crackmix__s202": 6,
+  "main__dcma__crackmix__s303": 7,
+  "main__hrsa-combo__crackmix__s303": 7
+ },
+ "held_evaluations_first": [
+  "v2__hrsa-hr48__cracktree__s101",
+  "v2__hrsa-bcedice__cracktree__s101",
+  "v2__hrsa-hr48__deepcrack__s101",
+  "v2__hrsa-hr48__crack500__s101",
+  "v2__hrsa-bg25__crack500__s101",
+  "v2__hrsa-bcedice__deepcrack__s101",
+  "v2__hrsa-bcedice__crack500__s101"
+ ],
+ "queue_fix": "queue_v3.py: in the last 30 min of a session a run that only waits for its evaluation is no longer picked again and again (scheduling only)",
+ "spec_hashes": {
+  "main__dcma__cracktree__s202": "14cb978eb258",
+  "main__hrsa-combo__cracktree__s202": "c375d59b3bb8",
+  "main__dcma__cracktree__s303": "a7266fb388f2",
+  "main__hrsa-combo__cracktree__s303": "a0681938b89d",
+  "main__dcma__crackmix__s202": "63d44467942e",
+  "main__hrsa-combo__crackmix__s202": "30956f0bad08",
+  "main__dcma__crackmix__s303": "8d81d5b3c27a",
+  "main__hrsa-combo__crackmix__s303": "58a944ea81ad"
+ },
+ "scripts": {
+  "v3lib.py": "131f88c74461767e",
+  "models_v3.py": "e5461a3eec86c1c9",
+  "train_v3.py": "4eec90b6a8cbe8ab",
+  "eval_v3.py": "882a4cf535bb6990",
+  "queue_v3.py": "d032c783cdd5025a",
+  "plan_v3.py": "23cfd335c3ef09be"
+ },
+ "previous_amendments": {
+  "AMENDMENT_01.json": "3b1815d3b54a5b7da764ad3abef1730448dc610b83ab5e85359bafa4a77df268",
+  "AMENDMENT_02.json": "b042d932bb76de0c672538d5bbddabf85550458132705f99be813ad23260f2f0",
+  "AMENDMENT_03.json": "2ebb05c4c5ac7aa5b3512909b0621f35a44eb1b78ca521c8c8ca137082e41ce4",
+  "AMENDMENT_04.json": "2a8c98e4f00bacaddcfb2ea63c0de74750d3e0c5016fe31a32e8d97728d456d2"
+ },
+ "seeds_key": "ae204e36a4707954",
+ "amended": [
+  "main__dcma__cracktree__s202",
+  "main__dcma__cracktree__s303"
+ ],
+ "deferred": [],
+ "reactivated": [
+  "main__dcma__crackmix__s202",
+  "main__dcma__crackmix__s303",
+  "main__dcma__cracktree__s202",
+  "main__dcma__cracktree__s303"
+ ],
+ "started_unchanged": [],
+ "added": [
+  "main__hrsa-combo__crackmix__s202",
+  "main__hrsa-combo__crackmix__s303",
+  "main__hrsa-combo__cracktree__s202",
+  "main__hrsa-combo__cracktree__s303"
+ ],
+ "reprioritised": [
+  "main__dcma__crackmix__s202",
+  "main__dcma__crackmix__s303",
+  "main__dcma__cracktree__s202",
+  "main__dcma__cracktree__s303"
+ ],
+ "restarted": []
+}

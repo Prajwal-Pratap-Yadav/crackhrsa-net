@@ -1,0 +1,148 @@
+{
+ "created": "2026-11-08 04:46:06 UTC",
+ "winner": "D",
+ "winner_variant": {
+  "hr_ch": 48
+ },
+ "winner_loss": "bcedice",
+ "device": "Tesla T4",
+ "tool": "as Block 57: FlopCounterMode 1x3x384x544; fp16 autocast, 10 warm-up + 50 timed, CUDA events",
+ "note": "the loss and the crack-free training windows do not change the network; only the variant does",
+ "models": {
+  "v2-final": {
+   "params_M": 37.833,
+   "size_MB_fp32": 151.33,
+   "size_MiB_fp32": 144.32,
+   "GFLOPs": 128.98,
+   "GMACs": 64.49,
+   "bs1": {
+    "ms_per_batch": 56.29,
+    "ms_per_image": 56.29,
+    "peak_MB": 525.9
+   },
+   "bs1_tta": {
+    "ms_per_batch": 222.72,
+    "ms_per_image": 222.72,
+    "peak_MB": 528.8
+   },
+   "bs4": {
+    "ms_per_batch": 206.78,
+    "ms_per_image": 51.7,
+    "peak_MB": 1407.0
+   },
+   "bs4_tta": {
+    "ms_per_batch": 856.95,
+    "ms_per_image": 214.24,
+    "peak_MB": 1418.9
+   }
+  },
+  "hrsa": {
+   "params_M": 37.637,
+   "size_MB_fp32": 150.55,
+   "size_MiB_fp32": 143.57,
+   "GFLOPs": 91.9,
+   "GMACs": 45.95,
+   "bs1": {
+    "ms_per_batch": 44.54,
+    "ms_per_image": 44.54,
+    "peak_MB": 434.8
+   },
+   "bs1_tta": {
+    "ms_per_batch": 175.77,
+    "ms_per_image": 175.77,
+    "peak_MB": 437.6
+   },
+   "bs4": {
+    "ms_per_batch": 151.24,
+    "ms_per_image": 37.81,
+    "peak_MB": 1036.7
+   },
+   "bs4_tta": {
+    "ms_per_batch": 593.56,
+    "ms_per_image": 148.39,
+    "peak_MB": 1046.4
+   }
+  },
+  "unet": {
+   "params_M": 32.577,
+   "size_MB_fp32": 130.31,
+   "size_MiB_fp32": 124.27,
+   "GFLOPs": 60.45,
+   "GMACs": 30.22,
+   "bs1": {
+    "ms_per_batch": 21.97,
+    "ms_per_image": 21.97,
+    "peak_MB": 327.4
+   },
+   "bs1_tta": {
+    "ms_per_batch": 85.17,
+    "ms_per_image": 85.17,
+    "peak_MB": 330.3
+   },
+   "bs4": {
+    "ms_per_batch": 76.98,
+    "ms_per_image": 19.25,
+    "peak_MB": 698.8
+   },
+   "bs4_tta": {
+    "ms_per_batch": 305.32,
+    "ms_per_image": 76.33,
+    "peak_MB": 710.2
+   }
+  },
+  "deepcrack": {
+   "params_M": 14.72,
+   "size_MB_fp32": 58.88,
+   "size_MiB_fp32": 56.15,
+   "GFLOPs": 127.84,
+   "GMACs": 63.92,
+   "bs1": {
+    "ms_per_batch": 12.91,
+    "ms_per_image": 12.91,
+    "peak_MB": 171.3
+   },
+   "bs1_tta": {
+    "ms_per_batch": 50.57,
+    "ms_per_image": 50.57,
+    "peak_MB": 205.8
+   },
+   "bs4": {
+    "ms_per_batch": 41.83,
+    "ms_per_image": 10.46,
+    "peak_MB": 483.0
+   },
+   "bs4_tta": {
+    "ms_per_batch": 167.35,
+    "ms_per_image": 41.84,
+    "peak_MB": 523.8
+   }
+  },
+  "dcma-trained": {
+   "params_M": 9.357,
+   "size_MB_fp32": 37.43,
+   "size_MiB_fp32": 35.7,
+   "GFLOPs": 154.86,
+   "GMACs": 77.43,
+   "bs1": {
+    "ms_per_batch": 43.94,
+    "ms_per_image": 43.94,
+    "peak_MB": 324.6
+   },
+   "bs1_tta": {
+    "ms_per_batch": 174.32,
+    "ms_per_image": 174.32,
+    "peak_MB": 328.5
+   },
+   "bs4": {
+    "ms_per_batch": 168.9,
+    "ms_per_image": 42.22,
+    "peak_MB": 1093.2
+   },
+   "bs4_tta": {
+    "ms_per_batch": 671.07,
+    "ms_per_image": 167.77,
+    "peak_MB": 1104.5
+   }
+  }
+ }
+}

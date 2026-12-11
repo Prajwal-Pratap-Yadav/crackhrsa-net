@@ -1,0 +1,33 @@
+{
+ "warmup": 5,
+ "save_every_s": 600,
+ "lmod": null,
+ "scale": 1.0,
+ "model": "unet",
+ "variant": {},
+ "loss": "bcedice",
+ "opt": "adamw",
+ "wd": 0.05,
+ "enc_mult": 0.25,
+ "pretrained": true,
+ "group": "pilot",
+ "dataset": "deepcrack",
+ "seed": 101,
+ "epochs": 150,
+ "patience": 40,
+ "min_delta": 0.005,
+ "bs": 8,
+ "accum": 3,
+ "eval": {
+  "extras": [],
+  "ckpts": [],
+  "bs": 8
+ },
+ "keep": "none",
+ "id": "pilot__unet__lr0.0004",
+ "lr": 0.0004,
+ "pilot_of": "unet",
+ "pilot_overrides": [
+  "lr"
+ ]
+}

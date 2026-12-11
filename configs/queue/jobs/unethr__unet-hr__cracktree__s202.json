@@ -1,0 +1,38 @@
+{
+ "warmup": 5,
+ "save_every_s": 600,
+ "lmod": null,
+ "scale": 1.0,
+ "model": "unet",
+ "variant": {
+  "hr": true
+ },
+ "loss": "bcedice",
+ "opt": "adamw",
+ "wd": 0.05,
+ "enc_mult": 0.25,
+ "pretrained": true,
+ "group": "unethr",
+ "dataset": "cracktree",
+ "seed": 202,
+ "epochs": 250,
+ "patience": 50,
+ "min_delta": 0.05,
+ "bs": 8,
+ "accum": 3,
+ "pilot_key": "unet",
+ "eval": {
+  "extras": [
+   "cross",
+   "external"
+  ],
+  "ckpts": [
+   "C1",
+   "C2",
+   "C3"
+  ],
+  "bs": 8
+ },
+ "keep": "C1_s101",
+ "id": "unethr__unet-hr__cracktree__s202"
+}

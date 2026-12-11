@@ -1,0 +1,78 @@
+{
+  "report": {
+    "deepcrack": {
+      "train": 300,
+      "test": 237,
+      "target": [
+        300,
+        237
+      ]
+    },
+    "crack500": {
+      "train": 1088,
+      "test": 725,
+      "target": [
+        1088,
+        725
+      ]
+    },
+    "cracktree": {
+      "train": 810,
+      "test": 206,
+      "target": [
+        810,
+        206
+      ]
+    },
+    "crackmix": {
+      "train": 2198,
+      "test": 1168,
+      "target": [
+        2198,
+        1168
+      ]
+    }
+  },
+  "stats": {
+    "deepcrack": {
+      "train": {
+        "kept": 300,
+        "density": 0.0291,
+        "align": 0.459
+      },
+      "test": {
+        "kept": 237,
+        "density": 0.0411,
+        "align": 0.415
+      }
+    },
+    "crack500": {
+      "train": {
+        "kept": 1088,
+        "density": 0.0892,
+        "align": 0.579
+      },
+      "test": {
+        "kept": 725,
+        "density": 0.0889,
+        "align": 0.712
+      }
+    },
+    "cracktree": {
+      "train": {
+        "kept": 810,
+        "density": 0.0038,
+        "align": 0.388
+      },
+      "test": {
+        "kept": 206,
+        "density": 0.0088,
+        "align": 0.449
+      }
+    }
+  },
+  "fixed": {
+    "transposed": 3,
+    "dropped": 0
+  }
+}

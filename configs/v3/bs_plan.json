@@ -1,0 +1,12 @@
+{
+ "dcma@1": 8,
+ "dcma@2": 2,
+ "deepcrack@1": 8,
+ "deeplab@1": 8,
+ "hrsa@1": 8,
+ "hrsa@2": 2,
+ "segformer@1": 8,
+ "unet@1": 8,
+ "unet@2": 4,
+ "unet0@1": 8
+}

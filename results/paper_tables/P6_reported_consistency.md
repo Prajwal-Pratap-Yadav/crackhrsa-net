@@ -1,0 +1,70 @@
+**Internal consistency of the reported values**
+
+| Dataset | Method | F1 reported | 2PR/(P+R) | diff | IoU reported | IoU implied by F1 (global) | diff |
+|---|---|---|---|---|---|---|---|
+| DeepCrack | UNet | 69.88 | 69.88 | +0.00 | 51.90 | 53.70 | -1.80 |
+| DeepCrack | SegNet | 70.96 | 70.96 | +0.00 | 53.41 | 54.99 | -1.58 |
+| DeepCrack | PSPNet | 70.68 | 70.70 | -0.02 | 53.25 | 54.66 | -1.41 |
+| DeepCrack | DeepLabV3 | 70.51 | 70.53 | -0.02 | 52.88 | 54.45 | -1.57 |
+| DeepCrack | ResUNet++ | 71.14 | 71.14 | -0.00 | 53.72 | 55.21 | -1.49 |
+| DeepCrack | AttenUNet | 70.94 | 70.96 | -0.02 | 52.91 | 54.97 | -2.06 |
+| DeepCrack | UNet++ | 71.31 | 71.34 | -0.03 | 53.74 | 55.41 | -1.67 |
+| DeepCrack | DeepCrack1 | 71.77 | 71.80 | -0.03 | 54.65 | 55.97 | -1.32 |
+| DeepCrack | DeepCrack2 | 72.11 | 72.12 | -0.01 | 55.10 | 56.38 | -1.28 |
+| DeepCrack | CrackSegNet | 71.13 | 71.13 | +0.00 | 53.59 | 55.20 | -1.61 |
+| DeepCrack | RUCNet | 70.49 | 70.50 | -0.01 | 53.33 | 54.43 | -1.10 |
+| DeepCrack | STRNet | 70.34 | 70.35 | -0.01 | 52.39 | 54.25 | -1.86 |
+| DeepCrack | ADCNet | 71.94 | 71.96 | -0.02 | 54.72 | 56.18 | -1.46 |
+| DeepCrack | TransMUNet | 72.63 | 72.64 | -0.01 | 56.04 | 57.02 | -0.98 |
+| DeepCrack | CrackformerII | 72.22 | 72.24 | -0.02 | 55.64 | 56.52 | -0.88 |
+| DeepCrack | DCMA-Net | 73.41 | 73.42 | -0.01 | 57.12 | 57.99 | -0.87 |
+| CRACK500 | UNet | 70.51 | 70.57 | -0.06 | 53.56 | 54.45 | -0.89 |
+| CRACK500 | SegNet | 71.76 | 71.76 | -0.00 | 55.12 | 55.96 | -0.84 |
+| CRACK500 | PSPNet | 73.14 | 73.15 | -0.01 | 56.76 | 57.65 | -0.89 |
+| CRACK500 | DeepLabV3 | 72.73 | 72.74 | -0.01 | 56.41 | 57.15 | -0.74 |
+| CRACK500 | ResUNet++ | 72.35 | 72.38 | -0.03 | 55.72 | 56.68 | -0.96 |
+| CRACK500 | AttenUNet | 73.28 | 73.31 | -0.03 | 57.03 | 57.83 | -0.80 |
+| CRACK500 | UNet++ | 73.43 | 73.44 | -0.01 | 57.15 | 58.02 | -0.87 |
+| CRACK500 | DeepCrack1 | 74.18 | 74.24 | -0.06 | 58.24 | 58.96 | -0.72 |
+| CRACK500 | DeepCrack2 | 74.27 | 74.30 | -0.03 | 58.27 | 59.07 | -0.80 |
+| CRACK500 | CrackSegNet | 73.65 | 73.67 | -0.02 | 57.40 | 58.29 | -0.89 |
+| CRACK500 | RUCNet | 72.53 | 72.54 | -0.01 | 55.76 | 56.90 | -1.14 |
+| CRACK500 | STRNet | 72.73 | 72.73 | -0.00 | 56.42 | 57.15 | -0.73 |
+| CRACK500 | ADCNet | 74.63 | 74.67 | -0.04 | 58.61 | 59.53 | -0.92 |
+| CRACK500 | TransMUNet | 74.84 | 74.85 | -0.01 | 58.83 | 59.80 | -0.97 |
+| CRACK500 | CrackformerII | 74.16 | 74.16 | -0.00 | 57.84 | 58.93 | -1.09 |
+| CRACK500 | DCMA-Net | 75.64 | 75.64 | +0.00 | 59.84 | 60.82 | -0.98 |
+| CrackTree | UNet | 77.96 | 77.98 | -0.02 | 63.40 | 63.88 | -0.48 |
+| CrackTree | SegNet | 69.03 | 69.04 | -0.01 | 52.11 | 52.71 | -0.60 |
+| CrackTree | PSPNet | 32.23 | 32.23 | +0.00 | 18.08 | 19.21 | -1.13 |
+| CrackTree | DeepLabV3 | 58.30 | 58.31 | -0.01 | 41.02 | 41.14 | -0.12 |
+| CrackTree | ResUNet++ | 78.84 | 78.85 | -0.01 | 64.93 | 65.07 | -0.14 |
+| CrackTree | AttenUNet | 79.28 | 79.28 | +0.00 | 65.30 | 65.67 | -0.37 |
+| CrackTree | UNet++ | 79.82 | 79.81 | +0.01 | 65.94 | 66.42 | -0.48 |
+| CrackTree | DeepCrack1 | 76.16 | 76.17 | -0.01 | 61.25 | 61.50 | -0.25 |
+| CrackTree | DeepCrack2 | 77.07 | 77.08 | -0.01 | 62.35 | 62.69 | -0.34 |
+| CrackTree | CrackSegNet | 75.98 | 75.98 | -0.00 | 61.01 | 61.26 | -0.25 |
+| CrackTree | RUCNet | 79.91 | 79.91 | -0.00 | 66.40 | 66.54 | -0.14 |
+| CrackTree | STRNet | 75.44 | 75.48 | -0.04 | 60.34 | 60.57 | -0.23 |
+| CrackTree | ADCNet | 79.92 | 79.92 | +0.00 | 66.41 | 66.56 | -0.15 |
+| CrackTree | TransMUNet | 80.04 | 80.05 | -0.01 | 66.72 | 66.72 | -0.00 |
+| CrackTree | CrackformerII | 80.50 | 80.50 | -0.00 | 67.43 | 67.36 | +0.07 |
+| CrackTree | DCMA-Net | 81.74 | 81.74 | -0.00 | 69.02 | 69.12 | -0.10 |
+| CrackMix | UNet | 67.80 | 67.80 | -0.00 | 49.23 | 51.29 | -2.06 |
+| CrackMix | SegNet | 66.32 | 66.34 | -0.02 | 48.11 | 49.61 | -1.50 |
+| CrackMix | PSPNet | 64.75 | 64.78 | -0.03 | 47.77 | 47.87 | -0.10 |
+| CrackMix | DeepLabV3 | 67.28 | 67.29 | -0.01 | 49.20 | 50.69 | -1.49 |
+| CrackMix | ResUNet++ | 68.04 | 68.07 | -0.03 | 49.85 | 51.56 | -1.71 |
+| CrackMix | AttenUNet | 69.22 | 69.22 | -0.00 | 51.02 | 52.93 | -1.91 |
+| CrackMix | UNet++ | 70.63 | 70.67 | -0.04 | 52.58 | 54.60 | -2.02 |
+| CrackMix | DeepCrack1 | 70.93 | 70.95 | -0.02 | 53.18 | 54.95 | -1.77 |
+| CrackMix | DeepCrack2 | 71.46 | 71.53 | -0.07 | 53.84 | 55.59 | -1.75 |
+| CrackMix | CrackSegNet | 69.50 | 69.64 | -0.14 | 51.41 | 53.26 | -1.85 |
+| CrackMix | RUCNet | 71.05 | 71.15 | -0.10 | 53.56 | 55.10 | -1.54 |
+| CrackMix | STRNet | 66.97 | 67.15 | -0.18 | 48.42 | 50.34 | -1.92 |
+| CrackMix | ADCNet | 73.96 | 73.97 | -0.01 | 57.09 | 58.68 | -1.59 |
+| CrackMix | TransMUNet | 73.66 | 73.70 | -0.04 | 56.47 | 58.30 | -1.83 |
+| CrackMix | CrackformerII | 73.87 | 73.89 | -0.02 | 56.90 | 58.57 | -1.67 |
+| CrackMix | DCMA-Net | 75.67 | 75.70 | -0.03 | 59.38 | 60.86 | -1.48 |
+
+Under global accumulation IoU = F1/(2 - F1) exactly. Reported IoU minus that value: median -0.98, range -2.06 to +0.07 over 64 rows; F1 matches 2PR/(P+R) to rounding. The reported IoU therefore does not come from the same global confusion matrix as the reported F1 (per-image averaging is the simplest explanation).

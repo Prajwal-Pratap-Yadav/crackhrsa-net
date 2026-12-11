@@ -1,0 +1,141 @@
+model,dataset,rule,seeds,total length err %,per-image |length err| %,mean width err px,p95 width err px,component count err
+CrackHRSA-Net v2 (final),deepcrack,DEF,3,4.34+-0.90,15.81+-0.56,-1.59+-0.18,-3.28+-0.22,-0.35+-0.09
+CrackHRSA-Net v2 (final),deepcrack,T_R1,3,4.03+-0.79,15.84+-0.60,-1.69+-0.16,-3.46+-0.22,-0.29+-0.06
+CrackHRSA-Net v2 (final),deepcrack,T_R3,3,6.53+-0.57,16.32+-0.34,-0.36+-0.37,-1.52+-0.60,-0.74+-0.10
+CrackHRSA-Net v2 (final),deepcrack,M_R1,3,4.03+-0.79,15.84+-0.60,-1.69+-0.16,-3.46+-0.22,-0.29+-0.06
+CrackHRSA-Net v2 (final),deepcrack,ORIG,3,3.35+-0.26,15.22+-0.45,1.32+-0.19,0.07+-0.24,-0.42+-0.13
+CrackHRSA-Net v2 (final),crack500,DEF,3,-12.25+-0.77,15.47+-0.26,-2.03+-0.31,-5.11+-0.47,-0.37+-0.03
+CrackHRSA-Net v2 (final),crack500,T_R1,3,-10.46+-0.90,14.98+-0.16,-0.54+-0.42,-3.06+-0.66,-0.44+-0.07
+CrackHRSA-Net v2 (final),crack500,T_R3,3,-5.54+-0.37,14.79+-0.26,2.49+-0.49,1.51+-0.65,-0.49+-0.03
+CrackHRSA-Net v2 (final),crack500,M_R1,3,-10.46+-0.90,14.98+-0.16,-0.54+-0.42,-3.06+-0.66,-0.44+-0.07
+CrackHRSA-Net v2 (final),crack500,ORIG,3,-11.43+-0.98,15.15+-0.30,0.60+-0.44,-2.18+-0.67,-0.38+-0.05
+CrackHRSA-Net v2 (final),cracktree,DEF,3,-0.78+-0.17,4.75+-0.18,-0.00+-0.00,0.00+-0.00,20.12+-0.97
+CrackHRSA-Net v2 (final),cracktree,T_R1,3,-1.96+-1.05,4.76+-0.15,-0.00+-0.00,0.00+-0.00,24.39+-4.03
+CrackHRSA-Net v2 (final),cracktree,T_R3,3,5.81+-1.96,8.12+-1.39,0.00+-0.00,0.00+-0.01,2.62+-2.26
+CrackHRSA-Net v2 (final),cracktree,M_R1,3,-1.96+-1.05,4.76+-0.15,-0.00+-0.00,0.00+-0.00,24.39+-4.03
+CrackHRSA-Net v2 (final),cracktree,ORIG,3,1.50+-0.23,5.43+-0.23,-0.00+-0.00,0.00+-0.00,11.85+-0.98
+CrackHRSA-Net v2 (final),crackmix,DEF,3,-4.06+-0.75,13.10+-0.02,-1.62+-0.19,-3.49+-0.17,4.33+-0.22
+CrackHRSA-Net v2 (final),crackmix,T_R1,3,-2.84+-0.91,13.29+-0.04,-1.11+-0.22,-2.75+-0.30,3.51+-0.39
+CrackHRSA-Net v2 (final),crackmix,T_R3,3,5.43+-2.54,19.02+-1.84,0.03+-0.43,-0.23+-0.40,1.58+-0.27
+CrackHRSA-Net v2 (final),crackmix,M_R1,3,-2.84+-0.91,13.29+-0.04,-1.11+-0.22,-2.75+-0.30,3.51+-0.39
+CrackHRSA-Net v2 (final),crackmix,ORIG,3,2.84+-1.75,16.77+-0.90,-0.16+-0.46,-0.83+-0.36,1.87+-0.24
+CrackHRSA-Net v1,deepcrack,DEF,3,-0.74+-0.97,14.31+-0.34,-1.32+-0.03,-3.11+-0.20,-0.43+-0.06
+CrackHRSA-Net v1,deepcrack,T_R1,3,-0.84+-0.99,14.31+-0.33,-1.39+-0.05,-3.18+-0.21,-0.42+-0.06
+CrackHRSA-Net v1,deepcrack,T_R3,3,2.29+-1.05,14.45+-0.12,-0.10+-0.14,-1.46+-0.20,-0.99+-0.10
+CrackHRSA-Net v1,deepcrack,M_R1,3,-0.84+-0.99,14.31+-0.33,-1.39+-0.05,-3.18+-0.21,-0.42+-0.06
+CrackHRSA-Net v1,deepcrack,ORIG,3,-1.73+-0.77,13.95+-0.22,1.39+-0.06,-0.10+-0.23,-0.81+-0.15
+CrackHRSA-Net v1,crack500,DEF,3,0.83+-6.62,17.09+-3.35,-1.73+-1.63,-2.91+-0.87,-0.63+-0.02
+CrackHRSA-Net v1,crack500,T_R1,3,2.43+-6.80,18.12+-3.76,-2.29+-1.61,-3.39+-0.75,-0.63+-0.02
+CrackHRSA-Net v1,crack500,T_R3,3,-3.51+-0.69,14.71+-0.57,3.41+-0.33,2.62+-0.42,-0.65+-0.04
+CrackHRSA-Net v1,crack500,M_R1,3,-3.05+-3.16,15.42+-1.11,-1.03+-0.82,-2.78+-0.46,-0.62+-0.00
+CrackHRSA-Net v1,crack500,ORIG,3,3.18+-11.46,19.18+-7.40,-2.31+-2.93,-3.30+-1.75,-0.64+-0.02
+CrackHRSA-Net v1,cracktree,DEF,1,-0.63,4.90,-0.00,0.00,20.54
+CrackHRSA-Net v1,cracktree,T_R1,1,-1.12,4.87,-0.00,0.00,22.23
+CrackHRSA-Net v1,cracktree,T_R3,1,5.93,8.32,0.00,0.00,1.93
+CrackHRSA-Net v1,cracktree,M_R1,1,-1.12,4.87,-0.00,0.00,22.23
+CrackHRSA-Net v1,cracktree,ORIG,1,1.43,5.54,-0.00,0.00,12.58
+CrackHRSA-Net v1,crackmix,DEF,1,-2.07,14.63,-2.89,-5.04,4.84
+CrackHRSA-Net v1,crackmix,T_R1,1,-4.09,12.92,-1.74,-3.96,4.12
+CrackHRSA-Net v1,crackmix,T_R3,1,-2.60,12.89,0.72,-0.99,1.54
+CrackHRSA-Net v1,crackmix,M_R1,1,-4.09,12.92,-1.74,-3.96,4.12
+CrackHRSA-Net v1,crackmix,ORIG,1,-4.57,12.92,0.74,-1.36,-0.16
+DCMA-Net (re-impl.),deepcrack,DEF,3,-2.55+-2.31,15.05+-0.91,-1.68+-0.10,-3.48+-0.16,-0.16+-0.05
+DCMA-Net (re-impl.),deepcrack,T_R1,3,-2.55+-2.32,14.98+-0.95,-1.68+-0.02,-3.46+-0.03,-0.15+-0.04
+DCMA-Net (re-impl.),deepcrack,T_R3,3,2.17+-3.09,16.03+-0.61,-0.67+-0.10,-1.83+-0.28,-0.28+-0.14
+DCMA-Net (re-impl.),deepcrack,M_R1,3,-2.55+-2.32,14.98+-0.95,-1.68+-0.02,-3.46+-0.03,-0.15+-0.04
+DCMA-Net (re-impl.),deepcrack,ORIG,3,-1.90+-2.50,15.34+-0.81,1.29+-0.08,-0.01+-0.12,-0.12+-0.15
+DCMA-Net (re-impl.),crack500,DEF,3,-11.18+-1.09,15.68+-0.66,-1.76+-0.50,-4.64+-0.45,-0.35+-0.04
+DCMA-Net (re-impl.),crack500,T_R1,3,-7.26+-1.54,15.96+-1.32,0.04+-0.60,-1.72+-0.84,-0.36+-0.12
+DCMA-Net (re-impl.),crack500,T_R3,3,1.70+-5.10,19.90+-4.42,3.01+-1.09,3.46+-1.08,-0.28+-0.27
+DCMA-Net (re-impl.),crack500,M_R1,3,-9.36+-3.22,15.94+-1.28,0.51+-0.57,-1.77+-0.74,-0.31+-0.08
+DCMA-Net (re-impl.),crack500,ORIG,3,-9.03+-1.23,15.45+-0.54,1.37+-0.14,-0.62+-0.58,-0.33+-0.12
+DCMA-Net (re-impl.),cracktree,DEF,3,1.44+-0.30,5.16+-0.19,-0.00+-0.00,0.00+-0.00,12.53+-1.14
+DCMA-Net (re-impl.),cracktree,T_R1,3,0.87+-0.70,5.03+-0.21,-0.00+-0.00,0.00+-0.00,14.22+-2.35
+DCMA-Net (re-impl.),cracktree,T_R3,3,12.09+-0.52,12.77+-0.26,0.03+-0.00,0.16+-0.01,-1.07+-0.07
+DCMA-Net (re-impl.),cracktree,M_R1,3,0.87+-0.70,5.03+-0.21,-0.00+-0.00,0.00+-0.00,14.22+-2.35
+DCMA-Net (re-impl.),cracktree,ORIG,3,3.83+-0.42,6.27+-0.25,-0.00+-0.00,0.00+-0.00,6.62+-1.24
+DCMA-Net (re-impl.),crackmix,DEF,3,-3.66+-0.68,14.44+-0.87,-2.33+-0.41,-4.54+-0.30,3.41+-0.25
+DCMA-Net (re-impl.),crackmix,T_R1,3,-1.34+-2.16,14.93+-1.51,-1.43+-0.17,-3.05+-0.28,2.53+-0.05
+DCMA-Net (re-impl.),crackmix,T_R3,3,5.02+-4.43,18.98+-4.59,0.10+-0.42,-0.17+-0.22,1.53+-0.34
+DCMA-Net (re-impl.),crackmix,M_R1,3,-1.34+-2.16,14.93+-1.51,-1.43+-0.17,-3.05+-0.28,2.53+-0.05
+DCMA-Net (re-impl.),crackmix,ORIG,3,2.66+-2.42,17.03+-2.52,-0.19+-0.51,-0.89+-0.17,1.69+-0.36
+ConvNeXtV2 U-Net,deepcrack,DEF,3,-1.71+-1.73,14.51+-0.59,-1.55+-0.09,-3.31+-0.24,-0.32+-0.17
+ConvNeXtV2 U-Net,deepcrack,T_R1,3,-1.93+-2.11,14.51+-0.57,-1.59+-0.19,-3.38+-0.35,-0.30+-0.14
+ConvNeXtV2 U-Net,deepcrack,T_R3,3,2.03+-1.64,15.07+-0.17,-0.40+-0.23,-1.66+-0.43,-0.92+-0.12
+ConvNeXtV2 U-Net,deepcrack,M_R1,3,-1.93+-2.11,14.51+-0.57,-1.59+-0.19,-3.38+-0.35,-0.30+-0.14
+ConvNeXtV2 U-Net,deepcrack,ORIG,3,-0.87+-1.69,14.49+-0.43,1.27+-0.10,-0.14+-0.25,-0.50+-0.14
+ConvNeXtV2 U-Net,crack500,DEF,3,-11.71+-0.47,14.80+-0.17,-1.46+-0.53,-4.23+-0.80,-0.31+-0.10
+ConvNeXtV2 U-Net,crack500,T_R1,3,-10.20+-0.48,14.41+-0.20,-0.09+-0.87,-2.29+-1.26,-0.39+-0.11
+ConvNeXtV2 U-Net,crack500,T_R3,3,-6.79+-0.29,13.72+-0.18,3.25+-1.15,2.55+-1.85,-0.47+-0.13
+ConvNeXtV2 U-Net,crack500,M_R1,3,-10.20+-0.48,14.41+-0.20,-0.09+-0.87,-2.29+-1.26,-0.39+-0.11
+ConvNeXtV2 U-Net,crack500,ORIG,3,-9.57+-0.32,14.27+-0.10,0.49+-0.68,-1.46+-1.01,-0.41+-0.12
+ConvNeXtV2 U-Net,cracktree,DEF,3,-3.89+-0.46,5.63+-0.06,-0.00+-0.00,0.00+-0.00,18.62+-0.31
+ConvNeXtV2 U-Net,cracktree,T_R1,3,-3.03+-0.73,5.36+-0.12,-0.00+-0.00,0.00+-0.00,16.30+-1.20
+ConvNeXtV2 U-Net,cracktree,T_R3,3,1.85+-0.98,5.54+-0.46,0.00+-0.00,0.00+-0.01,4.80+-1.33
+ConvNeXtV2 U-Net,cracktree,M_R1,3,-3.03+-0.73,5.36+-0.12,-0.00+-0.00,0.00+-0.00,16.30+-1.20
+ConvNeXtV2 U-Net,cracktree,ORIG,3,-2.81+-1.11,5.34+-0.16,-0.00+-0.00,0.00+-0.00,15.71+-2.21
+ConvNeXtV2 U-Net,crackmix,DEF,3,-6.41+-1.29,12.77+-0.08,-1.59+-0.59,-3.57+-0.86,2.72+-0.52
+ConvNeXtV2 U-Net,crackmix,T_R1,3,-5.02+-1.22,12.60+-0.06,-1.07+-0.36,-2.78+-0.51,2.03+-0.19
+ConvNeXtV2 U-Net,crackmix,T_R3,3,-1.54+-1.75,12.84+-0.54,0.79+-0.38,0.03+-0.48,0.83+-0.17
+ConvNeXtV2 U-Net,crackmix,M_R1,3,-5.02+-1.22,12.60+-0.06,-1.07+-0.36,-2.78+-0.51,2.03+-0.19
+ConvNeXtV2 U-Net,crackmix,ORIG,3,-2.68+-2.02,12.76+-0.53,0.64+-0.20,-0.48+-0.40,0.94+-0.10
+SegFormer-B2,deepcrack,DEF,1,-1.63,15.09,-1.75,-3.64,0.73
+SegFormer-B2,deepcrack,T_R1,1,-2.00,15.15,-1.81,-3.75,0.76
+SegFormer-B2,deepcrack,T_R3,1,6.05,17.13,-0.78,-2.02,-0.01
+SegFormer-B2,deepcrack,M_R1,1,-2.00,15.15,-1.81,-3.75,0.76
+SegFormer-B2,deepcrack,ORIG,1,2.18,15.26,1.38,0.22,0.19
+SegFormer-B2,crack500,DEF,1,-11.70,15.03,-1.88,-5.08,0.13
+SegFormer-B2,crack500,T_R1,1,-10.20,14.53,-0.69,-3.47,0.03
+SegFormer-B2,crack500,T_R3,1,-5.91,14.23,2.63,1.19,-0.14
+SegFormer-B2,crack500,M_R1,1,-10.20,14.53,-0.69,-3.47,0.03
+SegFormer-B2,crack500,ORIG,1,-11.73,14.93,0.55,-2.52,0.10
+SegFormer-B2,cracktree,DEF,1,-9.84,9.11,0.10,0.88,50.43
+SegFormer-B2,cracktree,T_R1,1,-7.78,7.67,0.13,0.95,42.81
+SegFormer-B2,cracktree,T_R3,1,-3.22,5.21,0.26,1.74,24.35
+SegFormer-B2,cracktree,M_R1,1,-7.78,7.67,0.13,0.95,42.81
+SegFormer-B2,cracktree,ORIG,1,-28.96,25.30,0.02,0.03,61.95
+SegFormer-B2,crackmix,DEF,1,-8.79,14.14,-1.28,-3.16,8.60
+SegFormer-B2,crackmix,T_R1,1,-7.87,13.84,-0.96,-2.73,7.98
+SegFormer-B2,crackmix,T_R3,1,-2.15,13.37,1.05,0.17,4.03
+SegFormer-B2,crackmix,M_R1,1,-7.87,13.84,-0.96,-2.73,7.98
+SegFormer-B2,crackmix,ORIG,1,-3.26,13.31,0.67,-0.36,4.65
+"DeepCrack (Liu, re-impl.)",deepcrack,DEF,1,-10.50,21.05,-2.40,-4.53,0.41
+"DeepCrack (Liu, re-impl.)",deepcrack,T_R1,1,-6.11,20.20,-1.84,-3.60,0.24
+"DeepCrack (Liu, re-impl.)",deepcrack,T_R3,1,0.78,20.36,-0.86,-1.91,0.19
+"DeepCrack (Liu, re-impl.)",deepcrack,M_R1,1,-6.11,20.20,-1.84,-3.60,0.24
+"DeepCrack (Liu, re-impl.)",deepcrack,ORIG,1,-4.08,19.27,1.14,-0.04,0.84
+"DeepCrack (Liu, re-impl.)",crack500,DEF,1,-21.11,22.16,-0.79,-4.69,-0.29
+"DeepCrack (Liu, re-impl.)",crack500,T_R1,1,-17.11,20.24,2.19,-0.23,-0.33
+"DeepCrack (Liu, re-impl.)",crack500,T_R3,1,-11.55,18.97,6.23,6.07,-0.25
+"DeepCrack (Liu, re-impl.)",crack500,M_R1,1,-17.11,20.24,2.19,-0.23,-0.33
+"DeepCrack (Liu, re-impl.)",crack500,ORIG,1,-16.78,20.03,2.57,0.25,-0.31
+"DeepCrack (Liu, re-impl.)",cracktree,DEF,1,-1.02,4.76,-0.00,0.00,41.50
+"DeepCrack (Liu, re-impl.)",cracktree,T_R1,1,-2.79,5.26,-0.00,0.00,43.56
+"DeepCrack (Liu, re-impl.)",cracktree,T_R3,1,5.43,7.19,0.00,0.00,31.91
+"DeepCrack (Liu, re-impl.)",cracktree,M_R1,1,-2.79,5.26,-0.00,0.00,43.56
+"DeepCrack (Liu, re-impl.)",cracktree,ORIG,1,-0.15,4.71,-0.00,0.00,40.40
+"DeepCrack (Liu, re-impl.)",crackmix,DEF,1,120.76,179.97,-9.96,-10.61,10.80
+"DeepCrack (Liu, re-impl.)",crackmix,T_R1,1,132.33,191.40,-9.51,-9.45,10.15
+"DeepCrack (Liu, re-impl.)",crackmix,T_R3,1,165.02,228.99,-8.57,-6.54,8.01
+"DeepCrack (Liu, re-impl.)",crackmix,M_R1,1,132.33,191.40,-9.51,-9.45,10.15
+"DeepCrack (Liu, re-impl.)",crackmix,ORIG,1,160.89,224.14,-8.66,-6.86,8.21
+Exp. I checkpoint,deepcrack,DEF,1,2.50,14.77,-0.81,-1.94,-0.57
+Exp. I checkpoint,deepcrack,T_R1,1,1.82,14.61,-1.07,-2.20,-0.53
+Exp. I checkpoint,deepcrack,T_R3,1,12.05,19.68,0.26,-0.08,-0.71
+Exp. I checkpoint,deepcrack,M_R1,1,1.82,14.61,-1.07,-2.20,-0.53
+Exp. I checkpoint,deepcrack,ORIG,1,1.02,14.00,1.93,1.05,-0.90
+Exp. I checkpoint,crack500,DEF,1,-4.61,14.50,-0.32,-2.19,-0.64
+Exp. I checkpoint,crack500,T_R1,1,-2.43,15.14,-1.22,-3.22,-0.64
+Exp. I checkpoint,crack500,T_R3,1,-2.11,14.96,2.32,1.18,-0.59
+Exp. I checkpoint,crack500,M_R1,1,-2.43,15.14,-1.22,-3.22,-0.64
+Exp. I checkpoint,crack500,ORIG,1,-4.61,14.50,-0.32,-2.19,-0.64
+Exp. I checkpoint,cracktree,DEF,1,1.94,5.07,-0.00,0.00,10.80
+Exp. I checkpoint,cracktree,T_R1,1,0.33,4.63,-0.00,0.00,17.55
+Exp. I checkpoint,cracktree,T_R3,1,5.50,7.28,0.00,0.00,1.22
+Exp. I checkpoint,cracktree,M_R1,1,0.33,4.63,-0.00,0.00,17.55
+Exp. I checkpoint,cracktree,ORIG,1,2.62,5.39,-0.00,0.00,8.26
+Exp. I checkpoint,crackmix,DEF,1,-2.61,12.78,0.32,-0.67,2.24
+Exp. I checkpoint,crackmix,T_R1,1,7.41,21.61,-2.60,-3.39,3.78
+Exp. I checkpoint,crackmix,T_R3,1,-0.36,13.37,1.94,1.47,0.38
+Exp. I checkpoint,crackmix,M_R1,1,7.41,21.61,-2.60,-3.39,3.78
+Exp. I checkpoint,crackmix,ORIG,1,-2.40,12.86,0.50,-0.42,1.95

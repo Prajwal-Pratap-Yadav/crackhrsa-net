@@ -1,0 +1,39 @@
+\begin{table*}[!t]
+\centering
+\caption{Segmentation results on the DeepCrack dataset (global accumulation)}
+\label{tab:P1_global_deepcrack}
+\begin{tabular}{lccccc}
+\toprule
+Method & n & P (\%) & IoU (\%) & R (\%) & F1 (\%) \\
+\midrule
+\multicolumn{6}{l}{\textit{Reported in DCMA-Net's paper (Yan et al., 2025; Table 2)$^\dagger$}} \\
+UNet (Ronneberger et al., 2015) & $^\dagger$ & 57.38 $\pm$ 1.04 & 51.90 $\pm$ 1.26 & 89.34 $\pm$ 0.81 & 69.88 $\pm$ 0.97 \\
+SegNet (Badrinarayanan et al., 2017) & $^\dagger$ & 59.11 $\pm$ 0.39 & 53.41 $\pm$ 0.06 & 88.75 $\pm$ 0.60 & 70.96 $\pm$ 0.15 \\
+PSPNet (Zhao et al., 2017) & $^\dagger$ & 59.11 $\pm$ 1.16 & 53.25 $\pm$ 0.92 & 87.95 $\pm$ 2.59 & 70.68 $\pm$ 0.68 \\
+DeepLabV3 (Chen et al., 2018) & $^\dagger$ & 58.56 $\pm$ 1.14 & 52.88 $\pm$ 1.21 & 88.64 $\pm$ 2.33 & 70.51 $\pm$ 0.89 \\
+ResUNet++ (Jha et al., 2019) & $^\dagger$ & 60.13 $\pm$ 0.81 & 53.72 $\pm$ 0.80 & 87.10 $\pm$ 1.32 & 71.14 $\pm$ 0.54 \\
+AttenUNet (Oktay et al., 2018) & $^\dagger$ & 60.12 $\pm$ 1.06 & 52.91 $\pm$ 0.77 & 86.56 $\pm$ 2.09 & 70.94 $\pm$ 0.52 \\
+UNet++ (Zhou et al., 2018) & $^\dagger$ & 60.15 $\pm$ 1.15 & 53.74 $\pm$ 0.29 & 87.63 $\pm$ 1.95 & 71.31 $\pm$ 0.20 \\
+DeepCrack1 (Liu et al., 2019) & $^\dagger$ & 59.99 $\pm$ 1.85 & 54.65 $\pm$ 1.17 & 89.41 $\pm$ 1.69 & 71.77 $\pm$ 0.92 \\
+DeepCrack2 (Zou et al., 2018) & $^\dagger$ & 60.37 $\pm$ 0.31 & 55.10 $\pm$ 0.72 & 89.55 $\pm$ 1.77 & 72.11 $\pm$ 0.41 \\
+CrackSegNet (Ran et al., 2021) & $^\dagger$ & 59.71 $\pm$ 0.34 & 53.59 $\pm$ 0.19 & 87.95 $\pm$ 0.77 & 71.13 $\pm$ 0.09 \\
+RUCNet (Yu et al., 2022) & $^\dagger$ & 58.63 $\pm$ 1.32 & 53.33 $\pm$ 1.23 & 88.40 $\pm$ 0.86 & 70.49 $\pm$ 0.93 \\
+STRNet (Kang and Cha, 2022) & $^\dagger$ & 58.53 $\pm$ 0.66 & 52.39 $\pm$ 1.07 & 88.14 $\pm$ 1.85 & 70.34 $\pm$ 0.62 \\
+ADCNet (Yan et al., 2022) & $^\dagger$ & 60.33 $\pm$ 0.80 & 54.72 $\pm$ 0.33 & 89.13 $\pm$ 1.92 & 71.94 $\pm$ 0.11 \\
+TransMUNet (Tao et al., 2023) & $^\dagger$ & 61.36 $\pm$ 0.72 & 56.04 $\pm$ 0.21 & 88.99 $\pm$ 1.53 & 72.63 $\pm$ 0.15 \\
+CrackformerII (Liu et al., 2023) & $^\dagger$ & 60.62 $\pm$ 1.27 & 55.64 $\pm$ 0.37 & 89.37 $\pm$ 1.35 & 72.22 $\pm$ 0.46 \\
+DCMA-Net (Yan et al., 2025) & $^\dagger$ & 62.07 $\pm$ 0.63 & 57.12 $\pm$ 0.25 & 89.84 $\pm$ 0.93 & 73.41 $\pm$ 0.18 \\
+\multicolumn{6}{l}{\textit{Experiment I (original submission; single run; ORIG operating point)}} \\
+CrackHRSA-Net (τ = 0.10, r = +1) & 1 & 73.45 & 67.94 & 90.05 & 80.91 \\
+CrackHRSA-Net + flip-TTA (τ = 0.24, r = +1) & 1 & 73.17 & 68.69 & 91.82 & 81.44 \\
+\multicolumn{6}{l}{\textit{Re-trained here under one protocol (C1 checkpoint, T\_R1 frozen on validation; mean $\pm$ SD over n = 1/3 seeds (101, 202, 303))}} \\
+CrackHRSA-Net v2 (ours, final) & 3 & 89.55 $\pm$ 0.58 & \textbf{71.74 $\pm$ 0.87} & \textbf{78.30 $\pm$ 1.48} & \textbf{83.54 $\pm$ 0.59} \\
+CrackHRSA-Net v1 (ours, before the v2 screening) & 3 & 89.72 $\pm$ 0.04 & 71.48 $\pm$ 0.52 & 77.85 $\pm$ 0.61 & 83.37 $\pm$ 0.35 \\
+DCMA-Net (re-implemented) & 3 & 89.72 $\pm$ 0.27 & 68.90 $\pm$ 1.80 & 74.81 $\pm$ 2.19 & 81.57 $\pm$ 1.26 \\
+DeepCrack (Liu et al.; re-impl.) & 1 & 88.42 & 67.47 & 74.01 & 80.57 \\
+ConvNeXt V2 U-Net & 3 & 89.88 $\pm$ 0.38 & 70.31 $\pm$ 1.92 & 76.37 $\pm$ 2.54 & 82.56 $\pm$ 1.31 \\
+SegFormer-B2 & 1 & \textbf{90.91} & 70.85 & 76.25 & 82.94 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize $^\dagger$ As reported by Yan et al. (2025) with mean $\pm$ SD; their number of runs, binarisation threshold and metric aggregation are not stated and these models were not re-run here. Bold: best value within the re-trained group only. Re-trained rows: global pixel accumulation over the test set. Test set: 237 crops of 544 × 384 (the same count as DCMA-Net's Table 1: 237). Runs that reached their epoch cap are the registered repeats with a 1.5x cap: DCMA-Net (re-implemented), DeepCrack (Liu et al.; re-impl.).
+\end{table*}
