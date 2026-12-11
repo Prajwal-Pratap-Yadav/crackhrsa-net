@@ -1,0 +1,52 @@
+{
+ "warmup": 5,
+ "save_every_s": 600,
+ "lmod": null,
+ "scale": 1.0,
+ "model": "deepcrack",
+ "variant": {},
+ "loss": "bcedice_ds",
+ "opt": "adam",
+ "wd": 0.0,
+ "enc_mult": 1.0,
+ "pretrained": false,
+ "group": "cap15",
+ "dataset": "crack500",
+ "seed": 101,
+ "epochs": 225,
+ "patience": 30,
+ "min_delta": 0.05,
+ "bs": 8,
+ "accum": 3,
+ "eval": {
+  "extras": [
+   "photos",
+   "cross",
+   "external",
+   "robust"
+  ],
+  "ckpts": [
+   "C1",
+   "C2",
+   "C3"
+  ],
+  "measure_photos": true,
+  "bs": 8
+ },
+ "keep": "C1",
+ "id": "cap15__deepcrack__crack500__s101",
+ "lr": 0.001,
+ "pilot_choice": {
+  "pilot": "pilot__deepcrack__lr0.001",
+  "overrides": {
+   "lr": 0.001
+  },
+  "val_f1": {
+   "pilot__deepcrack__lr0.0001": 81.92,
+   "pilot__deepcrack__lr0.0003": 85.421,
+   "pilot__deepcrack__lr0.001": 86.122
+  },
+  "excluded_failed": []
+ },
+ "repeat_of": "main__deepcrack__crack500__s101"
+}

@@ -1,0 +1,39 @@
+{
+ "warmup": 5,
+ "save_every_s": 600,
+ "lmod": null,
+ "scale": 1.0,
+ "model": "dcma",
+ "variant": null,
+ "loss": "bcedice",
+ "opt": "adam",
+ "wd": 0.0,
+ "enc_mult": 1.0,
+ "pretrained": false,
+ "group": "main",
+ "dataset": "crack500",
+ "seed": 202,
+ "epochs": 150,
+ "patience": 30,
+ "min_delta": 0.05,
+ "bs": 8,
+ "accum": 3,
+ "pilot_key": "dcma",
+ "eval": {
+  "extras": [
+   "photos",
+   "cross",
+   "external",
+   "robust"
+  ],
+  "ckpts": [
+   "C1",
+   "C2",
+   "C3"
+  ],
+  "measure_photos": false,
+  "bs": 8
+ },
+ "keep": "C1",
+ "id": "main__dcma__crack500__s202"
+}

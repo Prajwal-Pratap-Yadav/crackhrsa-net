@@ -1,0 +1,14 @@
+{
+ "id": "v2val__hrsa-bg25__crack500__s101",
+ "group": "v2val",
+ "model": "hrsa",
+ "dataset": "crack500",
+ "seed": 101,
+ "epochs": 0,
+ "scale": 1.0,
+ "target": "v2__hrsa-bg25__crack500__s101",
+ "after": "v2__hrsa-bg25__crack500__s101",
+ "eval": {
+  "bs": 8
+ }
+}

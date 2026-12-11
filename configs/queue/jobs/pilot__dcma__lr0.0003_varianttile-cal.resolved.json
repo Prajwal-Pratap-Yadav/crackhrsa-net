@@ -1,0 +1,43 @@
+{
+ "warmup": 5,
+ "save_every_s": 600,
+ "lmod": null,
+ "scale": 1.0,
+ "model": "dcma",
+ "variant": {
+  "slice_mode": "tile",
+  "widths": [
+   32,
+   32,
+   64,
+   128,
+   128
+  ]
+ },
+ "loss": "bcedice",
+ "opt": "adam",
+ "wd": 0.0,
+ "enc_mult": 1.0,
+ "pretrained": false,
+ "group": "pilot",
+ "dataset": "deepcrack",
+ "seed": 101,
+ "epochs": 150,
+ "patience": 40,
+ "min_delta": 0.005,
+ "bs": 8,
+ "accum": 3,
+ "eval": {
+  "extras": [],
+  "ckpts": [],
+  "bs": 8
+ },
+ "keep": "none",
+ "id": "pilot__dcma__lr0.0003_varianttile-cal",
+ "lr": 0.0003,
+ "pilot_of": "dcma",
+ "pilot_overrides": [
+  "lr",
+  "variant"
+ ]
+}

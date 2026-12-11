@@ -1,0 +1,49 @@
+{
+ "warmup": 5,
+ "save_every_s": 600,
+ "lmod": null,
+ "scale": 2.0,
+ "model": "hrsa",
+ "variant": {},
+ "loss": "tpcl",
+ "tversky": [
+  0.6,
+  0.4
+ ],
+ "opt": "adamw",
+ "wd": 0.05,
+ "enc_mult": 0.25,
+ "pretrained": true,
+ "group": "s2",
+ "dataset": "cracktree",
+ "seed": 101,
+ "epochs": 250,
+ "patience": 50,
+ "min_delta": 0.05,
+ "loss_cfg": {
+  "w_cldice": 0.22,
+  "w_bound": 0.25,
+  "w_ds": 0.08,
+  "w_thick": 0.25
+ },
+ "bs": 2,
+ "accum": 12,
+ "pilot_key": "hrsa",
+ "eval": {
+  "extras": [
+   "photos",
+   "cross",
+   "external",
+   "robust"
+  ],
+  "ckpts": [
+   "C1",
+   "C2",
+   "C3"
+  ],
+  "measure_photos": true,
+  "bs": 4
+ },
+ "keep": "C1",
+ "id": "s2__hrsa__cracktree__s101"
+}

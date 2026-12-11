@@ -1,0 +1,29 @@
+model,dataset,seeds,ECE %,Brier x100
+CrackHRSA-Net v2 (final),deepcrack,3,1.07+-0.04,1.15+-0.03
+CrackHRSA-Net v2 (final),crack500,3,3.12+-0.13,3.59+-0.08
+CrackHRSA-Net v2 (final),cracktree,3,0.24+-0.00,0.28+-0.00
+CrackHRSA-Net v2 (final),crackmix,3,2.12+-0.05,2.47+-0.03
+CrackHRSA-Net v1,deepcrack,3,1.14+-0.02,1.21+-0.02
+CrackHRSA-Net v1,crack500,3,3.39+-0.21,3.78+-0.11
+CrackHRSA-Net v1,cracktree,1,0.27,0.30
+CrackHRSA-Net v1,crackmix,1,2.68,2.82
+DCMA-Net (re-impl.),deepcrack,3,1.15+-0.08,1.26+-0.08
+DCMA-Net (re-impl.),crack500,3,2.88+-0.03,3.50+-0.01
+DCMA-Net (re-impl.),cracktree,3,0.27+-0.01,0.31+-0.01
+DCMA-Net (re-impl.),crackmix,3,2.16+-0.07,2.57+-0.03
+ConvNeXtV2 U-Net,deepcrack,3,1.13+-0.07,1.21+-0.06
+ConvNeXtV2 U-Net,crack500,3,2.92+-0.21,3.46+-0.13
+ConvNeXtV2 U-Net,cracktree,3,0.37+-0.01,0.43+-0.01
+ConvNeXtV2 U-Net,crackmix,3,2.36+-0.11,2.66+-0.09
+SegFormer-B2,deepcrack,1,1.00,1.11
+SegFormer-B2,crack500,1,2.87,3.43
+SegFormer-B2,cracktree,1,0.79,0.90
+SegFormer-B2,crackmix,1,2.05,2.52
+"DeepCrack (Liu, re-impl.)",deepcrack,1,1.19,1.34
+"DeepCrack (Liu, re-impl.)",crack500,1,2.35,3.54
+"DeepCrack (Liu, re-impl.)",cracktree,1,0.28,0.35
+"DeepCrack (Liu, re-impl.)",crackmix,1,2.20,2.86
+Exp. I checkpoint,deepcrack,1,1.03,1.14
+Exp. I checkpoint,crack500,1,3.17,3.77
+Exp. I checkpoint,cracktree,1,0.30,0.33
+Exp. I checkpoint,crackmix,1,2.86,3.00

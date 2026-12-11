@@ -1,0 +1,104 @@
+2026-10-29 11:37:17 [BLOCK 57] bootstrap OK | torch 2.11.0+cu128 | 2 GPU(s) Tesla T4 | free 11.9 GB | out /kaggle/working/persist/v3
+2026-10-29 12:00:05 [BLOCK 57] GATE PASS (0 fail, 0 warn)
+2026-10-29 12:07:31 [BLOCK 58] bootstrap OK | torch 2.11.0+cu128 | 2 GPU(s) Tesla T4 | free 11.6 GB | out /kaggle/working/persist/v3
+2026-10-29 12:09:52 [BLOCK 58] GATE PASS (0 fail, 0 warn)
+2026-10-29 12:11:48 [BLOCK 59] bootstrap OK | torch 2.11.0+cu128 | 2 GPU(s) Tesla T4 | free 11.6 GB | out /kaggle/working/persist/v3
+2026-10-29 12:11:48 [BLOCK 59] GATE PASS (0 fail, 0 warn)
+2026-10-29 12:11:57 [BLOCK 60] bootstrap OK | torch 2.11.0+cu128 | 2 GPU(s) Tesla T4 | free 11.6 GB | out /kaggle/working/persist/v3
+2026-10-29 13:31:29 [BLOCK 60] GATE PASS (0 fail, 0 warn)
+2026-10-29 13:31:29 [BLOCK 61] bootstrap OK | torch 2.11.0+cu128 | 2 GPU(s) Tesla T4 | free 11.5 GB | out /kaggle/working/persist/v3
+2026-10-29 23:01:55 [BLOCK 61] GATE PASS (0 fail, 0 warn)
+2026-10-30 03:40:57 [BLOCK 61] bootstrap OK | torch 2.11.0+cu128 | 2 GPU(s) Tesla T4 | free 11.0 GB | out /kaggle/working/persist/v3
+2026-10-30 06:46:16 [BLOCK 61] GATE PASS (0 fail, 0 warn)
+2026-10-30 06:53:47 [BLOCK 61] bootstrap OK | torch 2.11.0+cu128 | 2 GPU(s) Tesla T4 | free 11.0 GB | out /kaggle/working/persist/v3
+2026-10-30 08:36:10 [BLOCK 61] GATE PASS (0 fail, 0 warn)
+2026-10-30 08:54:33 [BLOCK 59C] bootstrap OK | torch 2.11.0+cu128 | 2 GPU(s) Tesla T4 | free 10.8 GB | out /kaggle/working/persist/v3
+2026-10-30 08:54:33 [BLOCK 59C] GATE PASS (0 fail, 0 warn)
+2026-10-30 08:55:00 [BLOCK 61] bootstrap OK | torch 2.11.0+cu128 | 2 GPU(s) Tesla T4 | free 10.8 GB | out /kaggle/working/persist/v3
+2026-10-30 20:22:26 [BLOCK 61] GATE PASS (0 fail, 0 warn)
+2026-11-01 14:10:03 [BLOCK 61] bootstrap OK | torch 2.11.0+cu128 | 2 GPU(s) Tesla T4 | free 10.9 GB | out /kaggle/working/persist/v3
+2026-11-02 01:38:30 [BLOCK 61] GATE PASS (0 fail, 0 warn)
+2026-11-02 03:03:15 [BLOCK 61] bootstrap OK | torch 2.11.0+cu128 | 2 GPU(s) Tesla T4 | free 9.7 GB | out /kaggle/working/persist/v3
+2026-11-02 10:59:01 [BLOCK 61] GATE PASS (0 fail, 0 warn)
+2026-11-02 11:03:20 [BLOCK 63] bootstrap OK | torch 2.11.0+cu128 | 2 GPU(s) Tesla T4 | free 10.6 GB | out /kaggle/working/persist/v3
+2026-11-02 11:04:07 [BLOCK 63] GATE PASS (0 fail, 0 warn)
+2026-11-02 11:04:27 [BLOCK 64] bootstrap OK | torch 2.11.0+cu128 | 2 GPU(s) Tesla T4 | free 10.6 GB | out /kaggle/working/persist/v3
+2026-11-02 11:04:31 [BLOCK 64] GATE FAIL (1 fail, 0 warn)
+2026-11-02 11:04:48 [BLOCK 65] bootstrap OK | torch 2.11.0+cu128 | 2 GPU(s) Tesla T4 | free 10.6 GB | out /kaggle/working/persist/v3
+2026-11-02 11:04:48 [BLOCK 65] GATE PASS (0 fail, 0 warn)
+2026-11-03 04:53:56 [BLOCK 59D] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 10.6 GB | out /kaggle/working/persist/v3
+2026-11-03 05:01:26 [BLOCK 59D] GATE PASS (0 fail, 0 warn)
+2026-11-03 05:03:56 [BLOCK 61] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 10.6 GB | out /kaggle/working/persist/v3
+2026-11-03 16:21:23 [BLOCK 61] GATE PASS (0 fail, 0 warn)
+2026-11-07 05:51:02 [BLOCK 59D] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 7.6 GB | out /kaggle/working/persist/v3
+2026-11-07 05:52:52 [BLOCK 59D] GATE PASS (0 fail, 0 warn)
+2026-11-07 05:52:52 [BLOCK 61] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 7.6 GB | out /kaggle/working/persist/v3
+2026-11-07 15:26:58 [BLOCK 61] GATE PASS (0 fail, 0 warn)
+2026-11-07 15:51:47 [BLOCK 67] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 7.0 GB | out /kaggle/working/persist/v3
+2026-11-07 15:51:47 [BLOCK 67] GATE PASS (0 fail, 0 warn)
+2026-11-07 16:26:35 [BLOCK 59E] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 7.0 GB | out /kaggle/working/persist/v3
+2026-11-07 16:26:36 [BLOCK 59E] GATE PASS (0 fail, 0 warn)
+2026-11-07 16:27:06 [BLOCK 61] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 7.0 GB | out /kaggle/working/persist/v3
+2026-11-07 23:02:12 [BLOCK 61] GATE PASS (0 fail, 0 warn)
+2026-11-07 23:05:33 [BLOCK 67B] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 5.5 GB | out /kaggle/working/persist/v3
+2026-11-07 23:05:33 [BLOCK 67B] GATE PASS (0 fail, 0 warn)
+2026-11-07 23:06:19 [BLOCK 63] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 5.5 GB | out /kaggle/working/persist/v3
+2026-11-07 23:07:07 [BLOCK 63] GATE PASS (0 fail, 2 warn)
+2026-11-07 23:07:47 [BLOCK 65] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 5.5 GB | out /kaggle/working/persist/v3
+2026-11-07 23:07:47 [BLOCK 65] GATE PASS (0 fail, 0 warn)
+2026-11-08 04:46:06 [BLOCK 57B] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 5.5 GB | out /kaggle/working/persist/v3
+2026-11-08 04:50:27 [BLOCK 57B] GATE PASS (0 fail, 0 warn)
+2026-11-08 04:52:52 [BLOCK 59F] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 5.5 GB | out /kaggle/working/persist/v3
+2026-11-08 04:54:37 [BLOCK 59F] GATE PASS (0 fail, 0 warn)
+2026-11-08 04:55:17 [BLOCK 61] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 5.5 GB | out /kaggle/working/persist/v3
+2026-11-08 16:13:23 [BLOCK 61] GATE PASS (0 fail, 0 warn)
+2026-11-08 17:52:58 [BLOCK 61] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 6.0 GB | out /kaggle/working/persist/v3
+2026-11-09 05:21:10 [BLOCK 61] GATE PASS (0 fail, 0 warn)
+2026-11-15 11:38:27 [BLOCK 59G] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 4.8 GB | out /kaggle/working/persist/v3
+2026-11-15 11:38:28 [BLOCK 59G] GATE PASS (0 fail, 0 warn)
+2026-11-15 11:38:53 [BLOCK 61] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 4.8 GB | out /kaggle/working/persist/v3
+2026-11-15 23:07:00 [BLOCK 61] GATE PASS (0 fail, 0 warn)
+2026-11-16 07:27:55 [BLOCK 61] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 8.3 GB | out /kaggle/working/persist/v3
+2026-11-16 18:58:22 [BLOCK 61] GATE PASS (0 fail, 0 warn)
+2026-11-16 18:58:23 [BLOCK 63] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 7.5 GB | out /kaggle/working/persist/v3
+2026-11-16 19:00:25 [BLOCK 63] GATE PASS (0 fail, 2 warn)
+2026-11-17 15:08:28 [BLOCK 61] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 7.5 GB | out /kaggle/working/persist/v3
+2026-11-18 02:37:54 [BLOCK 61] GATE PASS (0 fail, 0 warn)
+2026-11-21 20:16:28 [BLOCK 61] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 8.2 GB | out /kaggle/working/persist/v3
+2026-11-21 21:31:35 [BLOCK 61] GATE PASS (0 fail, 0 warn)
+2026-11-21 21:45:55 [BLOCK 63] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 8.4 GB | out /kaggle/working/persist/v3
+2026-11-21 21:48:07 [BLOCK 63] GATE PASS (0 fail, 2 warn)
+2026-11-21 21:53:57 [BLOCK 65] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 8.4 GB | out /kaggle/working/persist/v3
+2026-11-21 21:53:58 [BLOCK 65] GATE PASS (0 fail, 0 warn)
+2026-11-22 19:56:30 [BLOCK 59H] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 8.4 GB | out /kaggle/working/persist/v3
+2026-11-22 19:56:30 [BLOCK 59H] GATE PASS (0 fail, 0 warn)
+2026-11-22 19:56:30 [BLOCK 61] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 8.4 GB | out /kaggle/working/persist/v3
+2026-11-23 05:37:43 [BLOCK 59H] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 6.5 GB | out /kaggle/working/persist/v3
+2026-11-23 05:37:43 [BLOCK 59H] GATE FAIL (1 fail, 0 warn)
+2026-11-23 05:37:43 [BLOCK 61] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 6.5 GB | out /kaggle/working/persist/v3
+2026-11-23 05:40:31 [BLOCK 61] GATE PASS (0 fail, 0 warn)
+2026-11-23 09:44:30 [BLOCK 59H] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 6.5 GB | out /kaggle/working/persist/v3
+2026-11-23 09:44:31 [BLOCK 59H] GATE PASS (0 fail, 0 warn)
+2026-11-23 09:57:52 [BLOCK 61] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 6.5 GB | out /kaggle/working/persist/v3
+2026-11-23 21:27:39 [BLOCK 61] GATE PASS (0 fail, 0 warn)
+2026-11-23 22:48:36 [BLOCK 59I] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 6.4 GB | out /kaggle/working/persist/v3
+2026-11-23 22:48:37 [BLOCK 59I] GATE PASS (0 fail, 0 warn)
+2026-11-23 22:48:37 [BLOCK 61] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 6.4 GB | out /kaggle/working/persist/v3
+2026-11-24 10:32:04 [BLOCK 61] GATE PASS (0 fail, 0 warn)
+2026-12-02 03:49:15 [BLOCK 59I] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 5.8 GB | out /kaggle/working/persist/v3
+2026-12-02 03:49:15 [BLOCK 59I] GATE PASS (0 fail, 0 warn)
+2026-12-02 03:49:15 [BLOCK 61] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 5.8 GB | out /kaggle/working/persist/v3
+2026-12-02 15:32:44 [BLOCK 61] GATE PASS (0 fail, 0 warn)
+2026-12-02 23:21:28 [BLOCK 59I] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 6.3 GB | out /kaggle/working/persist/v3
+2026-12-02 23:21:29 [BLOCK 59I] GATE PASS (0 fail, 0 warn)
+2026-12-02 23:21:29 [BLOCK 61] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 6.3 GB | out /kaggle/working/persist/v3
+2026-12-03 03:50:56 [BLOCK 61] GATE PASS (0 fail, 1 warn)
+2026-12-04 01:31:49 [BLOCK 50P] GATE PASS (0 fail, 0 warn)
+2026-12-04 01:31:49 [BLOCK 59I] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 7.5 GB | out /kaggle/working/persist/v3
+2026-12-04 01:31:50 [BLOCK 59I] GATE PASS (0 fail, 0 warn)
+2026-12-04 01:31:50 [BLOCK 61] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 7.5 GB | out /kaggle/working/persist/v3
+2026-12-04 08:11:38 [BLOCK 61] GATE PASS (0 fail, 0 warn)
+2026-12-04 08:11:40 [BLOCK 63] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 7.2 GB | out /kaggle/working/persist/v3
+2026-12-04 08:14:30 [BLOCK 63] GATE PASS (0 fail, 2 warn)
+2026-12-04 08:14:30 [BLOCK 65] bootstrap OK | torch 2.11.0+cu130 | 2 GPU(s) Tesla T4 | free 7.2 GB | out /kaggle/working/persist/v3
+2026-12-04 08:14:30 [BLOCK 65] GATE PASS (0 fail, 0 warn)

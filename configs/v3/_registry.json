@@ -1,0 +1,17 @@
+{
+ "efficiency.json": {
+  "sha256": "170c624d4bf515cf33587b6a9673b2417786a92ab83161a131963960bf93c7cb",
+  "bytes": 11546,
+  "created": "2026-10-29 12:00:05"
+ },
+ "bs_plan.json": {
+  "sha256": "f2e3155c606c6ae2e4a59f2597f9e024cd8117e7c5d4be6d76869cabc89b6415",
+  "bytes": 156,
+  "created": "2026-10-29 12:00:05"
+ },
+ "efficiency_v2.json": {
+  "sha256": "61771848f5dc37946249b5760281466b1491db5adb77adc5c7f3ae0f1cff0e23",
+  "bytes": 2970,
+  "created": "2026-11-08 04:50:27"
+ }
+}

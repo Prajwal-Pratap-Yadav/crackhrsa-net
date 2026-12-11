@@ -1,0 +1,210 @@
+{
+ "created": "2026-11-07 23:05:33 UTC",
+ "round1": "V2_SELECTION.json",
+ "amendment": "AMENDMENT_03.json",
+ "amendment_sha256": "2ebb05c4c5ac7aa5b3512909b0621f35a44eb1b78ca521c8c8ca137082e41ce4",
+ "rule": {
+  "datasets": [
+   "deepcrack",
+   "crack500",
+   "cracktree"
+  ],
+  "metrics": "validation data only, kept C1 weights of every run (v1 = main CrackHRSA-Net seed 101): F1* = best F1 of the 66 thresholds on the validation crops (global, r = 0; the T_R1 cell), AUC-PR on the validation crops, and on CRACK500 the F1 on the validation source photographs (stitched) at that T_R1 cell; values rounded to 2 decimals before comparison",
+  "non_inferiority": 0.5,
+  "gain_f1": 0.25,
+  "keep_f1": -0.25,
+  "gain_aucpr": 1.0,
+  "gain_photo": 3.0,
+  "tie": 0.1,
+  "text": "A candidate QUALIFIES if (i) its F1* is at least v1's - 0.5 on every dataset and (ii) its mean F1* gain over the three datasets is >= +0.25, or that mean gain is >= -0.25 and either its mean AUC-PR gain is >= +1.0 or its CRACK500 validation-photograph F1 gain is >= +3.0. The WINNER is the qualifying candidate with the largest mean F1* gain; candidates within 0.10 of it are decided by the larger mean AUC-PR gain. No qualifying candidate: v1 stays the model. Two or more qualifying candidates: their combination (all qualifying changes) is screened next in the same way, and the rule is applied once more to the qualifying candidates and the combination. B is not trained where it equals v1 (no crack-free windows: DeepCrack; pool < 5 % of the training crops): there it carries v1's values. The winner is then confirmed on the test sets with new seeds, against re-trained baselines with the same seeds."
+ },
+ "values": {
+  "v1": {
+   "deepcrack": {
+    "f1": 90.65586945117255,
+    "aucpr": 92.27645707521182,
+    "photo_f1": null
+   },
+   "crack500": {
+    "f1": 81.753604349353,
+    "aucpr": 82.74359876035253,
+    "photo_f1": 70.8276764606729
+   },
+   "cracktree": {
+    "f1": 86.30725786970321,
+    "aucpr": 87.48310414116985,
+    "photo_f1": 86.41403744378573
+   }
+  },
+  "A": {
+   "deepcrack": {
+    "f1": 90.8378434579308,
+    "aucpr": 95.73094427303893,
+    "photo_f1": null
+   },
+   "crack500": {
+    "f1": 82.09021305585931,
+    "aucpr": 87.90902450280743,
+    "photo_f1": 75.66070485257632
+   },
+   "cracktree": {
+    "f1": 86.20489567877186,
+    "aucpr": 88.23889038275708,
+    "photo_f1": 86.20707815462396
+   }
+  },
+  "B": {
+   "deepcrack": {
+    "f1": 90.65586945117255,
+    "aucpr": 92.27645707521182,
+    "photo_f1": null
+   },
+   "crack500": {
+    "f1": 81.60685370025377,
+    "aucpr": 82.08967244857305,
+    "photo_f1": 77.83457004844746
+   },
+   "cracktree": {
+    "f1": 86.30725786970321,
+    "aucpr": 87.48310414116985,
+    "photo_f1": 86.41403744378573
+   }
+  },
+  "C": {
+   "deepcrack": {
+    "f1": 90.8452396251823,
+    "aucpr": 92.26246843528476,
+    "photo_f1": null
+   },
+   "crack500": {
+    "f1": 81.85116051445182,
+    "aucpr": 83.19862400990208,
+    "photo_f1": 74.34878255019783
+   },
+   "cracktree": {
+    "f1": 86.65776053536052,
+    "aucpr": 87.5317474698571,
+    "photo_f1": 86.5220745520216
+   }
+  },
+  "D": {
+   "deepcrack": {
+    "f1": 90.81379793064909,
+    "aucpr": 95.92779812640319,
+    "photo_f1": null
+   },
+   "crack500": {
+    "f1": 82.05960675027094,
+    "aucpr": 87.72808333955808,
+    "photo_f1": 80.05278402533683
+   },
+   "cracktree": {
+    "f1": 86.94224693333773,
+    "aucpr": 88.73901699215409,
+    "photo_f1": 86.96122192774445
+   }
+  }
+ },
+ "decision": {
+  "rows": {
+   "A": {
+    "dF": {
+     "deepcrack": 0.18,
+     "crack500": 0.34,
+     "cracktree": -0.11
+    },
+    "dA": {
+     "deepcrack": 3.45,
+     "crack500": 5.17,
+     "cracktree": 0.76
+    },
+    "mean_dF": 0.14,
+    "mean_dA": 3.13,
+    "d_photo": 4.83,
+    "non_inferior": true,
+    "routes": [
+     "AUC-PR",
+     "photographs"
+    ],
+    "qualifies": true
+   },
+   "B": {
+    "dF": {
+     "deepcrack": 0.0,
+     "crack500": -0.14,
+     "cracktree": 0.0
+    },
+    "dA": {
+     "deepcrack": 0.0,
+     "crack500": -0.65,
+     "cracktree": 0.0
+    },
+    "mean_dF": -0.05,
+    "mean_dA": -0.22,
+    "d_photo": 7.0,
+    "non_inferior": true,
+    "routes": [
+     "photographs"
+    ],
+    "qualifies": true
+   },
+   "C": {
+    "dF": {
+     "deepcrack": 0.19,
+     "crack500": 0.1,
+     "cracktree": 0.35
+    },
+    "dA": {
+     "deepcrack": -0.02,
+     "crack500": 0.46,
+     "cracktree": 0.05
+    },
+    "mean_dF": 0.21,
+    "mean_dA": 0.16,
+    "d_photo": 3.52,
+    "non_inferior": true,
+    "routes": [
+     "photographs"
+    ],
+    "qualifies": true
+   },
+   "D": {
+    "dF": {
+     "deepcrack": 0.15,
+     "crack500": 0.31,
+     "cracktree": 0.63
+    },
+    "dA": {
+     "deepcrack": 3.65,
+     "crack500": 4.99,
+     "cracktree": 1.26
+    },
+    "mean_dF": 0.36,
+    "mean_dA": 3.3,
+    "d_photo": 9.22,
+    "non_inferior": true,
+    "routes": [
+     "F1*",
+     "AUC-PR",
+     "photographs"
+    ],
+    "qualifies": true
+   }
+  },
+  "qualifying": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "winner": "D",
+  "combination_next": true
+ },
+ "winner": "D",
+ "winner_runs": {
+  "deepcrack": "v2__hrsa-combo__deepcrack__s101",
+  "crack500": "v2__hrsa-combo__crack500__s101",
+  "cracktree": "v2__hrsa-combo__cracktree__s101"
+ },
+ "test_values_of_candidates": "none (held)"
+}

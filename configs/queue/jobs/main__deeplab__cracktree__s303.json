@@ -1,0 +1,39 @@
+{
+ "warmup": 5,
+ "save_every_s": 600,
+ "lmod": null,
+ "scale": 1.0,
+ "model": "deeplab",
+ "variant": {},
+ "loss": "bcedice",
+ "opt": "adamw",
+ "wd": 0.05,
+ "enc_mult": 0.25,
+ "pretrained": true,
+ "group": "main",
+ "dataset": "cracktree",
+ "seed": 303,
+ "epochs": 250,
+ "patience": 50,
+ "min_delta": 0.05,
+ "bs": 8,
+ "accum": 3,
+ "pilot_key": "deeplab",
+ "eval": {
+  "extras": [
+   "photos",
+   "cross",
+   "external",
+   "robust"
+  ],
+  "ckpts": [
+   "C1",
+   "C2",
+   "C3"
+  ],
+  "measure_photos": false,
+  "bs": 8
+ },
+ "keep": "C1",
+ "id": "main__deeplab__cracktree__s303"
+}

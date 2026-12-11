@@ -1,0 +1,34 @@
+{
+  "deepcrack": {
+    "train": 300,
+    "test": 237,
+    "target": [
+      300,
+      237
+    ]
+  },
+  "crack500": {
+    "train": 1088,
+    "test": 725,
+    "target": [
+      1088,
+      725
+    ]
+  },
+  "cracktree": {
+    "train": 810,
+    "test": 206,
+    "target": [
+      810,
+      206
+    ]
+  },
+  "crackmix": {
+    "train": 2198,
+    "test": 1168,
+    "target": [
+      2198,
+      1168
+    ]
+  }
+}

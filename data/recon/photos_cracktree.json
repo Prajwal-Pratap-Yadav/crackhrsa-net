@@ -1,0 +1,1478 @@
+{
+ "src": "cracktree",
+ "photos": [
+  {
+   "pid": "DSCN6428",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6428.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6428.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 5982
+  },
+  {
+   "pid": "DSCN6429",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6429.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6429.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 7555
+  },
+  {
+   "pid": "DSCN6430",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6430.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6430.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 6363
+  },
+  {
+   "pid": "DSCN6431",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6431.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6431.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 3489
+  },
+  {
+   "pid": "DSCN6432",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6432.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6432.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 4526
+  },
+  {
+   "pid": "DSCN6434",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6434.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6434.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 4743
+  },
+  {
+   "pid": "DSCN6436",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6436.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6436.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 5604
+  },
+  {
+   "pid": "DSCN6437",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6437.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6437.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 6727
+  },
+  {
+   "pid": "DSCN6439",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6439.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6439.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 5514
+  },
+  {
+   "pid": "DSCN6440",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6440.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6440.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 3575
+  },
+  {
+   "pid": "DSCN6441",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6441.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6441.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 3672
+  },
+  {
+   "pid": "DSCN6442",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6442.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6442.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 5189
+  },
+  {
+   "pid": "DSCN6443",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6443.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6443.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 2288
+  },
+  {
+   "pid": "DSCN6444",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6444.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6444.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 1360
+  },
+  {
+   "pid": "DSCN6445",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6445.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6445.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 3676
+  },
+  {
+   "pid": "DSCN6446",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6446.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6446.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 3818
+  },
+  {
+   "pid": "DSCN6447",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6447.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6447.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 3983
+  },
+  {
+   "pid": "DSCN6450",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6450.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6450.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 1524
+  },
+  {
+   "pid": "DSCN6452",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6452.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6452.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 3223
+  },
+  {
+   "pid": "DSCN6453",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6453.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6453.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 2184
+  },
+  {
+   "pid": "DSCN6455",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6455.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6455.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 2368
+  },
+  {
+   "pid": "DSCN6473",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6473.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6473.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 14085
+  },
+  {
+   "pid": "DSCN6761",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6761.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6761.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 4595
+  },
+  {
+   "pid": "DSCN6764",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6764.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6764.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 4354
+  },
+  {
+   "pid": "DSCN6765",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6765.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6765.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 3730
+  },
+  {
+   "pid": "DSCN6766",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6766.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6766.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 3724
+  },
+  {
+   "pid": "DSCN6767",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6767.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6767.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 4771
+  },
+  {
+   "pid": "DSCN6768",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6768.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6768.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 4711
+  },
+  {
+   "pid": "DSCN6769",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6769.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6769.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 7303
+  },
+  {
+   "pid": "DSCN6770",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6770.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6770.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 7849
+  },
+  {
+   "pid": "DSCN6771",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6771.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6771.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 8858
+  },
+  {
+   "pid": "DSCN6772",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6772.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6772.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 7336
+  },
+  {
+   "pid": "DSCN6773",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6773.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6773.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 4736
+  },
+  {
+   "pid": "DSCN6775",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6775.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6775.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 5032
+  },
+  {
+   "pid": "DSCN6776",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6776.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6776.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 4479
+  },
+  {
+   "pid": "DSCN6777",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6777.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6777.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 5291
+  },
+  {
+   "pid": "DSCN6778",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6778.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6778.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 4955
+  },
+  {
+   "pid": "DSCN6780",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6780.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6780.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 4799
+  },
+  {
+   "pid": "DSCN6781",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6781.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6781.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 6153
+  },
+  {
+   "pid": "DSCN6782",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6782.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6782.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 5754
+  },
+  {
+   "pid": "DSCN6783",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6783.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6783.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 4057
+  },
+  {
+   "pid": "DSCN6784",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6784.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6784.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 6270
+  },
+  {
+   "pid": "DSCN6785",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6785.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6785.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 2551
+  },
+  {
+   "pid": "DSCN6786",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/DSCN6786.JPG",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/DSCN6786.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 4168
+  },
+  {
+   "pid": "LiuHuan_SXX_3539",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/LiuHuan_SXX_3539.jpg",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/LiuHuan_SXX_3539.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 13966
+  },
+  {
+   "pid": "LiuHuan_SXX_3540",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/LiuHuan_SXX_3540.jpg",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/LiuHuan_SXX_3540.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 5789
+  },
+  {
+   "pid": "LiuHuan_SXX_3541",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/LiuHuan_SXX_3541.jpg",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/LiuHuan_SXX_3541.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 11730
+  },
+  {
+   "pid": "LiuHuan_SXX_3547",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/LiuHuan_SXX_3547.jpg",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/LiuHuan_SXX_3547.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 6017
+  },
+  {
+   "pid": "LiuHuan_SXX_3552",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/LiuHuan_SXX_3552.jpg",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/LiuHuan_SXX_3552.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 4832
+  },
+  {
+   "pid": "LiuHuan_SXX_3554",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/LiuHuan_SXX_3554.jpg",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/LiuHuan_SXX_3554.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 11751
+  },
+  {
+   "pid": "LiuHuan_SXX_3554a",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/LiuHuan_SXX_3554a.jpg",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/LiuHuan_SXX_3554a.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 13784
+  },
+  {
+   "pid": "LiuHuan_SXX_3560",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/LiuHuan_SXX_3560.jpg",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/LiuHuan_SXX_3560.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 7262
+  },
+  {
+   "pid": "LiuHuan_SXX_3560a",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/LiuHuan_SXX_3560a.jpg",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/LiuHuan_SXX_3560a.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 8904
+  },
+  {
+   "pid": "LiuHuan_SXX_3563",
+   "img": "/kaggle/input/datasets/is4hernandez/cracktree-260/image/LiuHuan_SXX_3563.jpg",
+   "gt": "/kaggle/input/datasets/is4hernandez/cracktree-260/gt/LiuHuan_SXX_3563.bmp",
+   "H": 720,
+   "W": 960,
+   "crack_px": 5617
+  }
+ ],
+ "n_test_crops": 206,
+ "check": {
+  "n_test_crops": 206,
+  "r00_names_equal": true,
+  "r00_missing": [],
+  "r00_extra": [],
+  "pixels_identical": true,
+  "crops_pixel_checked": 206
+ },
+ "crop_xy": [
+  [
+   "DSCN6428",
+   0,
+   0
+  ],
+  [
+   "DSCN6428",
+   0,
+   336
+  ],
+  [
+   "DSCN6428",
+   416,
+   0
+  ],
+  [
+   "DSCN6428",
+   416,
+   336
+  ],
+  [
+   "DSCN6429",
+   0,
+   0
+  ],
+  [
+   "DSCN6429",
+   0,
+   336
+  ],
+  [
+   "DSCN6429",
+   416,
+   0
+  ],
+  [
+   "DSCN6429",
+   416,
+   336
+  ],
+  [
+   "DSCN6430",
+   0,
+   0
+  ],
+  [
+   "DSCN6430",
+   0,
+   336
+  ],
+  [
+   "DSCN6430",
+   416,
+   0
+  ],
+  [
+   "DSCN6430",
+   416,
+   336
+  ],
+  [
+   "DSCN6431",
+   0,
+   336
+  ],
+  [
+   "DSCN6431",
+   416,
+   0
+  ],
+  [
+   "DSCN6431",
+   416,
+   336
+  ],
+  [
+   "DSCN6432",
+   0,
+   0
+  ],
+  [
+   "DSCN6432",
+   0,
+   336
+  ],
+  [
+   "DSCN6432",
+   416,
+   0
+  ],
+  [
+   "DSCN6432",
+   416,
+   336
+  ],
+  [
+   "DSCN6434",
+   0,
+   0
+  ],
+  [
+   "DSCN6434",
+   0,
+   336
+  ],
+  [
+   "DSCN6434",
+   416,
+   0
+  ],
+  [
+   "DSCN6434",
+   416,
+   336
+  ],
+  [
+   "DSCN6436",
+   0,
+   0
+  ],
+  [
+   "DSCN6436",
+   0,
+   336
+  ],
+  [
+   "DSCN6436",
+   416,
+   0
+  ],
+  [
+   "DSCN6436",
+   416,
+   336
+  ],
+  [
+   "DSCN6437",
+   0,
+   0
+  ],
+  [
+   "DSCN6437",
+   0,
+   336
+  ],
+  [
+   "DSCN6437",
+   416,
+   0
+  ],
+  [
+   "DSCN6437",
+   416,
+   336
+  ],
+  [
+   "DSCN6439",
+   0,
+   0
+  ],
+  [
+   "DSCN6439",
+   0,
+   336
+  ],
+  [
+   "DSCN6439",
+   416,
+   0
+  ],
+  [
+   "DSCN6439",
+   416,
+   336
+  ],
+  [
+   "DSCN6440",
+   0,
+   0
+  ],
+  [
+   "DSCN6440",
+   0,
+   336
+  ],
+  [
+   "DSCN6440",
+   416,
+   0
+  ],
+  [
+   "DSCN6440",
+   416,
+   336
+  ],
+  [
+   "DSCN6441",
+   0,
+   0
+  ],
+  [
+   "DSCN6441",
+   0,
+   336
+  ],
+  [
+   "DSCN6441",
+   416,
+   0
+  ],
+  [
+   "DSCN6441",
+   416,
+   336
+  ],
+  [
+   "DSCN6442",
+   0,
+   0
+  ],
+  [
+   "DSCN6442",
+   0,
+   336
+  ],
+  [
+   "DSCN6442",
+   416,
+   0
+  ],
+  [
+   "DSCN6442",
+   416,
+   336
+  ],
+  [
+   "DSCN6443",
+   0,
+   336
+  ],
+  [
+   "DSCN6443",
+   416,
+   0
+  ],
+  [
+   "DSCN6443",
+   416,
+   336
+  ],
+  [
+   "DSCN6444",
+   0,
+   0
+  ],
+  [
+   "DSCN6444",
+   0,
+   336
+  ],
+  [
+   "DSCN6444",
+   416,
+   0
+  ],
+  [
+   "DSCN6444",
+   416,
+   336
+  ],
+  [
+   "DSCN6445",
+   0,
+   0
+  ],
+  [
+   "DSCN6445",
+   0,
+   336
+  ],
+  [
+   "DSCN6445",
+   416,
+   0
+  ],
+  [
+   "DSCN6445",
+   416,
+   336
+  ],
+  [
+   "DSCN6446",
+   0,
+   0
+  ],
+  [
+   "DSCN6446",
+   0,
+   336
+  ],
+  [
+   "DSCN6446",
+   416,
+   0
+  ],
+  [
+   "DSCN6446",
+   416,
+   336
+  ],
+  [
+   "DSCN6447",
+   0,
+   0
+  ],
+  [
+   "DSCN6447",
+   0,
+   336
+  ],
+  [
+   "DSCN6447",
+   416,
+   0
+  ],
+  [
+   "DSCN6447",
+   416,
+   336
+  ],
+  [
+   "DSCN6450",
+   0,
+   0
+  ],
+  [
+   "DSCN6450",
+   0,
+   336
+  ],
+  [
+   "DSCN6450",
+   416,
+   0
+  ],
+  [
+   "DSCN6452",
+   0,
+   0
+  ],
+  [
+   "DSCN6452",
+   0,
+   336
+  ],
+  [
+   "DSCN6452",
+   416,
+   0
+  ],
+  [
+   "DSCN6452",
+   416,
+   336
+  ],
+  [
+   "DSCN6453",
+   0,
+   0
+  ],
+  [
+   "DSCN6453",
+   416,
+   0
+  ],
+  [
+   "DSCN6453",
+   416,
+   336
+  ],
+  [
+   "DSCN6455",
+   0,
+   0
+  ],
+  [
+   "DSCN6455",
+   0,
+   336
+  ],
+  [
+   "DSCN6455",
+   416,
+   0
+  ],
+  [
+   "DSCN6455",
+   416,
+   336
+  ],
+  [
+   "DSCN6473",
+   0,
+   0
+  ],
+  [
+   "DSCN6473",
+   0,
+   336
+  ],
+  [
+   "DSCN6473",
+   416,
+   0
+  ],
+  [
+   "DSCN6473",
+   416,
+   336
+  ],
+  [
+   "DSCN6761",
+   0,
+   0
+  ],
+  [
+   "DSCN6761",
+   0,
+   336
+  ],
+  [
+   "DSCN6761",
+   416,
+   0
+  ],
+  [
+   "DSCN6761",
+   416,
+   336
+  ],
+  [
+   "DSCN6764",
+   0,
+   0
+  ],
+  [
+   "DSCN6764",
+   0,
+   336
+  ],
+  [
+   "DSCN6764",
+   416,
+   0
+  ],
+  [
+   "DSCN6764",
+   416,
+   336
+  ],
+  [
+   "DSCN6765",
+   0,
+   0
+  ],
+  [
+   "DSCN6765",
+   0,
+   336
+  ],
+  [
+   "DSCN6765",
+   416,
+   0
+  ],
+  [
+   "DSCN6765",
+   416,
+   336
+  ],
+  [
+   "DSCN6766",
+   0,
+   0
+  ],
+  [
+   "DSCN6766",
+   0,
+   336
+  ],
+  [
+   "DSCN6766",
+   416,
+   0
+  ],
+  [
+   "DSCN6766",
+   416,
+   336
+  ],
+  [
+   "DSCN6767",
+   0,
+   0
+  ],
+  [
+   "DSCN6767",
+   0,
+   336
+  ],
+  [
+   "DSCN6767",
+   416,
+   0
+  ],
+  [
+   "DSCN6767",
+   416,
+   336
+  ],
+  [
+   "DSCN6768",
+   0,
+   0
+  ],
+  [
+   "DSCN6768",
+   0,
+   336
+  ],
+  [
+   "DSCN6768",
+   416,
+   0
+  ],
+  [
+   "DSCN6768",
+   416,
+   336
+  ],
+  [
+   "DSCN6769",
+   0,
+   0
+  ],
+  [
+   "DSCN6769",
+   0,
+   336
+  ],
+  [
+   "DSCN6769",
+   416,
+   0
+  ],
+  [
+   "DSCN6769",
+   416,
+   336
+  ],
+  [
+   "DSCN6770",
+   0,
+   0
+  ],
+  [
+   "DSCN6770",
+   0,
+   336
+  ],
+  [
+   "DSCN6770",
+   416,
+   0
+  ],
+  [
+   "DSCN6770",
+   416,
+   336
+  ],
+  [
+   "DSCN6771",
+   0,
+   0
+  ],
+  [
+   "DSCN6771",
+   0,
+   336
+  ],
+  [
+   "DSCN6771",
+   416,
+   0
+  ],
+  [
+   "DSCN6771",
+   416,
+   336
+  ],
+  [
+   "DSCN6772",
+   0,
+   0
+  ],
+  [
+   "DSCN6772",
+   0,
+   336
+  ],
+  [
+   "DSCN6772",
+   416,
+   0
+  ],
+  [
+   "DSCN6772",
+   416,
+   336
+  ],
+  [
+   "DSCN6773",
+   0,
+   0
+  ],
+  [
+   "DSCN6773",
+   0,
+   336
+  ],
+  [
+   "DSCN6773",
+   416,
+   0
+  ],
+  [
+   "DSCN6773",
+   416,
+   336
+  ],
+  [
+   "DSCN6775",
+   0,
+   0
+  ],
+  [
+   "DSCN6775",
+   0,
+   336
+  ],
+  [
+   "DSCN6775",
+   416,
+   0
+  ],
+  [
+   "DSCN6775",
+   416,
+   336
+  ],
+  [
+   "DSCN6776",
+   0,
+   0
+  ],
+  [
+   "DSCN6776",
+   0,
+   336
+  ],
+  [
+   "DSCN6776",
+   416,
+   0
+  ],
+  [
+   "DSCN6776",
+   416,
+   336
+  ],
+  [
+   "DSCN6777",
+   0,
+   0
+  ],
+  [
+   "DSCN6777",
+   0,
+   336
+  ],
+  [
+   "DSCN6777",
+   416,
+   0
+  ],
+  [
+   "DSCN6777",
+   416,
+   336
+  ],
+  [
+   "DSCN6778",
+   0,
+   0
+  ],
+  [
+   "DSCN6778",
+   0,
+   336
+  ],
+  [
+   "DSCN6778",
+   416,
+   0
+  ],
+  [
+   "DSCN6778",
+   416,
+   336
+  ],
+  [
+   "DSCN6780",
+   0,
+   0
+  ],
+  [
+   "DSCN6780",
+   0,
+   336
+  ],
+  [
+   "DSCN6780",
+   416,
+   0
+  ],
+  [
+   "DSCN6780",
+   416,
+   336
+  ],
+  [
+   "DSCN6781",
+   0,
+   0
+  ],
+  [
+   "DSCN6781",
+   0,
+   336
+  ],
+  [
+   "DSCN6781",
+   416,
+   0
+  ],
+  [
+   "DSCN6781",
+   416,
+   336
+  ],
+  [
+   "DSCN6782",
+   0,
+   0
+  ],
+  [
+   "DSCN6782",
+   0,
+   336
+  ],
+  [
+   "DSCN6782",
+   416,
+   0
+  ],
+  [
+   "DSCN6782",
+   416,
+   336
+  ],
+  [
+   "DSCN6783",
+   0,
+   0
+  ],
+  [
+   "DSCN6783",
+   0,
+   336
+  ],
+  [
+   "DSCN6783",
+   416,
+   0
+  ],
+  [
+   "DSCN6783",
+   416,
+   336
+  ],
+  [
+   "DSCN6784",
+   0,
+   0
+  ],
+  [
+   "DSCN6784",
+   0,
+   336
+  ],
+  [
+   "DSCN6784",
+   416,
+   0
+  ],
+  [
+   "DSCN6784",
+   416,
+   336
+  ],
+  [
+   "DSCN6785",
+   0,
+   0
+  ],
+  [
+   "DSCN6785",
+   0,
+   336
+  ],
+  [
+   "DSCN6785",
+   416,
+   0
+  ],
+  [
+   "DSCN6785",
+   416,
+   336
+  ],
+  [
+   "DSCN6786",
+   0,
+   336
+  ],
+  [
+   "DSCN6786",
+   416,
+   0
+  ],
+  [
+   "DSCN6786",
+   416,
+   336
+  ],
+  [
+   "LiuHuan_SXX_3539",
+   0,
+   0
+  ],
+  [
+   "LiuHuan_SXX_3539",
+   0,
+   336
+  ],
+  [
+   "LiuHuan_SXX_3539",
+   416,
+   0
+  ],
+  [
+   "LiuHuan_SXX_3539",
+   416,
+   336
+  ],
+  [
+   "LiuHuan_SXX_3540",
+   0,
+   0
+  ],
+  [
+   "LiuHuan_SXX_3540",
+   0,
+   336
+  ],
+  [
+   "LiuHuan_SXX_3540",
+   416,
+   0
+  ],
+  [
+   "LiuHuan_SXX_3540",
+   416,
+   336
+  ],
+  [
+   "LiuHuan_SXX_3541",
+   0,
+   0
+  ],
+  [
+   "LiuHuan_SXX_3541",
+   0,
+   336
+  ],
+  [
+   "LiuHuan_SXX_3541",
+   416,
+   0
+  ],
+  [
+   "LiuHuan_SXX_3541",
+   416,
+   336
+  ],
+  [
+   "LiuHuan_SXX_3547",
+   0,
+   0
+  ],
+  [
+   "LiuHuan_SXX_3547",
+   0,
+   336
+  ],
+  [
+   "LiuHuan_SXX_3547",
+   416,
+   336
+  ],
+  [
+   "LiuHuan_SXX_3552",
+   0,
+   336
+  ],
+  [
+   "LiuHuan_SXX_3552",
+   416,
+   0
+  ],
+  [
+   "LiuHuan_SXX_3552",
+   416,
+   336
+  ],
+  [
+   "LiuHuan_SXX_3554",
+   0,
+   0
+  ],
+  [
+   "LiuHuan_SXX_3554",
+   0,
+   336
+  ],
+  [
+   "LiuHuan_SXX_3554",
+   416,
+   0
+  ],
+  [
+   "LiuHuan_SXX_3554",
+   416,
+   336
+  ],
+  [
+   "LiuHuan_SXX_3554a",
+   0,
+   0
+  ],
+  [
+   "LiuHuan_SXX_3554a",
+   0,
+   336
+  ],
+  [
+   "LiuHuan_SXX_3554a",
+   416,
+   0
+  ],
+  [
+   "LiuHuan_SXX_3554a",
+   416,
+   336
+  ],
+  [
+   "LiuHuan_SXX_3560",
+   0,
+   0
+  ],
+  [
+   "LiuHuan_SXX_3560",
+   0,
+   336
+  ],
+  [
+   "LiuHuan_SXX_3560",
+   416,
+   336
+  ],
+  [
+   "LiuHuan_SXX_3560a",
+   0,
+   0
+  ],
+  [
+   "LiuHuan_SXX_3560a",
+   0,
+   336
+  ],
+  [
+   "LiuHuan_SXX_3560a",
+   416,
+   0
+  ],
+  [
+   "LiuHuan_SXX_3560a",
+   416,
+   336
+  ],
+  [
+   "LiuHuan_SXX_3563",
+   416,
+   0
+  ],
+  [
+   "LiuHuan_SXX_3563",
+   416,
+   336
+  ]
+ ]
+}

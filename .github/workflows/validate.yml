@@ -1,0 +1,56 @@
+name: repository-validation
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-artifacts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Compile Python source
+        run: python -m compileall -q src tools
+
+      - name: Validate JSON, JSONL, notebooks, and CSV artifacts
+        run: |
+          python - <<'PY'
+          import csv
+          import json
+          from pathlib import Path
+
+          for root in ("configs", "data", "results", "environment", "checkpoints"):
+              base = Path(root)
+              if not base.exists():
+                  continue
+              for path in base.rglob("*.json"):
+                  json.loads(path.read_text(encoding="utf-8"))
+              for path in base.rglob("*.jsonl"):
+                  for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+                      if line.strip():
+                          try:
+                              json.loads(line)
+                          except json.JSONDecodeError as exc:
+                              raise SystemExit(f"{path}:{number}: {exc}") from exc
+              for path in base.rglob("*.csv"):
+                  with path.open(newline="", encoding="utf-8-sig") as stream:
+                      list(csv.reader(stream))
+
+          for path in Path("notebooks").rglob("*.ipynb"):
+              notebook = json.loads(path.read_text(encoding="utf-8"))
+              if "cells" not in notebook or not isinstance(notebook["cells"], list):
+                  raise SystemExit(f"{path}: missing notebook cells list")
+
+          print("Source compilation and artifact parsing completed.")
+          PY

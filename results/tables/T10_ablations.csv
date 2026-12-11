@@ -1,0 +1,7 @@
+variant,dataset,seeds,F1,F1 reference,dF1 vs reference,CI lo,CI hi,p,AUC-PR,AUC-PR reference,C500 photographs F1 (variant vs reference)
+CrackHRSA-Net v2 (final) without the full-resolution path,deepcrack,3,83.17+-0.49,83.54+-0.59,-0.3682478556822417,-1.195729571096764,0.45994597625038985,0.4042,87.48+-0.91,88.52+-0.27,-
+CrackHRSA-Net v2 (final) without the full-resolution path,cracktree,3,79.86+-0.18,82.77+-0.28,-2.9027255454458327,-3.3032125085044326,-2.4547565148188535,0.0001,80.53+-0.74,83.60+-0.06,-
+CrackHRSA-Net v2 (final) without ASA,deepcrack,3,83.99+-0.42,83.54+-0.59,0.4486772309142708,-0.38188129271998855,1.3763880102625703,0.3114,88.51+-0.50,88.52+-0.27,-
+U-Net + full-resolution path (vs U-Net),deepcrack,3,83.15+-0.19,82.56+-1.31,0.5957264514693605,-0.7691282945729309,1.8946601117950073,0.4274,86.64+-0.39,86.69+-0.98,-
+U-Net + full-resolution path (vs U-Net),cracktree,3,81.73+-0.09,72.94+-0.65,8.790831904120452,7.714420483912407,9.854343176737311,0.0001,83.30+-0.07,73.91+-0.65,-
+U-Net + crack-free windows (vs U-Net),crack500,3,76.13+-0.33,76.52+-0.96,-0.39128318526381634,-1.3936312376001876,0.5702641224868014,0.4528,83.57+-0.36,83.71+-0.82,72.99+-0.12 vs 67.28+-1.51

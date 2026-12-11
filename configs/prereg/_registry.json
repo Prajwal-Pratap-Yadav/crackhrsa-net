@@ -1,0 +1,57 @@
+{
+ "PREREG.json": {
+  "sha256": "a45546b7efecd0bc0bfc610515c4685823adb62282537e71a96f72a152d0c518",
+  "bytes": 45569,
+  "created": "2026-10-29 12:11:48"
+ },
+ "AMENDMENT_01.json": {
+  "sha256": "3b1815d3b54a5b7da764ad3abef1730448dc610b83ab5e85359bafa4a77df268",
+  "bytes": 15902,
+  "created": "2026-10-30 08:54:33"
+ },
+ "AMENDMENT_02.json": {
+  "sha256": "b042d932bb76de0c672538d5bbddabf85550458132705f99be813ad23260f2f0",
+  "bytes": 8993,
+  "created": "2026-11-03 05:01:26"
+ },
+ "V2_SELECTION.json": {
+  "sha256": "4e727d9710b9d72805f6a82d6a4beca4e00c95f89261f83592cbdc0de8d3643a",
+  "bytes": 6057,
+  "created": "2026-11-07 15:51:47"
+ },
+ "AMENDMENT_03.json": {
+  "sha256": "2ebb05c4c5ac7aa5b3512909b0621f35a44eb1b78ca521c8c8ca137082e41ce4",
+  "bytes": 2358,
+  "created": "2026-11-07 16:26:35"
+ },
+ "V2_SELECTION_FINAL.json": {
+  "sha256": "e31a769116060bf154e47ece7a6b3d77affec08e3c02e43354c116c9297c7318",
+  "bytes": 5262,
+  "created": "2026-11-07 23:05:33"
+ },
+ "AMENDMENT_04.json": {
+  "sha256": "2a8c98e4f00bacaddcfb2ea63c0de74750d3e0c5016fe31a32e8d97728d456d2",
+  "bytes": 4927,
+  "created": "2026-11-08 04:54:36"
+ },
+ "AMENDMENT_05.json": {
+  "sha256": "d61e671a3a26c92304ce756abcbfdb3820f79859301d16b4f9b831a7b56c5090",
+  "bytes": 4195,
+  "created": "2026-11-15 11:38:27"
+ },
+ "AMENDMENT_06.json": {
+  "sha256": "1177f2d61a885510a262f9a4b75a4a07ff85d9b689bdf9076772f31b86d244b1",
+  "bytes": 12219,
+  "created": "2026-11-22 19:56:30"
+ },
+ "AMENDMENT_07.json": {
+  "sha256": "f5ec4db0de5b0e6a59087af064947aa7d7a58f2d6a05e5b4d8a87808efa88cfc",
+  "bytes": 6580,
+  "created": "2026-11-23 22:48:36"
+ },
+ "AMENDMENT_08.json": {
+  "sha256": "74d042dc01d8a3ea8d547c2b45d927f76b72f7b638d6fc0f6bd347a8c067bfbc",
+  "bytes": 5163,
+  "created": "2026-12-04 01:31:50"
+ }
+}

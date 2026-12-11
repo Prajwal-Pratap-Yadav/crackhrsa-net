@@ -1,0 +1,80 @@
+{
+ "warmup": 5,
+ "save_every_s": 600,
+ "lmod": null,
+ "scale": 1.0,
+ "model": "dcma",
+ "variant": {
+  "slice_mode": "tile",
+  "widths": [
+   32,
+   32,
+   64,
+   128,
+   128
+  ]
+ },
+ "loss": "bcedice",
+ "opt": "adam",
+ "wd": 0.0,
+ "enc_mult": 1.0,
+ "pretrained": false,
+ "group": "main",
+ "dataset": "cracktree",
+ "seed": 303,
+ "epochs": 375,
+ "patience": 50,
+ "min_delta": 0.05,
+ "bs": 8,
+ "accum": 3,
+ "eval": {
+  "extras": [
+   "photos",
+   "cross",
+   "external",
+   "robust"
+  ],
+  "ckpts": [
+   "C1",
+   "C2",
+   "C3"
+  ],
+  "measure_photos": false,
+  "bs": 8
+ },
+ "keep": "C1",
+ "id": "main__dcma__cracktree__s303",
+ "cap_from_repeat_of": "main__dcma__cracktree__s101",
+ "lr": 0.0003,
+ "pilot_choice": {
+  "pilot": "pilot__dcma__lr0.0003_varianttile-cal",
+  "overrides": {
+   "lr": 0.0003,
+   "variant": {
+    "slice_mode": "tile",
+    "widths": [
+     32,
+     32,
+     64,
+     128,
+     128
+    ]
+   }
+  },
+  "val_f1": {
+   "pilot__dcma__lr0.0001_variantchan-cal": 88.041,
+   "pilot__dcma__lr0.0001_varianttile-cal": 88.013,
+   "pilot__dcma__lr0.0001_varianttile": 87.589,
+   "pilot__dcma__lr0.0001_variantchan": 88.059,
+   "pilot__dcma__lr0.0003_variantchan-cal": 88.594,
+   "pilot__dcma__lr0.0003_varianttile-cal": 88.83,
+   "pilot__dcma__lr0.0003_varianttile": 88.747,
+   "pilot__dcma__lr0.0003_variantchan": 88.654,
+   "pilot__dcma__lr0.001_variantchan-cal": 88.096,
+   "pilot__dcma__lr0.001_varianttile-cal": 88.685,
+   "pilot__dcma__lr0.001_varianttile": 88.582,
+   "pilot__dcma__lr0.001_variantchan": 88.47
+  },
+  "excluded_failed": []
+ }
+}

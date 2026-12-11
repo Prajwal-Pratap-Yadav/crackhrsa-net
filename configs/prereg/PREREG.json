@@ -1,0 +1,2342 @@
+{
+ "created": "2026-10-29 12:11:48 UTC",
+ "plan": {
+  "hypotheses": {
+   "H1": "Under the controlled protocol (C1, T_R1, global F1) CrackHRSA-Net exceeds each baseline on each dataset.",
+   "H2": "The competitor-referenced rule (ORIG) and checkpoint (C3) raise the win tally against DCMA-Net's published values for every model, not only for CrackHRSA-Net.",
+   "H3": "The full-resolution path helps more when annotated strokes are thin: its F1 gain is larger on CrackTree and on thinned DeepCrack labels than on native or thickened labels.",
+   "H4": "The win tally against published values changes across test-window reconstructions with identical counts.",
+   "H5": "Rankings on an external dataset never used in development (CFD) agree with the in-domain rankings.",
+   "H6": "With the loss held equal (BCE + Dice for every model), CrackHRSA-Net still exceeds each baseline on DeepCrack, CRACK500 and CrackTree, i.e. the advantage is not only due to the TPCL loss."
+  },
+  "primary": {
+   "metric": "f1",
+   "convention": "global",
+   "rule": "T_R1",
+   "ckpt": "C1",
+   "group": "main",
+   "contrasts": [
+    [
+     "hrsa",
+     "dcma"
+    ],
+    [
+     "hrsa",
+     "unet"
+    ],
+    [
+     "hrsa",
+     "segformer"
+    ],
+    [
+     "hrsa",
+     "deeplab"
+    ],
+    [
+     "hrsa",
+     "deepcrack"
+    ]
+   ],
+   "datasets": [
+    "deepcrack",
+    "crack500",
+    "cracktree",
+    "crackmix"
+   ],
+   "correction": "holm",
+   "test": "two-sided hierarchical bootstrap (source photographs shared across models, seeds resampled within model), B = 10000",
+   "tost_margin": 0.5
+  },
+  "secondary": [
+   {
+    "metric": "f1",
+    "convention": "global",
+    "rule": "DEF",
+    "ckpt": "C1"
+   },
+   {
+    "metric": "f1",
+    "convention": "global",
+    "rule": "ORIG",
+    "ckpt": "C1"
+   },
+   {
+    "metric": "f1",
+    "convention": "per_image",
+    "rule": "T_R1",
+    "ckpt": "C1"
+   },
+   {
+    "metric": "f1",
+    "convention": "per_image",
+    "rule": "DEF",
+    "ckpt": "C1"
+   },
+   {
+    "metric": "f1",
+    "convention": "per_image",
+    "rule": "ORIG",
+    "ckpt": "C1"
+   },
+   {
+    "metric": "iou",
+    "convention": "global",
+    "rule": "T_R1",
+    "ckpt": "C1"
+   },
+   {
+    "metric": "iou",
+    "convention": "global",
+    "rule": "DEF",
+    "ckpt": "C1"
+   },
+   {
+    "metric": "iou",
+    "convention": "global",
+    "rule": "ORIG",
+    "ckpt": "C1"
+   },
+   {
+    "metric": "iou",
+    "convention": "per_image",
+    "rule": "T_R1",
+    "ckpt": "C1"
+   },
+   {
+    "metric": "iou",
+    "convention": "per_image",
+    "rule": "DEF",
+    "ckpt": "C1"
+   },
+   {
+    "metric": "iou",
+    "convention": "per_image",
+    "rule": "ORIG",
+    "ckpt": "C1"
+   },
+   {
+    "metric": "precision",
+    "convention": "global",
+    "rule": "T_R1",
+    "ckpt": "C1"
+   },
+   {
+    "metric": "precision",
+    "convention": "global",
+    "rule": "DEF",
+    "ckpt": "C1"
+   },
+   {
+    "metric": "precision",
+    "convention": "global",
+    "rule": "ORIG",
+    "ckpt": "C1"
+   },
+   {
+    "metric": "precision",
+    "convention": "per_image",
+    "rule": "T_R1",
+    "ckpt": "C1"
+   },
+   {
+    "metric": "precision",
+    "convention": "per_image",
+    "rule": "DEF",
+    "ckpt": "C1"
+   },
+   {
+    "metric": "precision",
+    "convention": "per_image",
+    "rule": "ORIG",
+    "ckpt": "C1"
+   },
+   {
+    "metric": "recall",
+    "convention": "global",
+    "rule": "T_R1",
+    "ckpt": "C1"
+   },
+   {
+    "metric": "recall",
+    "convention": "global",
+    "rule": "DEF",
+    "ckpt": "C1"
+   },
+   {
+    "metric": "recall",
+    "convention": "global",
+    "rule": "ORIG",
+    "ckpt": "C1"
+   },
+   {
+    "metric": "recall",
+    "convention": "per_image",
+    "rule": "T_R1",
+    "ckpt": "C1"
+   },
+   {
+    "metric": "recall",
+    "convention": "per_image",
+    "rule": "DEF",
+    "ckpt": "C1"
+   },
+   {
+    "metric": "recall",
+    "convention": "per_image",
+    "rule": "ORIG",
+    "ckpt": "C1"
+   }
+  ],
+  "arch_only": {
+   "metric": "f1",
+   "convention": "global",
+   "rule": "T_R1",
+   "ckpt": "C1",
+   "correction": "holm",
+   "contrasts": [
+    [
+     "hrsa-bcedice",
+     "dcma"
+    ],
+    [
+     "hrsa-bcedice",
+     "unet"
+    ],
+    [
+     "hrsa-bcedice",
+     "segformer"
+    ],
+    [
+     "hrsa-bcedice",
+     "deeplab"
+    ],
+    [
+     "hrsa-bcedice",
+     "deepcrack"
+    ]
+   ],
+   "datasets": [
+    "deepcrack",
+    "crack500",
+    "cracktree"
+   ],
+   "note": "loss held equal: CrackHRSA-Net trained with the baselines' BCE + Dice (group bcedice) vs. each baseline; separates the architecture effect from the loss effect"
+  },
+  "B_boot": 10000,
+  "seeds": [
+   101,
+   202,
+   303,
+   404,
+   505
+  ],
+  "schedule": {
+   "deepcrack": {
+    "max_epochs": 600,
+    "patience": 120
+   },
+   "crack500": {
+    "max_epochs": 450,
+    "patience": 90
+   },
+   "cracktree": {
+    "max_epochs": 500,
+    "patience": 110
+   },
+   "crackmix": {
+    "max_epochs": 400,
+    "patience": 90
+   }
+  },
+  "min_delta": 0.005,
+  "pilot": {
+   "dataset": "deepcrack",
+   "seed": 101,
+   "epochs": 150,
+   "patience": 40,
+   "grids": {
+    "hrsa": {
+     "lr": [
+      0.0001,
+      0.0002,
+      0.0004
+     ]
+    },
+    "unet": {
+     "lr": [
+      0.0001,
+      0.0002,
+      0.0004
+     ]
+    },
+    "segformer": {
+     "lr": [
+      0.0001,
+      0.0002,
+      0.0004
+     ]
+    },
+    "deeplab": {
+     "lr": [
+      0.0001,
+      0.0002,
+      0.0004
+     ]
+    },
+    "dcma": {
+     "lr": [
+      0.0001,
+      0.0003,
+      0.001
+     ],
+     "variant": [
+      {
+       "slice_mode": "chan",
+       "widths": [
+        32,
+        32,
+        64,
+        128,
+        128
+       ]
+      },
+      {
+       "slice_mode": "tile",
+       "widths": [
+        32,
+        32,
+        64,
+        128,
+        128
+       ]
+      },
+      {
+       "slice_mode": "tile"
+      },
+      {
+       "slice_mode": "chan"
+      }
+     ]
+    },
+    "deepcrack": {
+     "lr": [
+      0.0001,
+      0.0003,
+      0.001
+     ]
+    },
+    "unet0": {
+     "lr": [
+      0.0001,
+      0.0003,
+      0.001
+     ]
+    }
+   }
+  },
+  "convergence": {
+   "signal": "validation best F1 (better of raw / EMA) per epoch (criterion C1)",
+   "rule": "early stopping: stop when C1 has not improved by more than MIN_DELTA for `patience` epochs (Experiment I's caps and patiences, every model alike); the C1 checkpoint is the best epoch",
+   "schedule": {
+    "deepcrack": {
+     "max_epochs": 600,
+     "patience": 120
+    },
+    "crack500": {
+     "max_epochs": 450,
+     "patience": 90
+    },
+    "cracktree": {
+     "max_epochs": 500,
+     "patience": 110
+    },
+    "crackmix": {
+     "max_epochs": 400,
+     "patience": 90
+    }
+   },
+   "min_delta": 0.005,
+   "pilot": {
+    "epochs": 150,
+    "patience": 40
+   },
+   "action": "runs that reach the cap without early stopping are flagged (T14); if more than a quarter of the runs of a model x dataset reach the cap, those runs are repeated with a 1.5x cap (same seeds, same everything else) as a recorded amendment, and both are reported"
+  },
+  "eff_batch": 24,
+  "min_train_bs": {
+   "dcma": 2
+  },
+  "models": {
+   "hrsa": {
+    "model": "hrsa",
+    "variant": {},
+    "loss": "tpcl",
+    "tversky": [
+     0.5,
+     0.5
+    ],
+    "opt": "adamw",
+    "wd": 0.05,
+    "enc_mult": 0.25,
+    "pretrained": true
+   },
+   "unet": {
+    "model": "unet",
+    "variant": {},
+    "loss": "bcedice",
+    "opt": "adamw",
+    "wd": 0.05,
+    "enc_mult": 0.25,
+    "pretrained": true
+   },
+   "segformer": {
+    "model": "segformer",
+    "variant": {},
+    "loss": "bcedice",
+    "opt": "adamw",
+    "wd": 0.05,
+    "enc_mult": 0.25,
+    "pretrained": true
+   },
+   "deeplab": {
+    "model": "deeplab",
+    "variant": {},
+    "loss": "bcedice",
+    "opt": "adamw",
+    "wd": 0.05,
+    "enc_mult": 0.25,
+    "pretrained": true
+   },
+   "dcma": {
+    "model": "dcma",
+    "variant": null,
+    "loss": "bcedice",
+    "opt": "adam",
+    "wd": 0.0,
+    "enc_mult": 1.0,
+    "pretrained": false
+   },
+   "deepcrack": {
+    "model": "deepcrack",
+    "variant": {},
+    "loss": "bcedice_ds",
+    "opt": "adam",
+    "wd": 0.0,
+    "enc_mult": 1.0,
+    "pretrained": false
+   },
+   "unet0": {
+    "model": "unet0",
+    "variant": {},
+    "loss": "bcedice",
+    "opt": "adam",
+    "wd": 0.0,
+    "enc_mult": 1.0,
+    "pretrained": false
+   }
+  },
+  "expI_cracktree": {
+   "tversky": [
+    0.6,
+    0.4
+   ],
+   "loss_cfg": {
+    "w_cldice": 0.22,
+    "w_bound": 0.25,
+    "w_ds": 0.08,
+    "w_thick": 0.25
+   },
+   "scale": 2.0
+  },
+  "rules": [
+   "DEF",
+   "T_R1",
+   "T_R3",
+   "M_R1",
+   "ORIG"
+  ],
+  "checkpoints": {
+   "C1": "best validation F1 (primary)",
+   "C2": "best validation AUC-PR",
+   "C3": "Experiment I margin criterion (competitor-referenced)"
+  },
+  "thresholds": [
+   0.002,
+   0.01,
+   0.018,
+   0.026,
+   0.034,
+   0.042,
+   0.05,
+   0.058,
+   0.066,
+   0.074,
+   0.082,
+   0.09,
+   0.098,
+   0.1,
+   0.12,
+   0.14,
+   0.16,
+   0.18,
+   0.2,
+   0.22,
+   0.24,
+   0.26,
+   0.28,
+   0.3,
+   0.32,
+   0.34,
+   0.36,
+   0.38,
+   0.4,
+   0.42,
+   0.44,
+   0.46,
+   0.48,
+   0.5,
+   0.52,
+   0.54,
+   0.56,
+   0.58,
+   0.6,
+   0.62,
+   0.64,
+   0.66,
+   0.68,
+   0.7,
+   0.72,
+   0.74,
+   0.76,
+   0.78,
+   0.8,
+   0.82,
+   0.84,
+   0.86,
+   0.88,
+   0.9,
+   0.91,
+   0.918,
+   0.926,
+   0.934,
+   0.942,
+   0.95,
+   0.958,
+   0.966,
+   0.974,
+   0.982,
+   0.99,
+   0.998
+  ],
+  "radii": [
+   -3,
+   -2,
+   -1,
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "plan_sha256": "390d637c5a5abe013cf299211e643e7aa56e9947311b829595eecdfd9c4e032c",
+ "matrix": [
+  {
+   "id": "pilot__hrsa__lr0.0001",
+   "tier": "A",
+   "priority": 0,
+   "spec_hash": "a253b75953ee"
+  },
+  {
+   "id": "pilot__hrsa__lr0.0002",
+   "tier": "A",
+   "priority": 0,
+   "spec_hash": "a9cb4355347c"
+  },
+  {
+   "id": "pilot__hrsa__lr0.0004",
+   "tier": "A",
+   "priority": 0,
+   "spec_hash": "f1ae51540f1d"
+  },
+  {
+   "id": "pilot__unet__lr0.0001",
+   "tier": "A",
+   "priority": 0,
+   "spec_hash": "2954a41408d8"
+  },
+  {
+   "id": "pilot__unet__lr0.0002",
+   "tier": "A",
+   "priority": 0,
+   "spec_hash": "bcd51aa915d3"
+  },
+  {
+   "id": "pilot__unet__lr0.0004",
+   "tier": "A",
+   "priority": 0,
+   "spec_hash": "8c7d279ef9f1"
+  },
+  {
+   "id": "pilot__segformer__lr0.0001",
+   "tier": "A",
+   "priority": 0,
+   "spec_hash": "4532f515c958"
+  },
+  {
+   "id": "pilot__segformer__lr0.0002",
+   "tier": "A",
+   "priority": 0,
+   "spec_hash": "7a208a4f4c21"
+  },
+  {
+   "id": "pilot__segformer__lr0.0004",
+   "tier": "A",
+   "priority": 0,
+   "spec_hash": "a785c0257028"
+  },
+  {
+   "id": "pilot__deeplab__lr0.0001",
+   "tier": "A",
+   "priority": 0,
+   "spec_hash": "0d763a479b4a"
+  },
+  {
+   "id": "pilot__deeplab__lr0.0002",
+   "tier": "A",
+   "priority": 0,
+   "spec_hash": "b8fbb884a290"
+  },
+  {
+   "id": "pilot__deeplab__lr0.0004",
+   "tier": "A",
+   "priority": 0,
+   "spec_hash": "1983c8f68875"
+  },
+  {
+   "id": "pilot__dcma__lr0.0001_variantchan-cal",
+   "tier": "A",
+   "priority": 0,
+   "spec_hash": "b3a36d8d6381"
+  },
+  {
+   "id": "pilot__dcma__lr0.0001_varianttile-cal",
+   "tier": "A",
+   "priority": 0,
+   "spec_hash": "a7973eca3fe1"
+  },
+  {
+   "id": "pilot__dcma__lr0.0001_varianttile",
+   "tier": "A",
+   "priority": 0,
+   "spec_hash": "8a58c61a8652"
+  },
+  {
+   "id": "pilot__dcma__lr0.0001_variantchan",
+   "tier": "A",
+   "priority": 0,
+   "spec_hash": "1155cfb93687"
+  },
+  {
+   "id": "pilot__dcma__lr0.0003_variantchan-cal",
+   "tier": "A",
+   "priority": 0,
+   "spec_hash": "75594c115435"
+  },
+  {
+   "id": "pilot__dcma__lr0.0003_varianttile-cal",
+   "tier": "A",
+   "priority": 0,
+   "spec_hash": "a2cc043c071e"
+  },
+  {
+   "id": "pilot__dcma__lr0.0003_varianttile",
+   "tier": "A",
+   "priority": 0,
+   "spec_hash": "b38850f7ebfe"
+  },
+  {
+   "id": "pilot__dcma__lr0.0003_variantchan",
+   "tier": "A",
+   "priority": 0,
+   "spec_hash": "320c5de5a038"
+  },
+  {
+   "id": "pilot__dcma__lr0.001_variantchan-cal",
+   "tier": "A",
+   "priority": 0,
+   "spec_hash": "ce23e9448952"
+  },
+  {
+   "id": "pilot__dcma__lr0.001_varianttile-cal",
+   "tier": "A",
+   "priority": 0,
+   "spec_hash": "0711cc346fce"
+  },
+  {
+   "id": "pilot__dcma__lr0.001_varianttile",
+   "tier": "A",
+   "priority": 0,
+   "spec_hash": "ff562c5d4f1c"
+  },
+  {
+   "id": "pilot__dcma__lr0.001_variantchan",
+   "tier": "A",
+   "priority": 0,
+   "spec_hash": "0fdff8a10141"
+  },
+  {
+   "id": "pilot__deepcrack__lr0.0001",
+   "tier": "A",
+   "priority": 0,
+   "spec_hash": "088ec331020d"
+  },
+  {
+   "id": "pilot__deepcrack__lr0.0003",
+   "tier": "A",
+   "priority": 0,
+   "spec_hash": "0eb1ec05463c"
+  },
+  {
+   "id": "pilot__deepcrack__lr0.001",
+   "tier": "A",
+   "priority": 0,
+   "spec_hash": "5b1832e2b51b"
+  },
+  {
+   "id": "pilot__unet0__lr0.0001",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "4bb8211c6f9d"
+  },
+  {
+   "id": "pilot__unet0__lr0.0003",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "4593622e0dd0"
+  },
+  {
+   "id": "pilot__unet0__lr0.001",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "877722a093e2"
+  },
+  {
+   "id": "main__hrsa__deepcrack__s101",
+   "tier": "A",
+   "priority": 1,
+   "spec_hash": "0b0bbe41c17b"
+  },
+  {
+   "id": "main__hrsa__crack500__s101",
+   "tier": "A",
+   "priority": 1,
+   "spec_hash": "a533f7238b9c"
+  },
+  {
+   "id": "main__hrsa__cracktree__s101",
+   "tier": "A",
+   "priority": 1,
+   "spec_hash": "de9cab4ce778"
+  },
+  {
+   "id": "main__hrsa__crackmix__s101",
+   "tier": "A",
+   "priority": 1,
+   "spec_hash": "9422d30faf25"
+  },
+  {
+   "id": "main__dcma__deepcrack__s101",
+   "tier": "A",
+   "priority": 1,
+   "spec_hash": "dd07d918cfe2"
+  },
+  {
+   "id": "main__dcma__crack500__s101",
+   "tier": "A",
+   "priority": 1,
+   "spec_hash": "670433a3ac3c"
+  },
+  {
+   "id": "main__dcma__cracktree__s101",
+   "tier": "A",
+   "priority": 1,
+   "spec_hash": "4a189c8dbcad"
+  },
+  {
+   "id": "main__dcma__crackmix__s101",
+   "tier": "A",
+   "priority": 1,
+   "spec_hash": "e5e2fce8f0c1"
+  },
+  {
+   "id": "main__unet__deepcrack__s101",
+   "tier": "A",
+   "priority": 1,
+   "spec_hash": "2166be17f1b2"
+  },
+  {
+   "id": "main__unet__crack500__s101",
+   "tier": "A",
+   "priority": 1,
+   "spec_hash": "c42490d1a7d3"
+  },
+  {
+   "id": "main__unet__cracktree__s101",
+   "tier": "A",
+   "priority": 1,
+   "spec_hash": "bd3c843a57aa"
+  },
+  {
+   "id": "main__unet__crackmix__s101",
+   "tier": "A",
+   "priority": 1,
+   "spec_hash": "3a22d03bc6c9"
+  },
+  {
+   "id": "main__segformer__deepcrack__s101",
+   "tier": "A",
+   "priority": 1,
+   "spec_hash": "d4c1cc13b107"
+  },
+  {
+   "id": "main__segformer__crack500__s101",
+   "tier": "A",
+   "priority": 1,
+   "spec_hash": "84efebe1e0c7"
+  },
+  {
+   "id": "main__segformer__cracktree__s101",
+   "tier": "A",
+   "priority": 1,
+   "spec_hash": "5d25dc5c7863"
+  },
+  {
+   "id": "main__segformer__crackmix__s101",
+   "tier": "A",
+   "priority": 1,
+   "spec_hash": "6b7e58484860"
+  },
+  {
+   "id": "main__deeplab__deepcrack__s101",
+   "tier": "A",
+   "priority": 1,
+   "spec_hash": "75f8a381b571"
+  },
+  {
+   "id": "main__deeplab__crack500__s101",
+   "tier": "A",
+   "priority": 1,
+   "spec_hash": "cd58d888194b"
+  },
+  {
+   "id": "main__deeplab__cracktree__s101",
+   "tier": "A",
+   "priority": 1,
+   "spec_hash": "9a39f9cd4385"
+  },
+  {
+   "id": "main__deeplab__crackmix__s101",
+   "tier": "A",
+   "priority": 1,
+   "spec_hash": "6d0e351885f9"
+  },
+  {
+   "id": "main__deepcrack__deepcrack__s101",
+   "tier": "A",
+   "priority": 1,
+   "spec_hash": "c89fe699b85b"
+  },
+  {
+   "id": "main__deepcrack__crack500__s101",
+   "tier": "A",
+   "priority": 1,
+   "spec_hash": "1d0a6bc7c5e3"
+  },
+  {
+   "id": "main__deepcrack__cracktree__s101",
+   "tier": "A",
+   "priority": 1,
+   "spec_hash": "b93e3e4c5792"
+  },
+  {
+   "id": "main__deepcrack__crackmix__s101",
+   "tier": "A",
+   "priority": 1,
+   "spec_hash": "d1db4c730e67"
+  },
+  {
+   "id": "main__unet0__deepcrack__s101",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "5f509d2e8f77"
+  },
+  {
+   "id": "main__unet0__crack500__s101",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "298384e5c345"
+  },
+  {
+   "id": "main__hrsa__deepcrack__s202",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "539750cd3d85"
+  },
+  {
+   "id": "main__hrsa__crack500__s202",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "64aa3909a5e5"
+  },
+  {
+   "id": "main__hrsa__cracktree__s202",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "e289f013d0c9"
+  },
+  {
+   "id": "main__hrsa__crackmix__s202",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "8a4c3b49e9c4"
+  },
+  {
+   "id": "main__dcma__deepcrack__s202",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "edc4140a3e46"
+  },
+  {
+   "id": "main__dcma__crack500__s202",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "fe198bc3fb71"
+  },
+  {
+   "id": "main__dcma__cracktree__s202",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "3e5ee723240a"
+  },
+  {
+   "id": "main__dcma__crackmix__s202",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "6d9c93d565e2"
+  },
+  {
+   "id": "main__unet__deepcrack__s202",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "fbc78d16f207"
+  },
+  {
+   "id": "main__unet__crack500__s202",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "8866a97c9d6d"
+  },
+  {
+   "id": "main__unet__cracktree__s202",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "15cb27cb7400"
+  },
+  {
+   "id": "main__unet__crackmix__s202",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "6f0e7b595db5"
+  },
+  {
+   "id": "main__segformer__deepcrack__s202",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "adaaff669969"
+  },
+  {
+   "id": "main__segformer__crack500__s202",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "c5d315e1341e"
+  },
+  {
+   "id": "main__segformer__cracktree__s202",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "cf334837102d"
+  },
+  {
+   "id": "main__segformer__crackmix__s202",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "6fef7723160b"
+  },
+  {
+   "id": "main__deeplab__deepcrack__s202",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "6fae97fafa26"
+  },
+  {
+   "id": "main__deeplab__crack500__s202",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "482e22f84140"
+  },
+  {
+   "id": "main__deeplab__cracktree__s202",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "7055d93fa19f"
+  },
+  {
+   "id": "main__deeplab__crackmix__s202",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "a085ea9d5a23"
+  },
+  {
+   "id": "main__deepcrack__deepcrack__s202",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "697b04db7150"
+  },
+  {
+   "id": "main__deepcrack__crack500__s202",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "395a9fd9faa0"
+  },
+  {
+   "id": "main__deepcrack__cracktree__s202",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "7912d9d53ca3"
+  },
+  {
+   "id": "main__deepcrack__crackmix__s202",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "2a1bdf5c6d87"
+  },
+  {
+   "id": "main__unet0__deepcrack__s202",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "1935b9aa0155"
+  },
+  {
+   "id": "main__unet0__crack500__s202",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "91d4bd9e99dc"
+  },
+  {
+   "id": "main__hrsa__deepcrack__s303",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "97112d8bc27f"
+  },
+  {
+   "id": "main__hrsa__crack500__s303",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "65a297ee26b8"
+  },
+  {
+   "id": "main__hrsa__cracktree__s303",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "0aa0fb55516d"
+  },
+  {
+   "id": "main__hrsa__crackmix__s303",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "ecc53812cdeb"
+  },
+  {
+   "id": "main__dcma__deepcrack__s303",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "044c9c714178"
+  },
+  {
+   "id": "main__dcma__crack500__s303",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "9c5cab7cf382"
+  },
+  {
+   "id": "main__dcma__cracktree__s303",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "e18b13ced42a"
+  },
+  {
+   "id": "main__dcma__crackmix__s303",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "523e79fb0ada"
+  },
+  {
+   "id": "main__unet__deepcrack__s303",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "d99d30aac693"
+  },
+  {
+   "id": "main__unet__crack500__s303",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "14d3adc1a510"
+  },
+  {
+   "id": "main__unet__cracktree__s303",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "f1c6951eb560"
+  },
+  {
+   "id": "main__unet__crackmix__s303",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "d85f5c569331"
+  },
+  {
+   "id": "main__segformer__deepcrack__s303",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "dc8ce3099d60"
+  },
+  {
+   "id": "main__segformer__crack500__s303",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "b907ab38cfa2"
+  },
+  {
+   "id": "main__segformer__cracktree__s303",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "4795521b9e03"
+  },
+  {
+   "id": "main__segformer__crackmix__s303",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "798d29bfbb36"
+  },
+  {
+   "id": "main__deeplab__deepcrack__s303",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "f6e6c6f49acf"
+  },
+  {
+   "id": "main__deeplab__crack500__s303",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "b9bad845e472"
+  },
+  {
+   "id": "main__deeplab__cracktree__s303",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "d76813a7bc00"
+  },
+  {
+   "id": "main__deeplab__crackmix__s303",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "ce7c9bc3186d"
+  },
+  {
+   "id": "main__deepcrack__deepcrack__s303",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "61837b8bfdcd"
+  },
+  {
+   "id": "main__deepcrack__crack500__s303",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "3530e68f1b43"
+  },
+  {
+   "id": "main__deepcrack__cracktree__s303",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "161c6e066637"
+  },
+  {
+   "id": "main__deepcrack__crackmix__s303",
+   "tier": "A",
+   "priority": 2,
+   "spec_hash": "c993d19cb8f3"
+  },
+  {
+   "id": "main__unet0__deepcrack__s303",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "daf3b3cd5b98"
+  },
+  {
+   "id": "main__unet0__crack500__s303",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "f6081653698e"
+  },
+  {
+   "id": "main__hrsa__deepcrack__s404",
+   "tier": "A",
+   "priority": 4,
+   "spec_hash": "37089ca534b0"
+  },
+  {
+   "id": "main__hrsa__crack500__s404",
+   "tier": "A",
+   "priority": 4,
+   "spec_hash": "832397800b09"
+  },
+  {
+   "id": "main__hrsa__cracktree__s404",
+   "tier": "A",
+   "priority": 4,
+   "spec_hash": "88d3a85e6335"
+  },
+  {
+   "id": "main__hrsa__crackmix__s404",
+   "tier": "A",
+   "priority": 4,
+   "spec_hash": "81f72e57e3d8"
+  },
+  {
+   "id": "main__dcma__deepcrack__s404",
+   "tier": "A",
+   "priority": 4,
+   "spec_hash": "5c2614c74980"
+  },
+  {
+   "id": "main__dcma__crack500__s404",
+   "tier": "A",
+   "priority": 4,
+   "spec_hash": "7d424ca1b62a"
+  },
+  {
+   "id": "main__dcma__cracktree__s404",
+   "tier": "A",
+   "priority": 4,
+   "spec_hash": "dc3439123970"
+  },
+  {
+   "id": "main__dcma__crackmix__s404",
+   "tier": "A",
+   "priority": 4,
+   "spec_hash": "da8f53a76cf7"
+  },
+  {
+   "id": "main__unet__deepcrack__s404",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "911657d5546a"
+  },
+  {
+   "id": "main__unet__crack500__s404",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "e62172b3f026"
+  },
+  {
+   "id": "main__unet__cracktree__s404",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "92e79b93475d"
+  },
+  {
+   "id": "main__unet__crackmix__s404",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "075fd9e92123"
+  },
+  {
+   "id": "main__segformer__deepcrack__s404",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "c5e6a5b0e416"
+  },
+  {
+   "id": "main__segformer__crack500__s404",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "32ccb489aad4"
+  },
+  {
+   "id": "main__segformer__cracktree__s404",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "832eb24f5373"
+  },
+  {
+   "id": "main__segformer__crackmix__s404",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "268d4094282b"
+  },
+  {
+   "id": "main__deeplab__deepcrack__s404",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "2a4ff8bc99fb"
+  },
+  {
+   "id": "main__deeplab__crack500__s404",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "cda63e2bd27e"
+  },
+  {
+   "id": "main__deeplab__cracktree__s404",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "8077a7f894cd"
+  },
+  {
+   "id": "main__deeplab__crackmix__s404",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "363bccd7a313"
+  },
+  {
+   "id": "main__deepcrack__deepcrack__s404",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "f16134407e26"
+  },
+  {
+   "id": "main__deepcrack__crack500__s404",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "71b4063e1b13"
+  },
+  {
+   "id": "main__deepcrack__cracktree__s404",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "64e195289560"
+  },
+  {
+   "id": "main__deepcrack__crackmix__s404",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "f0b0d6c185fe"
+  },
+  {
+   "id": "main__hrsa__deepcrack__s505",
+   "tier": "A",
+   "priority": 4,
+   "spec_hash": "d60cad3ebaee"
+  },
+  {
+   "id": "main__hrsa__crack500__s505",
+   "tier": "A",
+   "priority": 4,
+   "spec_hash": "30b561500881"
+  },
+  {
+   "id": "main__hrsa__cracktree__s505",
+   "tier": "A",
+   "priority": 4,
+   "spec_hash": "8d1bf568d7ef"
+  },
+  {
+   "id": "main__hrsa__crackmix__s505",
+   "tier": "A",
+   "priority": 4,
+   "spec_hash": "b95e6bba6a62"
+  },
+  {
+   "id": "main__dcma__deepcrack__s505",
+   "tier": "A",
+   "priority": 4,
+   "spec_hash": "b11993c15f20"
+  },
+  {
+   "id": "main__dcma__crack500__s505",
+   "tier": "A",
+   "priority": 4,
+   "spec_hash": "403309225d64"
+  },
+  {
+   "id": "main__dcma__cracktree__s505",
+   "tier": "A",
+   "priority": 4,
+   "spec_hash": "e184ea17c252"
+  },
+  {
+   "id": "main__dcma__crackmix__s505",
+   "tier": "A",
+   "priority": 4,
+   "spec_hash": "3e765c700951"
+  },
+  {
+   "id": "main__unet__deepcrack__s505",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "c872b1cdd88b"
+  },
+  {
+   "id": "main__unet__crack500__s505",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "02aae8ed6cc4"
+  },
+  {
+   "id": "main__unet__cracktree__s505",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "3b00b147433c"
+  },
+  {
+   "id": "main__unet__crackmix__s505",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "23cb1ac39096"
+  },
+  {
+   "id": "main__segformer__deepcrack__s505",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "8f122efa686e"
+  },
+  {
+   "id": "main__segformer__crack500__s505",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "0773cc30a8ab"
+  },
+  {
+   "id": "main__segformer__cracktree__s505",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "3a6d936c42b1"
+  },
+  {
+   "id": "main__segformer__crackmix__s505",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "f17cfc560139"
+  },
+  {
+   "id": "main__deeplab__deepcrack__s505",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "00b720e9af6c"
+  },
+  {
+   "id": "main__deeplab__crack500__s505",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "74f241ed87d3"
+  },
+  {
+   "id": "main__deeplab__cracktree__s505",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "9e3e8b7a02e5"
+  },
+  {
+   "id": "main__deeplab__crackmix__s505",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "7a0419eb4e5a"
+  },
+  {
+   "id": "main__deepcrack__deepcrack__s505",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "86dc78e9f26f"
+  },
+  {
+   "id": "main__deepcrack__crack500__s505",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "33d5a7bc6a75"
+  },
+  {
+   "id": "main__deepcrack__cracktree__s505",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "c2a3013d3ad6"
+  },
+  {
+   "id": "main__deepcrack__crackmix__s505",
+   "tier": "B",
+   "priority": 6,
+   "spec_hash": "8426b2d9b64a"
+  },
+  {
+   "id": "s2__hrsa__cracktree__s101",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "611ee86a7703"
+  },
+  {
+   "id": "s2__hrsa__cracktree__s202",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "a8b6037fe28d"
+  },
+  {
+   "id": "s2__hrsa__cracktree__s303",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "ec23f552998d"
+  },
+  {
+   "id": "s2__hrsa__cracktree__s404",
+   "tier": "A",
+   "priority": 4,
+   "spec_hash": "8e01842d7fa9"
+  },
+  {
+   "id": "s2__hrsa__cracktree__s505",
+   "tier": "A",
+   "priority": 4,
+   "spec_hash": "3712614c3712"
+  },
+  {
+   "id": "nohr__hrsa-nohr__deepcrack__s101",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "7583a8f7cdce"
+  },
+  {
+   "id": "bcedice__hrsa-bcedice__deepcrack__s101",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "bda887532c2c"
+  },
+  {
+   "id": "noasa__hrsa-noasa__deepcrack__s101",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "645f72363691"
+  },
+  {
+   "id": "nohr__hrsa-nohr__crack500__s101",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "9aee37274377"
+  },
+  {
+   "id": "bcedice__hrsa-bcedice__crack500__s101",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "ce263c3ed872"
+  },
+  {
+   "id": "noasa__hrsa-noasa__crack500__s101",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "868d1d5e2a1c"
+  },
+  {
+   "id": "nohr__hrsa-nohr__cracktree__s101",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "529087c718c7"
+  },
+  {
+   "id": "bcedice__hrsa-bcedice__cracktree__s101",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "6073b8130511"
+  },
+  {
+   "id": "noasa__hrsa-noasa__cracktree__s101",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "6b05b21c49ec"
+  },
+  {
+   "id": "nohr__hrsa-nohr__crackmix__s101",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "1ef83ead0030"
+  },
+  {
+   "id": "bcedice__hrsa-bcedice__crackmix__s101",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "09dd13f334b8"
+  },
+  {
+   "id": "noasa__hrsa-noasa__crackmix__s101",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "4a6ab3b284d6"
+  },
+  {
+   "id": "nohr__hrsa-nohr__deepcrack__s202",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "17c107ce4871"
+  },
+  {
+   "id": "bcedice__hrsa-bcedice__deepcrack__s202",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "9aabb817b1a6"
+  },
+  {
+   "id": "noasa__hrsa-noasa__deepcrack__s202",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "41b2b6ef5590"
+  },
+  {
+   "id": "nohr__hrsa-nohr__crack500__s202",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "247fda8f9ef4"
+  },
+  {
+   "id": "bcedice__hrsa-bcedice__crack500__s202",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "7109322acddb"
+  },
+  {
+   "id": "noasa__hrsa-noasa__crack500__s202",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "7f1172ea67e5"
+  },
+  {
+   "id": "nohr__hrsa-nohr__cracktree__s202",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "4117f7def45e"
+  },
+  {
+   "id": "bcedice__hrsa-bcedice__cracktree__s202",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "0d4dcfb89360"
+  },
+  {
+   "id": "noasa__hrsa-noasa__cracktree__s202",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "6dfc970bd177"
+  },
+  {
+   "id": "nohr__hrsa-nohr__crackmix__s202",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "b875a1ce2855"
+  },
+  {
+   "id": "bcedice__hrsa-bcedice__crackmix__s202",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "75f3a38e5e02"
+  },
+  {
+   "id": "noasa__hrsa-noasa__crackmix__s202",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "681afc9c70bb"
+  },
+  {
+   "id": "nohr__hrsa-nohr__deepcrack__s303",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "66c2c4171558"
+  },
+  {
+   "id": "bcedice__hrsa-bcedice__deepcrack__s303",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "e6599248c4d6"
+  },
+  {
+   "id": "noasa__hrsa-noasa__deepcrack__s303",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "f3048e64d0af"
+  },
+  {
+   "id": "nohr__hrsa-nohr__crack500__s303",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "2df1a9645004"
+  },
+  {
+   "id": "bcedice__hrsa-bcedice__crack500__s303",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "a0acf161af7f"
+  },
+  {
+   "id": "noasa__hrsa-noasa__crack500__s303",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "395c9e87f2f0"
+  },
+  {
+   "id": "nohr__hrsa-nohr__cracktree__s303",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "8e16d8d8d66e"
+  },
+  {
+   "id": "bcedice__hrsa-bcedice__cracktree__s303",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "b6401b364f25"
+  },
+  {
+   "id": "noasa__hrsa-noasa__cracktree__s303",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "1c2e1389e778"
+  },
+  {
+   "id": "nohr__hrsa-nohr__crackmix__s303",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "eea727e8901d"
+  },
+  {
+   "id": "bcedice__hrsa-bcedice__crackmix__s303",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "fa7915457631"
+  },
+  {
+   "id": "noasa__hrsa-noasa__crackmix__s303",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "5fa98320d783"
+  },
+  {
+   "id": "nohr__hrsa-nohr__deepcrack__s404",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "caf8320d8b7a"
+  },
+  {
+   "id": "bcedice__hrsa-bcedice__deepcrack__s404",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "e522c0da3068"
+  },
+  {
+   "id": "noasa__hrsa-noasa__deepcrack__s404",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "0b5ebbbc0597"
+  },
+  {
+   "id": "nohr__hrsa-nohr__crack500__s404",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "a3f057f084b9"
+  },
+  {
+   "id": "bcedice__hrsa-bcedice__crack500__s404",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "b16d7d23e732"
+  },
+  {
+   "id": "noasa__hrsa-noasa__crack500__s404",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "514b335809ab"
+  },
+  {
+   "id": "nohr__hrsa-nohr__cracktree__s404",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "e84ccb024c50"
+  },
+  {
+   "id": "bcedice__hrsa-bcedice__cracktree__s404",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "3091469120ec"
+  },
+  {
+   "id": "noasa__hrsa-noasa__cracktree__s404",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "51e6699f4b65"
+  },
+  {
+   "id": "nohr__hrsa-nohr__crackmix__s404",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "62e38b095783"
+  },
+  {
+   "id": "bcedice__hrsa-bcedice__crackmix__s404",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "b1bfe1b3c73a"
+  },
+  {
+   "id": "noasa__hrsa-noasa__crackmix__s404",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "097d5d6f6325"
+  },
+  {
+   "id": "nohr__hrsa-nohr__deepcrack__s505",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "09954bb78292"
+  },
+  {
+   "id": "bcedice__hrsa-bcedice__deepcrack__s505",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "2e50723ca85b"
+  },
+  {
+   "id": "noasa__hrsa-noasa__deepcrack__s505",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "89b7880d19af"
+  },
+  {
+   "id": "nohr__hrsa-nohr__crack500__s505",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "538d562e661d"
+  },
+  {
+   "id": "bcedice__hrsa-bcedice__crack500__s505",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "260d90f30b72"
+  },
+  {
+   "id": "noasa__hrsa-noasa__crack500__s505",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "00b3eda3ff37"
+  },
+  {
+   "id": "nohr__hrsa-nohr__cracktree__s505",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "631ea59d80ea"
+  },
+  {
+   "id": "bcedice__hrsa-bcedice__cracktree__s505",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "367888d923c3"
+  },
+  {
+   "id": "noasa__hrsa-noasa__cracktree__s505",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "b06409593adc"
+  },
+  {
+   "id": "nohr__hrsa-nohr__crackmix__s505",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "e72afdd43a1f"
+  },
+  {
+   "id": "bcedice__hrsa-bcedice__crackmix__s505",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "c99cd8b73934"
+  },
+  {
+   "id": "noasa__hrsa-noasa__crackmix__s505",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "d2a4156d567a"
+  },
+  {
+   "id": "width__hrsa-thin__deepcrack__s101",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "5bd87fd5fc7d"
+  },
+  {
+   "id": "width__hrsa-nohr-thin__deepcrack__s101",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "323cc316d5b9"
+  },
+  {
+   "id": "width__hrsa-thick__deepcrack__s101",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "97e0f171af64"
+  },
+  {
+   "id": "width__hrsa-nohr-thick__deepcrack__s101",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "82a82e48595f"
+  },
+  {
+   "id": "width__hrsa-thin__deepcrack__s202",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "c72771dd53d6"
+  },
+  {
+   "id": "width__hrsa-nohr-thin__deepcrack__s202",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "0aab940aa92d"
+  },
+  {
+   "id": "width__hrsa-thick__deepcrack__s202",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "fb359d0b21c2"
+  },
+  {
+   "id": "width__hrsa-nohr-thick__deepcrack__s202",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "3fc62e9b98b5"
+  },
+  {
+   "id": "width__hrsa-thin__deepcrack__s303",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "4b2aad9e212e"
+  },
+  {
+   "id": "width__hrsa-nohr-thin__deepcrack__s303",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "9c12ebda73ee"
+  },
+  {
+   "id": "width__hrsa-thick__deepcrack__s303",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "57f39cf226a2"
+  },
+  {
+   "id": "width__hrsa-nohr-thick__deepcrack__s303",
+   "tier": "A",
+   "priority": 3,
+   "spec_hash": "7aeec650e1a3"
+  },
+  {
+   "id": "decoder__hrsa-nogate__deepcrack__s101",
+   "tier": "A",
+   "priority": 5,
+   "spec_hash": "7348f5b3e6cc"
+  },
+  {
+   "id": "decoder__hrsa-nogate__crack500__s101",
+   "tier": "A",
+   "priority": 5,
+   "spec_hash": "b24ad2dd6bba"
+  },
+  {
+   "id": "decoder__hrsa-nogate__cracktree__s101",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "2ba7e0227063"
+  },
+  {
+   "id": "decoder__hrsa-nogate__crackmix__s101",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "b5f3d01e22c9"
+  },
+  {
+   "id": "decoder__hrsa-bilinear__deepcrack__s101",
+   "tier": "A",
+   "priority": 5,
+   "spec_hash": "a4d0d37ee969"
+  },
+  {
+   "id": "decoder__hrsa-bilinear__crack500__s101",
+   "tier": "A",
+   "priority": 5,
+   "spec_hash": "d35090231591"
+  },
+  {
+   "id": "decoder__hrsa-bilinear__cracktree__s101",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "128e71a17993"
+  },
+  {
+   "id": "decoder__hrsa-bilinear__crackmix__s101",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "55548d7a2d60"
+  },
+  {
+   "id": "decoder__hrsa-convneck__deepcrack__s101",
+   "tier": "A",
+   "priority": 5,
+   "spec_hash": "5e3be715bee3"
+  },
+  {
+   "id": "decoder__hrsa-convneck__crack500__s101",
+   "tier": "A",
+   "priority": 5,
+   "spec_hash": "99340c0b1707"
+  },
+  {
+   "id": "decoder__hrsa-convneck__cracktree__s101",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "46224e0d2a60"
+  },
+  {
+   "id": "decoder__hrsa-convneck__crackmix__s101",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "b99845698317"
+  },
+  {
+   "id": "decoder__hrsa-nogate__deepcrack__s202",
+   "tier": "A",
+   "priority": 5,
+   "spec_hash": "a6c61ae8be92"
+  },
+  {
+   "id": "decoder__hrsa-nogate__crack500__s202",
+   "tier": "A",
+   "priority": 5,
+   "spec_hash": "bfb666538b80"
+  },
+  {
+   "id": "decoder__hrsa-nogate__cracktree__s202",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "66524c8b5830"
+  },
+  {
+   "id": "decoder__hrsa-nogate__crackmix__s202",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "d9b3877d0483"
+  },
+  {
+   "id": "decoder__hrsa-bilinear__deepcrack__s202",
+   "tier": "A",
+   "priority": 5,
+   "spec_hash": "2d02c02c4a7e"
+  },
+  {
+   "id": "decoder__hrsa-bilinear__crack500__s202",
+   "tier": "A",
+   "priority": 5,
+   "spec_hash": "9e613a6d3205"
+  },
+  {
+   "id": "decoder__hrsa-bilinear__cracktree__s202",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "2a183912075f"
+  },
+  {
+   "id": "decoder__hrsa-bilinear__crackmix__s202",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "ae26cdd7dd98"
+  },
+  {
+   "id": "decoder__hrsa-convneck__deepcrack__s202",
+   "tier": "A",
+   "priority": 5,
+   "spec_hash": "91ca52b54a1b"
+  },
+  {
+   "id": "decoder__hrsa-convneck__crack500__s202",
+   "tier": "A",
+   "priority": 5,
+   "spec_hash": "89189c6b3928"
+  },
+  {
+   "id": "decoder__hrsa-convneck__cracktree__s202",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "ec6f315c94a0"
+  },
+  {
+   "id": "decoder__hrsa-convneck__crackmix__s202",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "f27abf274a9a"
+  },
+  {
+   "id": "decoder__hrsa-nogate__deepcrack__s303",
+   "tier": "A",
+   "priority": 5,
+   "spec_hash": "78af1f5151b1"
+  },
+  {
+   "id": "decoder__hrsa-nogate__crack500__s303",
+   "tier": "A",
+   "priority": 5,
+   "spec_hash": "c1aca8ed1622"
+  },
+  {
+   "id": "decoder__hrsa-nogate__cracktree__s303",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "ac0fa1214cd7"
+  },
+  {
+   "id": "decoder__hrsa-nogate__crackmix__s303",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "79fab19ef62e"
+  },
+  {
+   "id": "decoder__hrsa-bilinear__deepcrack__s303",
+   "tier": "A",
+   "priority": 5,
+   "spec_hash": "97575a1122a7"
+  },
+  {
+   "id": "decoder__hrsa-bilinear__crack500__s303",
+   "tier": "A",
+   "priority": 5,
+   "spec_hash": "1fc4447929df"
+  },
+  {
+   "id": "decoder__hrsa-bilinear__cracktree__s303",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "e8c2906205c9"
+  },
+  {
+   "id": "decoder__hrsa-bilinear__crackmix__s303",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "325d084ff8a9"
+  },
+  {
+   "id": "decoder__hrsa-convneck__deepcrack__s303",
+   "tier": "A",
+   "priority": 5,
+   "spec_hash": "eab40198ce1d"
+  },
+  {
+   "id": "decoder__hrsa-convneck__crack500__s303",
+   "tier": "A",
+   "priority": 5,
+   "spec_hash": "40d98658b0af"
+  },
+  {
+   "id": "decoder__hrsa-convneck__cracktree__s303",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "3b07c2466f84"
+  },
+  {
+   "id": "decoder__hrsa-convneck__crackmix__s303",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "9ee2e9470fed"
+  },
+  {
+   "id": "unethr__unet-hr__deepcrack__s101",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "d2ba918d2b3c"
+  },
+  {
+   "id": "unethr__unet-hr__crack500__s101",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "d340a1822e01"
+  },
+  {
+   "id": "unethr__unet-hr__cracktree__s101",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "63c686c34137"
+  },
+  {
+   "id": "unethr__unet-hr__crackmix__s101",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "04d48b4b9015"
+  },
+  {
+   "id": "s2agn__hrsa__cracktree__s101",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "d138c86a430c"
+  },
+  {
+   "id": "s2agn__unet__cracktree__s101",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "7e3c5547abfd"
+  },
+  {
+   "id": "s2agn__dcma__cracktree__s101",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "2d4b0ead6360"
+  },
+  {
+   "id": "unethr__unet-hr__deepcrack__s202",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "d842e7e18449"
+  },
+  {
+   "id": "unethr__unet-hr__crack500__s202",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "d8f516930491"
+  },
+  {
+   "id": "unethr__unet-hr__cracktree__s202",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "8a3fd3538752"
+  },
+  {
+   "id": "unethr__unet-hr__crackmix__s202",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "8dbee7b06e91"
+  },
+  {
+   "id": "s2agn__hrsa__cracktree__s202",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "40acabbbc952"
+  },
+  {
+   "id": "s2agn__unet__cracktree__s202",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "1f21b0fa8ee2"
+  },
+  {
+   "id": "s2agn__dcma__cracktree__s202",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "842eb717d4a2"
+  },
+  {
+   "id": "unethr__unet-hr__deepcrack__s303",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "5bb091ac9484"
+  },
+  {
+   "id": "unethr__unet-hr__crack500__s303",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "17d100f4e4cf"
+  },
+  {
+   "id": "unethr__unet-hr__cracktree__s303",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "ff409a2032da"
+  },
+  {
+   "id": "unethr__unet-hr__crackmix__s303",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "ecf1e9314350"
+  },
+  {
+   "id": "s2agn__hrsa__cracktree__s303",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "f2c22b84420b"
+  },
+  {
+   "id": "s2agn__unet__cracktree__s303",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "f67eed71cd5f"
+  },
+  {
+   "id": "s2agn__dcma__cracktree__s303",
+   "tier": "B",
+   "priority": 7,
+   "spec_hash": "f30f2a976bd5"
+  }
+ ],
+ "matrix_sha256": "da3e93d8f5782e714fea4967a1e1238e5b5ae31ae28295b55c76122f4cee33e8",
+ "scripts": {
+  "v3lib.py": "8fb86a0f122ef5a4",
+  "models_v3.py": "06ac497cf9ed13c2",
+  "train_v3.py": "a82b879f4ba74377",
+  "eval_v3.py": "5eea4f550b43f37e",
+  "queue_v3.py": "505b74095ed7caa8",
+  "plan_v3.py": "1f465d40fc765956"
+ },
+ "audited_scripts": {
+  "crack_arch.py": "473260912eaa6e56",
+  "train.py": "0d169d0d96d0da91",
+  "evaluate.py": "a15eaf05bcbf1347",
+  "build_data.py": "204d27befef0f40c",
+  "runner.py": "a0fb2ff7f38f34c9",
+  "v2lib.py": "ed71777a2b16d1f9"
+ },
+ "data_splits": {
+  "deepcrack": "e187585ad7d7b2bb081fd7cd6962ba56384057714ab08b393a456b1c027fb29d",
+  "crack500": "21b24e36bf0c9b88cc33613e505aedd640d38fc94f4ee720125f39e25b9d666b",
+  "cracktree": "22421b60bbfd86752dbaab2163851bf66f2feaa4e87fd316978b9eea5c949bea",
+  "crackmix": "f2a5292848afef0799a51267300f132634156a5cac8bf4c89bee9f95f113344c"
+ },
+ "recon": {
+  "crack500": "e2de555a5853d26ed9982d6fd591e1c407d8aa0e879537ce7ace71b81b33db7c",
+  "cracktree": "304db30091f259fb0fd921068b3c42b8a135404e5a6ed58817dacb44a61447de"
+ },
+ "external": {
+  "cfd": "c32ef9b5b2d2374de51d08ca1b3a14497cb3c0a4abcb34983163c7173ada03f0"
+ },
+ "bs_plan": {
+  "dcma@1": 8,
+  "dcma@2": 2,
+  "deepcrack@1": 8,
+  "deeplab@1": 8,
+  "hrsa@1": 8,
+  "hrsa@2": 2,
+  "segformer@1": 8,
+  "unet@1": 8,
+  "unet@2": 4,
+  "unet0@1": 8
+ },
+ "versions": {
+  "torch": "2.11.0+cu128",
+  "timm": "1.0.11",
+  "albumentations": "1.4.18",
+  "numpy": "2.1.3",
+  "cv2": "4.14.0",
+  "scipy": "1.16.3",
+  "skimage": "0.25.2",
+  "transformers": "5.16.1",
+  "cuda": "12.8",
+  "gpu": "Tesla T4"
+ },
+ "note": "Written before any Phase-3 model was trained. Test sets are read only after the operating points of a checkpoint have been selected on validation and logged (freeze_log.txt)."
+}

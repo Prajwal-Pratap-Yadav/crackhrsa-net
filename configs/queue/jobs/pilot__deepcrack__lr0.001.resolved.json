@@ -1,0 +1,33 @@
+{
+ "warmup": 5,
+ "save_every_s": 600,
+ "lmod": null,
+ "scale": 1.0,
+ "model": "deepcrack",
+ "variant": {},
+ "loss": "bcedice_ds",
+ "opt": "adam",
+ "wd": 0.0,
+ "enc_mult": 1.0,
+ "pretrained": false,
+ "group": "pilot",
+ "dataset": "deepcrack",
+ "seed": 101,
+ "epochs": 150,
+ "patience": 40,
+ "min_delta": 0.005,
+ "bs": 8,
+ "accum": 3,
+ "eval": {
+  "extras": [],
+  "ckpts": [],
+  "bs": 8
+ },
+ "keep": "none",
+ "id": "pilot__deepcrack__lr0.001",
+ "lr": 0.001,
+ "pilot_of": "deepcrack",
+ "pilot_overrides": [
+  "lr"
+ ]
+}
